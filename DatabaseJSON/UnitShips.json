@@ -422,7 +422,7 @@
     "shape": "Essex_Class_Carrier",
     "helicopterStorage": 1,
     "planeStorage": 90,
-    "detectionRange": 25000,
+    "detectionRange": 50000,
     "threatRange": 15000,
     "operators": {
       "USA": [

@@ -21769,6 +21769,14 @@
     "chaff": 30,
     "extraProps": [
       {
+        "defValue": 100,
+        "id": "LeftEngineResource"
+      },
+      {
+        "defValue": 100,
+        "id": "RightEngineResource"
+      },
+      {
         "defValue": true,
         "id": "PltNVG"
       },
