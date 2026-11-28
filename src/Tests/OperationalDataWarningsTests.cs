@@ -297,6 +297,17 @@ public class OperationalDataWarningsTests
             && x.Contains("duplicate", StringComparison.OrdinalIgnoreCase));
     }
 
+    [Fact]
+    public void UnitIdentifiersThatDifferOnlyByCaseAreBothLoaded()
+    {
+        var units = fixture.Db.GetAllEntries<DBEntryJSONUnit>();
+
+        Assert.Contains(units, unit => unit.ID == "Container_20ft" && unit.Module == "Massun92-Assetpack");
+        Assert.Contains(units, unit => unit.ID == "container_20ft" && unit.Module == "TechWeaponPack");
+        Assert.Contains(units, unit => unit.ID == "Container_40ft" && unit.Module == "Massun92-Assetpack");
+        Assert.Contains(units, unit => unit.ID == "container_40ft" && unit.Module == "TechWeaponPack");
+    }
+
     private List<string> CaptureWarnings(Action action)
     {
         var messages = new List<string>();

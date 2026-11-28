@@ -214,7 +214,8 @@ namespace BriefingRoom4DCS.Data
 
 
             if (!DBEntries.ContainsKey(dbType))
-                DBEntries.TryAdd(dbType, new Dictionary<string, DBEntry>(StringComparer.InvariantCultureIgnoreCase));
+                DBEntries.TryAdd(dbType, new Dictionary<string, DBEntry>(
+                    unitType ? StringComparer.InvariantCulture : StringComparer.InvariantCultureIgnoreCase));
             Dictionary<string, DBEntry> loadedEntries = new T() switch
             {
                 DBEntryAirbase a => DBEntryAirbase.LoadJSON(filePath, Language),
