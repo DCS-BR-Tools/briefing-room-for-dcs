@@ -62,10 +62,14 @@ public class EscortTasksAndDynamicBehaviorTests
         Assert.Equal(expectedBehaviorId, resolved);
     }
 
-    [Fact]
-    public void EscortHVAPresetUsesMovingDestinationBehaviors()
+    [Theory]
+    [InlineData("EscortHVA")]
+    [InlineData("EscortPlane")]
+    [InlineData("EscortHelicopters")]
+    [InlineData("EscortFerry")]
+    public void AirborneEscortPresetsUseMovingDestinationBehaviors(string presetId)
     {
-        var preset = fixture.Db.GetEntry<DBEntryObjectivePreset>("EscortHVA");
+        var preset = fixture.Db.GetEntry<DBEntryObjectivePreset>(presetId);
         Assert.NotNull(preset);
         Assert.NotEmpty(preset.TargetsBehaviors);
         Assert.DoesNotContain("Patrolling", preset.TargetsBehaviors);
@@ -77,8 +81,34 @@ public class EscortTasksAndDynamicBehaviorTests
             Assert.NotNull(behavior);
             Assert.False(behavior.IsStatic);
             Assert.DoesNotContain("Escort", behavior.InvalidTasks);
-            Assert.DoesNotContain("EscortHVA", behavior.InvalidTasks);
+            Assert.DoesNotContain(preset.Task, behavior.InvalidTasks);
         }
+    }
+
+    [Fact]
+    public void TargetBehaviorsInvalidForEscortAreInvalidForAllEscortTasks()
+    {
+        string[] escortTaskIds = ["Escort", "EscortPlane", "EscortHelicopter", "EscortFerry", "EscortHVA"];
+        foreach (DBEntryObjectiveTargetBehavior behavior in fixture.Db.GetAllEntries<DBEntryObjectiveTargetBehavior>())
+        {
+            if (!behavior.InvalidTasks.Contains("Escort"))
+                continue;
+            foreach (var taskId in escortTaskIds)
+                Assert.Contains(taskId, behavior.InvalidTasks);
+        }
+    }
+
+    [Fact]
+    public void GetTemplateObjectiveIndexFindsRecordRegardlessOfRuntimeIndex()
+    {
+        var obj0 = new MissionTemplateObjectiveRecord(new MissionTemplateObjective(fixture.Db) { SubTasks = [new MissionTemplateSubTask(fixture.Db)] });
+        var obj1 = new MissionTemplateObjectiveRecord(new MissionTemplateObjective(fixture.Db) { SubTasks = [new MissionTemplateSubTask(fixture.Db)] });
+        List<MissionTemplateObjectiveRecord> objectives = [obj0, obj1];
+
+        Assert.Equal(0, ObjectiveUtils.GetTemplateObjectiveIndex(objectives, obj0));
+        Assert.Equal(1, ObjectiveUtils.GetTemplateObjectiveIndex(objectives, obj0.SubTasks[0]));
+        Assert.Equal(2, ObjectiveUtils.GetTemplateObjectiveIndex(objectives, obj1));
+        Assert.Equal(3, ObjectiveUtils.GetTemplateObjectiveIndex(objectives, obj1.SubTasks[0]));
     }
 }
 

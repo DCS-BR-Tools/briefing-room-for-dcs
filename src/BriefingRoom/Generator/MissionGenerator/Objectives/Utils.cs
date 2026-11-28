@@ -22,6 +22,22 @@ namespace BriefingRoom4DCS.Generator.Mission.Objectives
         internal static string DynamicBehaviorKey(int objectiveIndex) => $"DynamicBehavior_{objectiveIndex}";
 
         /// <summary>
+        /// Returns the flat template index of <paramref name="record"/> within <see cref="EnumerateObjectiveIndexes"/>,
+        /// unaffected by runtime index increments (e.g. from <see cref="TransportDynamicCargo"/>).
+        /// </summary>
+        internal static int GetTemplateObjectiveIndex(IReadOnlyList<MissionTemplateObjectiveRecord> objectives, MissionTemplateSubTaskRecord record)
+        {
+            if (objectives == null || record == null)
+                return -1;
+            foreach (var (_, objectiveIndex, candidate) in EnumerateObjectiveIndexes(objectives))
+            {
+                if (ReferenceEquals(candidate, record))
+                    return objectiveIndex;
+            }
+            return -1;
+        }
+
+        /// <summary>
         /// Enumerates objectives and their subtasks in the same flat order as <see cref="ObjectiveGenerator"/>.
         /// </summary>
         internal static IEnumerable<(int TemplateIndex, int ObjectiveIndex, MissionTemplateSubTaskRecord Record)> EnumerateObjectiveIndexes(IReadOnlyList<MissionTemplateObjectiveRecord> objectives)
