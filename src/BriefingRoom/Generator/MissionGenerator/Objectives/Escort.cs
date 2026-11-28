@@ -53,7 +53,10 @@ namespace BriefingRoom4DCS.Generator.Mission.Objectives
                     targetBehaviorDB = briefingRoom.Database.GetEntry<DBEntryObjectiveTargetBehavior>(newBehaviorId);
                     ctx.TargetBehaviorDB = targetBehaviorDB;
 
-                    ctx.Mission.SetValue(ObjectiveUtils.DynamicBehaviorKey(ctx.ObjectiveIndex), newBehaviorId);
+                    int dynamicBehaviorIndex = ObjectiveUtils.GetTemplateObjectiveIndex(ctx.Mission.TemplateRecord?.Objectives, ctx.Task);
+                    if (dynamicBehaviorIndex < 0)
+                        dynamicBehaviorIndex = ctx.ObjectiveIndex;
+                    ctx.Mission.SetValue(ObjectiveUtils.DynamicBehaviorKey(dynamicBehaviorIndex), newBehaviorId);
                 }
             }
             // Get transport origin and destination for escort
