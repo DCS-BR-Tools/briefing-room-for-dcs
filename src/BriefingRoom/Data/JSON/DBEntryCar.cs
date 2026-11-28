@@ -51,7 +51,8 @@ namespace BriefingRoom4DCS.Data
                 var legacyData = JsonConvert.DeserializeObject<List<CarLegacy>>(text);
                 data = legacyData.Select(x => x.getCar()).ToList();
             }
-            var supportData = JsonConvert.DeserializeObject<List<BRInfo>>(File.ReadAllText(filepath.Replace(".json", "BRInfo.json"))).ToDictionary(x => x.type, x => x);
+            var supportData = JsonConvert.DeserializeObject<List<BRInfo>>(File.ReadAllText(filepath.Replace(".json", "BRInfo.json")))
+                .ToDictionaryWithDuplicateWarnings(x => x.type, x => x, filepath.Replace(".json", "BRInfo.json"));
             foreach (var car in data)
             {
                 var id = car.type;
@@ -62,7 +63,7 @@ namespace BriefingRoom4DCS.Data
                 }
                 var infoData = supportData[id];
 
-                itemMap.Add(id, new DBEntryCar
+                itemMap.TryAddWithDuplicateWarning(id, new DBEntryCar
                 {
                     ID = id,
                     UIDisplayName = new LanguageString(LangDB, GetLanguageClassName(typeof(DBEntryCar)), id, "displayName",car.displayName),
@@ -78,7 +79,7 @@ namespace BriefingRoom4DCS.Data
                     DetectionRange = car.detectionRange,
                     ThreatRangeMin = car.threatRangeMin,
                     ThreatRange = car.threatRange
-                });
+                }, filepath);
             }
 
             missingDCSDataWarnings(supportData, itemMap, "Car");

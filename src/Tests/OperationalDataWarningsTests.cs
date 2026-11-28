@@ -195,6 +195,108 @@ public class OperationalDataWarningsTests
         Assert.Contains(messages, x => x.Contains("\"TEST_SHIP\" operational data is empty.", StringComparison.Ordinal));
     }
 
+    [Fact]
+    public void DuplicateJsonEntriesWarnAndKeepTheFirstEntry()
+    {
+        using var tempFiles = new JsonTestFiles(
+            "UnitCars",
+            """
+            [
+              {
+                "type":"DUPLICATE_CAR",
+                "Operators":{},
+                "countriesWorldID":[],
+                "displayName":"First Car",
+                "module":"",
+                "shape":"first-car-shape",
+                "category":"Vehicle",
+                "detectionRange":0,
+                "threatRangeMin":0,
+                "threatRange":0,
+                "paintSchemes":{}
+              },
+              {
+                "type":"DUPLICATE_CAR",
+                "Operators":{},
+                "countriesWorldID":[],
+                "displayName":"Second Car",
+                "module":"",
+                "shape":"second-car-shape",
+                "category":"Vehicle",
+                "detectionRange":0,
+                "threatRangeMin":0,
+                "threatRange":0,
+                "paintSchemes":{}
+              }
+            ]
+            """,
+            """
+            [
+              {
+                "type":"DUPLICATE_CAR",
+                "families":["VehicleAPC"],
+                "lowPolly":false,
+                "immovable":false,
+                "playerControllable":false
+              }
+            ]
+            """);
+
+        Dictionary<string, DBEntry>? entries = null;
+        var messages = CaptureWarnings(() =>
+            entries = DBEntryCar.LoadJSON(tempFiles.DataFilePath, fixture.Db.Language));
+
+        Assert.NotNull(entries);
+        Assert.Single(entries);
+        Assert.Equal("first-car-shape", Assert.IsType<DBEntryCar>(entries["DUPLICATE_CAR"]).Shape);
+        Assert.Contains(messages, x => x.Contains("DUPLICATE_CAR", StringComparison.Ordinal)
+            && x.Contains("duplicate", StringComparison.OrdinalIgnoreCase));
+    }
+
+    [Fact]
+    public void DuplicateAirbaseJsonEntriesWarnAndKeepTheFirstEntry()
+    {
+        using var tempFiles = new JsonTestFiles(
+            "TheatersAirbases",
+            """
+            [
+              {
+                "theatre":"TestTheater",
+                "ID":1,
+                "displayName":"First Airbase",
+                "parking":[],
+                "pos":{"DCS":{"x":1,"y":2,"z":3},"World":{"alt":2,"lat":0,"lon":0}},
+                "runways":[],
+                "typeName":"A",
+                "code":"TEST",
+                "airdromeData":{"runways":[],"ATC":[],"TACAN":[],"ILS":[]}
+              },
+              {
+                "theatre":"TestTheater",
+                "ID":2,
+                "displayName":"Second Airbase",
+                "parking":[],
+                "pos":{"DCS":{"x":4,"y":5,"z":6},"World":{"alt":5,"lat":0,"lon":0}},
+                "runways":[],
+                "typeName":"A",
+                "code":"TEST2",
+                "airdromeData":{"runways":[],"ATC":[],"TACAN":[],"ILS":[]}
+              }
+            ]
+            """,
+            "[]");
+
+        Dictionary<string, DBEntry>? entries = null;
+        var messages = CaptureWarnings(() =>
+            entries = DBEntryAirbase.LoadJSON(tempFiles.DataFilePath, fixture.Db.Language));
+
+        Assert.NotNull(entries);
+        Assert.Single(entries);
+        Assert.Equal(1, Assert.IsType<DBEntryAirbase>(entries["TestTheaterA"]).DCSID);
+        Assert.Contains(messages, x => x.Contains("TestTheaterA", StringComparison.Ordinal)
+            && x.Contains("duplicate", StringComparison.OrdinalIgnoreCase));
+    }
+
     private List<string> CaptureWarnings(Action action)
     {
         var messages = new List<string>();

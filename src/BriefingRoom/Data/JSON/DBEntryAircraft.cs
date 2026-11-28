@@ -95,7 +95,9 @@ namespace BriefingRoom4DCS.Data
                 var legacyData = JsonConvert.DeserializeObject<List<AircraftLegacy>>(File.ReadAllText(filepath));
                 data = legacyData.Select(x => x.getAircraft()).ToList();
             }
-            var supportData = JsonConvert.DeserializeObject<List<BRInfo>>(File.ReadAllText($"{filepath.Replace(".json", "")}BRInfo.json")).ToDictionary(x => x.type, x => x);
+            var supportDataPath = $"{filepath.Replace(".json", "")}BRInfo.json";
+            var supportData = JsonConvert.DeserializeObject<List<BRInfo>>(File.ReadAllText(supportDataPath))
+                .ToDictionaryWithDuplicateWarnings(x => x.type, x => x, supportDataPath);
             Dictionary<string, Tuple<int, Decade>> missingCSLIDcount = new Dictionary<string, Tuple<int, Decade>>(StringComparer.InvariantCulture);
             var localFiles = new LocalAircraftFiles(database.DCSSaveGamePath);
             foreach (var aircraft in data)
@@ -137,7 +139,8 @@ namespace BriefingRoom4DCS.Data
                             return (int)modulation;
                         }).ToArray(), RadioType.Unknown);
                     }).ToList(),
-                    ExtraProps = (aircraft.extraProps ?? new List<ExtraProp>()).Where(x => x.defValue is not null).ToDictionary(x => x.id, x => x.defValue),
+                    ExtraProps = (aircraft.extraProps ?? new List<ExtraProp>()).Where(x => x.defValue is not null)
+                        .ToDictionaryWithDuplicateWarnings(x => x.id, x => x.defValue, filepath),
                     EPLRS = (bool)(aircraft.EPLRS ?? false),
                     CallSigns = aircraft.callsigns.ToDictionary(x => (Country)Enum.Parse(typeof(Country), x.Key, true), x => x.Value.Select(v => $"{v.WorldID}:{v.Name}").ToList()),
                     Payloads = aircraft.payloadPresets,
@@ -152,7 +155,7 @@ namespace BriefingRoom4DCS.Data
                 DBaircraft.GetDCSPayloads(database, localFiles);
                 DBaircraft.ApplyPayloadDates(database, ref missingCSLIDcount);
                 DBaircraft.GetDCSLiveries(database, localFiles);
-                itemMap.Add(id, DBaircraft);
+                itemMap.TryAddWithDuplicateWarning(id, DBaircraft, filepath);
 
             }
             if (missingCSLIDcount.Count > 0)

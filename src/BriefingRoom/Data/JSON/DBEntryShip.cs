@@ -41,7 +41,9 @@ namespace BriefingRoom4DCS.Data
         {
             var itemMap = new Dictionary<string, DBEntry>(StringComparer.InvariantCulture);
             var data = JsonConvert.DeserializeObject<List<Ship>>(File.ReadAllText(filepath));
-            var supportData = JsonConvert.DeserializeObject<List<BRInfo>>(File.ReadAllText(filepath.Replace(".json", "BRInfo.json"))).ToDictionary(x => x.type, x => x);
+            var supportDataPath = filepath.Replace(".json", "BRInfo.json");
+            var supportData = JsonConvert.DeserializeObject<List<BRInfo>>(File.ReadAllText(supportDataPath))
+                .ToDictionaryWithDuplicateWarnings(x => x.type, x => x, supportDataPath);
             foreach (var ship in data)
             {
                 var id = ship.type;
@@ -52,7 +54,7 @@ namespace BriefingRoom4DCS.Data
                 }
                 var infoData = supportData[id];
 
-                itemMap.Add(id, new DBEntryShip
+                itemMap.TryAddWithDuplicateWarning(id, new DBEntryShip
                 {
                     ID = id,
                     UIDisplayName = new LanguageString(LangDB, GetLanguageClassName(typeof(DBEntryShip)), id, "displayName", ship.displayName),
@@ -64,7 +66,7 @@ namespace BriefingRoom4DCS.Data
                     LowPolly = infoData.lowPolly,
                     PlaneStorage = ship.planeStorage,
                     HelicopterStorage = ship.helicopterStorage
-                });
+                }, filepath);
 
             }
 

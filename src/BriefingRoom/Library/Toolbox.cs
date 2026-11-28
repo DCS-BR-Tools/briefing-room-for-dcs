@@ -231,6 +231,35 @@ namespace BriefingRoom4DCS
             }
         }
 
+        internal static bool TryAddWithDuplicateWarning<TKey, TValue>(
+            this Dictionary<TKey, TValue> dictionary,
+            TKey key,
+            TValue value,
+            string source)
+        {
+            if (dictionary.TryAdd(key, value))
+                return true;
+
+            BriefingRoom.PrintToLog(
+                $"Duplicate key \"{key}\" in \"{source}\"; keeping the first entry.",
+                LogMessageErrorLevel.Warning);
+            return false;
+        }
+
+        internal static Dictionary<TKey, TValue> ToDictionaryWithDuplicateWarnings<TSource, TKey, TValue>(
+            this IEnumerable<TSource> source,
+            Func<TSource, TKey> keySelector,
+            Func<TSource, TValue> valueSelector,
+            string sourceName)
+        {
+            var dictionary = new Dictionary<TKey, TValue>();
+            foreach (var item in source)
+            {
+                dictionary.TryAddWithDuplicateWarning(keySelector(item), valueSelector(item), sourceName);
+            }
+            return dictionary;
+        }
+
         internal static string ReplaceAll(this string str, string replaceTo, params string[] replaceFrom)
         {
             StringBuilder sb = new(str);

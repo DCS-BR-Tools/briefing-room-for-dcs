@@ -41,7 +41,9 @@ namespace BriefingRoom4DCS.Data
         {
             var itemMap = new Dictionary<string, DBEntry>(StringComparer.InvariantCulture);
             var data = JsonConvert.DeserializeObject<List<Static>>(File.ReadAllText(filepath));
-            var supportData = JsonConvert.DeserializeObject<List<BRInfo>>(File.ReadAllText($"{filepath.Replace(".json", "")}BRInfo.json")).ToDictionary(x => x.type, x => x);
+            var supportDataPath = $"{filepath.Replace(".json", "")}BRInfo.json";
+            var supportData = JsonConvert.DeserializeObject<List<BRInfo>>(File.ReadAllText(supportDataPath))
+                .ToDictionaryWithDuplicateWarnings(x => x.type, x => x, supportDataPath);
 
             foreach (var @static in data)
             {
@@ -52,7 +54,7 @@ namespace BriefingRoom4DCS.Data
                     continue;
                 }
                 var supportInfo = supportData[id];
-                itemMap.Add(id, new DBEntryStatic
+                itemMap.TryAddWithDuplicateWarning(id, new DBEntryStatic
                 {
                     ID = id,
                     UIDisplayName = new LanguageString(LangDB, GetLanguageClassName(typeof(DBEntryStatic)), id, "displayName", @static.displayName),
@@ -63,7 +65,7 @@ namespace BriefingRoom4DCS.Data
                     LowPolly = supportInfo.lowPolly,
                     Module = @static.module,
                     ParkingSpots = @static.numParking
-                });
+                }, filepath);
             }
 
             missingDCSDataWarnings(supportData, itemMap, "Static");

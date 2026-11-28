@@ -45,11 +45,11 @@ namespace BriefingRoom4DCS.Data
             foreach (var weapon in data)
             {
                 var id = weapon.clsid;
-                itemMap.Add(id, new DBEntryWeaponByDecade()
+                itemMap.TryAddWithDuplicateWarning(id, new DBEntryWeaponByDecade()
                 {
                     ID = id,
                    StartDecade = weapon.decade != null ? (Decade)weapon.decade : (Decade)weapon.decadeGuess
-                });
+                }, filepath);
             }
 
             return itemMap;

@@ -41,11 +41,11 @@ namespace BriefingRoom4DCS.Data
             foreach (var weapon in data)
             {
                 var id = weapon.Key;
-                itemMap.Add(id, new DBEntryDynamicCargo()
+                itemMap.TryAddWithDuplicateWarning(id, new DBEntryDynamicCargo()
                 {
                     ID = id,
                     UIDisplayName = new LanguageString(weapon.Value)
-                });
+                }, filepath);
             }
 
             return itemMap;

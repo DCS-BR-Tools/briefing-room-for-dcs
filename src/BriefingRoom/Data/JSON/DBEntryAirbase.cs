@@ -69,7 +69,7 @@ namespace BriefingRoom4DCS.Data
             {
                 var isH = airbase.typeName == "H";
                 var id = isH ? $"{airbase.theatre}{airbase.typeName}{airbase.ID}" : $"{airbase.theatre}{airbase.typeName}";
-                itemMap.Add(id, new DBEntryAirbase
+                itemMap.TryAddWithDuplicateWarning(id, new DBEntryAirbase
                 {
                     ID = id,
                     UIDisplayName = new LanguageString(LangDB, GetLanguageClassName(typeof(DBEntryAirbase)), id, "displayName", (isH ? $"{airbase.typeName}{airbase.ID}" : airbase.displayName)),
@@ -85,7 +85,7 @@ namespace BriefingRoom4DCS.Data
                     TACAN = string.Join(Constants.HTML_SLASH_BREAK, airbase.airdromeData.TACAN.Select(x => $"{x}X")),
                     Theater = airbase.theatre.ToLower(),
                     ParkingSpots = airbase.stands.Count > 0 ? DBEntryAirbaseParkingSpot.LoadJSON(airbase.stands, id) : DBEntryAirbaseParkingSpot.LoadJSON(airbase.parking, id)
-                });
+                }, filepath);
             }
 
             return itemMap;

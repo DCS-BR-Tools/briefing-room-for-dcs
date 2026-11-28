@@ -41,7 +41,7 @@ namespace BriefingRoom4DCS.Data
             foreach (var @static in data)
             {
                 var id = @static.type;
-                itemMap.Add(id, new DBEntryCargo
+                itemMap.TryAddWithDuplicateWarning(id, new DBEntryCargo
                 {
                     ID = id,
                     UIDisplayName = new LanguageString(LangDB, GetLanguageClassName(typeof(DBEntryCargo)), id, "displayName", @static.displayName),
@@ -50,7 +50,7 @@ namespace BriefingRoom4DCS.Data
                     Shape = @static.shapeName,
                     Module = @static.module,
                     Families = new UnitFamily[] { UnitFamily.Cargo }
-                });
+                }, filepath);
             }
 
             return itemMap;

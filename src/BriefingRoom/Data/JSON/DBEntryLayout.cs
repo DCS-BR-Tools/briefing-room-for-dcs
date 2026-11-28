@@ -46,7 +46,7 @@ namespace BriefingRoom4DCS.Data
             {
                 var id = layout.name;
 
-                itemMap.Add(id, new DBEntryLayout
+                itemMap.TryAddWithDuplicateWarning(id, new DBEntryLayout
                 {
                     ID = id,
                     UIDisplayName = new LanguageString(LangDB, GetLanguageClassName(typeof(DBEntryLayout)), id, "name",layout.name),
@@ -57,7 +57,7 @@ namespace BriefingRoom4DCS.Data
                         RelativeCoords = new Coordinates(x.dx, x.dy),
                         Heading = x.heading
                     }).ToList()
-                });
+                }, filepath);
             }
 
             return itemMap;

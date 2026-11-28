@@ -46,8 +46,9 @@ namespace BriefingRoom4DCS.Data
         {
             var itemMap = new Dictionary<string, DBEntry>(StringComparer.InvariantCulture);
             var data = JsonConvert.DeserializeObject<List<JSON.Template>>(File.ReadAllText(filepath));
-            var supportData = JsonConvert.DeserializeObject<List<JSON.TemplateBRInfo>>(File.ReadAllText($"{filepath.Replace(".json", "")}BRInfo.json"))
-                .ToDictionary(x => x.type, x => x);
+            var supportDataPath = $"{filepath.Replace(".json", "")}BRInfo.json";
+            var supportData = JsonConvert.DeserializeObject<List<JSON.TemplateBRInfo>>(File.ReadAllText(supportDataPath))
+                .ToDictionaryWithDuplicateWarnings(x => x.type, x => x, supportDataPath);
             foreach (var template in data)
             {
                 var id = template.name;
@@ -96,7 +97,7 @@ namespace BriefingRoom4DCS.Data
                     BriefingRoom.PrintToLog($"{id} missing module refs in BRInfo data: {string.Join(',', missingModuleRefs)}", LogMessageErrorLevel.Warning);
                 }
 
-                itemMap.Add(id, entry);
+                itemMap.TryAddWithDuplicateWarning(id, entry, filepath);
             }
 
             missingDCSDataWarnings(supportData, itemMap, "Templates");
