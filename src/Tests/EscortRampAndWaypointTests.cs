@@ -1,6 +1,7 @@
 using BriefingRoom4DCS.Data;
 using BriefingRoom4DCS.Generator.Mission.Objectives;
 using BriefingRoom4DCS.Mission;
+using BriefingRoom4DCS.Template;
 
 namespace BriefingRoom4DCS.Tests;
 
@@ -89,5 +90,47 @@ public class EscortRampAndWaypointTests
             if (File.Exists(templatePath))
                 File.Delete(templatePath);
         }
+    }
+
+    [Fact]
+    public void PlayerAirbaseRampEscortAllocatesParkingOnceAndDoesNotFallbackToAnotherBase()
+    {
+        var briefingRoom = new BriefingRoom(fixture.Db);
+        var template = new MissionTemplate(
+            fixture.Db,
+            $"{BriefingRoom.GetBriefingRoomRootPath()}\\testTemplates\\Caucasus.brt");
+        template.RandomSeed = 42;
+        template.ContextSituation = "None";
+        template.FlightPlanTheaterStartingAirbase = "CaucasusBatumi";
+        template.FlightPlanTheaterDestinationAirbase = "home";
+        template.MissionFeatures.Clear();
+        template.SituationFriendlyAirForce = AmountNR.None;
+        template.SituationEnemyAirForce = AmountNR.None;
+        template.PlayerFlightGroups[0].Aircraft = "F-16C_50";
+        template.PlayerFlightGroups[0].Count = 1;
+        template.PlayerFlightGroups[0].StartLocation = PlayerStartLocation.Air;
+        while (template.PlayerFlightGroups.Count > 1)
+            template.PlayerFlightGroups.RemoveAt(1);
+        template.Objectives[0].Preset = "Custom";
+        template.Objectives[0].Task = "Escort";
+        template.Objectives[0].Target = "PlaneFighter";
+        template.Objectives[0].TargetBehavior = "ToFrontLineFromPlayerAirbase";
+        template.Objectives[0].TargetCount = Amount.Low;
+        template.Objectives[0].SubTasks.Clear();
+        while (template.Objectives.Count > 1)
+            template.Objectives.RemoveAt(1);
+
+        var mission = briefingRoom.GenerateMission(template);
+        var batumi = mission.PlayerAirbase;
+        var initialSpotCount = batumi.ParkingSpots.Length;
+        var remainingSpotCount = mission.AirbaseParkingSpots[batumi.DCSID].Count;
+        var escortGroup = mission.Briefing.GetItems(DCSMissionBriefingItemType.FlightGroup)
+            .Single(x => x.Contains("(ESCORT)"));
+        var escortUnitCount = int.Parse(escortGroup.Split('\t')[1].Split('×')[0]);
+        var playerUnitCount = template.PlayerFlightGroups.Sum(x => x.Count);
+        var worldPreloadSpotCount = 1;
+
+        Assert.Equal(playerUnitCount + worldPreloadSpotCount + escortUnitCount, initialSpotCount - remainingSpotCount);
+        Assert.Contains($"{batumi.UIDisplayName.Get(mission.LangKey)} (Ramp)", escortGroup);
     }
 }
