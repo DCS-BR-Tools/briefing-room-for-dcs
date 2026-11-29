@@ -44,7 +44,9 @@ namespace BriefingRoom4DCS.Generator.Mission.Objectives
             // Get units with validation
             ObjectiveCreationHelpers.GetUnitsWithValidation(ctx);
             // Get transport origin and destination for escort
-            var (originAirbase, unitCoordinates) = ObjectiveTransportUtils.GetTransportOrigin(briefingRoom, ref ctx.Mission, targetBehaviorDB.Location, objectiveCoordinates, true, ctx.ObjectiveTargetUnitFamily.GetUnitCategory());
+            var (originAirbase, unitCoordinates) = targetBehaviorDB.Location == DBEntryObjectiveTargetBehaviorLocation.PlayerAirbase && targetDB.UnitCategory.IsAircraft()
+                ? (ctx.Mission.PlayerAirbase, ctx.Mission.PlayerAirbase.Coordinates)
+                : ObjectiveTransportUtils.GetTransportOrigin(briefingRoom, ref ctx.Mission, targetBehaviorDB.Location, objectiveCoordinates, true, ctx.ObjectiveTargetUnitFamily.GetUnitCategory());
             if (IsRampSpawnLocation(targetBehaviorDB.Location) && targetDB.UnitCategory.IsAircraft())
                 unitCoordinates = ObjectiveUtils.PlaceInAirbase(briefingRoom, ref ctx.Mission, ctx.ExtraSettings, targetBehaviorDB, unitCoordinates, ctx.UnitCount, ctx.UnitDBs.First(), true);
             
