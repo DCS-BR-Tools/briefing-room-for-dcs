@@ -86,6 +86,9 @@ namespace BriefingRoom4DCS.Generator.Mission.Objectives
             var escortedAircraftDB = ctx.UnitDBs.FirstOrDefault() as DBEntryAircraft;
             var taskType = ctx.ObjectiveTargetUnitFamily switch
             {
+                _ when targetBehaviorDB.ID.StartsWith("Attack") => ResolveGroundAttackTask(escortedAircraftDB, ctx.Mission.TemplateRecord.ContextDecade),
+                _ when targetBehaviorDB.ID.StartsWith("Recon") => DCSTask.Reconnaissance,
+                _ when targetBehaviorDB.ID.StartsWith("Insert") => DCSTask.Transport,
                 UnitFamily.PlaneAttack or UnitFamily.PlaneBomber or UnitFamily.PlaneStrike => DCSTask.GroundAttack,
                 UnitFamily.PlaneSEAD => DCSTask.SEAD,
                 UnitFamily.HelicopterAttack => DCSTask.CAS,
@@ -93,13 +96,7 @@ namespace BriefingRoom4DCS.Generator.Mission.Objectives
                 UnitFamily.PlaneAWACS => DCSTask.AWACS,
                 UnitFamily.PlaneTankerBasket or UnitFamily.PlaneTankerBoom => DCSTask.Refueling,
                 UnitFamily.PlaneDrone => DCSTask.Reconnaissance,
-                UnitFamily.PlaneFighter or UnitFamily.PlaneInterceptor when targetBehaviorDB.ID.StartsWith("Attack") => ResolveGroundAttackTask(escortedAircraftDB, ctx.Mission.TemplateRecord.ContextDecade),
-                UnitFamily.PlaneFighter or UnitFamily.PlaneInterceptor when targetBehaviorDB.ID.StartsWith("Recon") => DCSTask.Reconnaissance,
-                UnitFamily.PlaneFighter or UnitFamily.PlaneInterceptor when targetBehaviorDB.ID.StartsWith("Insert") => DCSTask.Transport,
                 UnitFamily.PlaneFighter or UnitFamily.PlaneInterceptor => DCSTask.CAP,
-                _ when targetBehaviorDB.ID.StartsWith("Attack") => ResolveGroundAttackTask(escortedAircraftDB, ctx.Mission.TemplateRecord.ContextDecade),
-                _ when targetBehaviorDB.ID.StartsWith("Recon") => DCSTask.Reconnaissance,
-                _ when targetBehaviorDB.ID.StartsWith("Insert") => DCSTask.Transport,
                 _ => DCSTask.Nothing
             };
             ctx.ExtraSettings.AddIfKeyUnused("DCSTask", taskType);
@@ -114,9 +111,11 @@ namespace BriefingRoom4DCS.Generator.Mission.Objectives
                 if (ctx.Mission.AirbaseDB.Find(x => x.DCSID == airbase.DCSID).Coalition == GeneratorTools.GetSpawnPointCoalition(ctx.Mission.TemplateRecord, Side.Enemy, true))
                     groupLua = ObjectiveCreationHelpers.GetAttackingAircraftGroupLua(ctx.ObjectiveTargetUnitFamily, groupLua);
             }
-            else if (ctx.ObjectiveTargetUnitFamily == UnitFamily.HelicopterTransport ||
-                     ctx.ObjectiveTargetUnitFamily == UnitFamily.HelicopterUtility ||
-                     (targetDB.UnitCategory == UnitCategory.Helicopter && targetBehaviorDB.ID.StartsWith("Insert")))
+            else if ((targetDB.UnitCategory == UnitCategory.Helicopter && targetBehaviorDB.ID.StartsWith("Insert")) ||
+                     ((ctx.ObjectiveTargetUnitFamily == UnitFamily.HelicopterTransport ||
+                       ctx.ObjectiveTargetUnitFamily == UnitFamily.HelicopterUtility) &&
+                      !targetBehaviorDB.ID.StartsWith("Attack") &&
+                      !targetBehaviorDB.ID.StartsWith("Recon")))
             {
                 groupLua = "HeloCombatDrop";
             }
