@@ -285,11 +285,16 @@ namespace BriefingRoom4DCS.Generator.Mission
             });
         }
 
-        private static DCSTask GetTaskType(DCSMission mission, List<MissionTemplateObjectiveRecord> objectives, Dictionary<string, object> extraSettings, MissionTemplatePackageRecord package, DBEntryAircraft unitDB)
+        internal static DCSTask GetTaskType(DCSMission mission, List<MissionTemplateObjectiveRecord> objectives, Dictionary<string, object> extraSettings, MissionTemplatePackageRecord package, DBEntryAircraft unitDB)
         {
-            var indexedObjectives = Objectives.ObjectiveUtils.EnumerateObjectiveIndexes(objectives);
-            if (package != null)
-                indexedObjectives = indexedObjectives.Where(x => package.ObjectiveIndexes.Contains(x.TemplateIndex));
+            var allObjectives = Objectives.ObjectiveUtils.EnumerateObjectiveIndexes(objectives).ToList();
+            var indexedObjectives = allObjectives;
+            if (package?.ObjectiveIndexes is { Count: > 0 })
+            {
+                var filtered = allObjectives.Where(x => package.ObjectiveIndexes.Contains(x.ObjectiveIndex)).ToList();
+                if (filtered.Count > 0)
+                    indexedObjectives = filtered;
+            }
             var task = indexedObjectives
                 .Select(x => AssignTask(mission, x.Record, x.ObjectiveIndex, unitDB))
                 .GroupBy(x => x)

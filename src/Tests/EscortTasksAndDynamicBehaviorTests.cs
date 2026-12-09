@@ -219,6 +219,156 @@ public class EscortTasksAndDynamicBehaviorTests
         Assert.Contains(heliLastWp.Tasks, t => t.Id == "Land");
     }
 
+    [Fact]
+    public void PackageObjectiveFilteringWithSubTasksUsesFlatObjectiveIndexes()
+    {
+        var templatePath = Path.Combine(Path.GetTempPath(), $"escort-pkg-test-{Guid.NewGuid():N}.brt");
+        try
+        {
+            File.WriteAllText(templatePath, """
+                [context]
+                coalitionblue=USA
+                coalitionred=Russia
+                decade=Decade2000
+                playercoalition=Blue
+                theater=Caucasus
+
+                [situation]
+                enemyairdefense=High
+                enemyairforce=None
+
+                [playerflightgroups]
+                playerflightgroup000.aircrafttype=F-16C_50
+                playerflightgroup000.aiwingmen=False
+                playerflightgroup000.hostile=False
+                playerflightgroup000.count=2
+                playerflightgroup000.payload=default
+                playerflightgroup000.country=CombinedJointTaskForcesBlue
+                playerflightgroup000.startlocation=ParkingHot
+                playerflightgroup000.livery=default
+                playerflightgroup000.overrideradioband=AM
+                playerflightgroup000.overridecallsignnumber=1
+                playerflightgroup001.aircrafttype=F-16C_50
+                playerflightgroup001.aiwingmen=False
+                playerflightgroup001.hostile=False
+                playerflightgroup001.count=2
+                playerflightgroup001.payload=default
+                playerflightgroup001.country=CombinedJointTaskForcesBlue
+                playerflightgroup001.startlocation=ParkingHot
+                playerflightgroup001.livery=default
+                playerflightgroup001.overrideradioband=AM
+                playerflightgroup001.overridecallsignnumber=2
+
+                [options]
+                mission=DisableKneeboardImages
+
+                [objectives]
+                objective000.preset=Custom
+                objective000.task=DestroyAll
+                objective000.target=VehicleAny
+                objective000.targetbehavior=Idle
+                objective000.coordinatehint=0,0
+                objective000.subtask000.preset=Custom
+                objective000.subtask000.task=FlyNearEnemy
+                objective000.subtask000.target=VehicleAny
+                objective000.subtask000.targetbehavior=Idle
+                objective001.preset=Custom
+                objective001.task=EscortPlane
+                objective001.target=PlaneAttack
+                objective001.targetbehavior=AttackObjectiveFromAir
+                objective001.coordinatehint=0,0
+
+                [aircraftpackages]
+                aircraftpackage000.flightgroupindexes=0
+                aircraftpackage000.objectiveindexes=1
+                aircraftpackage000.startingairbase=home
+                aircraftpackage000.destinationairbase=home
+                aircraftpackage001.flightgroupindexes=1
+                aircraftpackage001.objectiveindexes=2
+                aircraftpackage001.startingairbase=home
+                aircraftpackage001.destinationairbase=home
+                """);
+
+            var briefingRoom = new BriefingRoom(fixture.Db);
+            var mission = briefingRoom.GenerateMission(templatePath);
+
+            var playerGroups = mission.UnitLuaTables.Values
+                .SelectMany(byCategory => byCategory.Values)
+                .SelectMany(groupList => groupList)
+                .Where(g => g.Units != null && g.Units.Any(u => u.Skill == "Client" || u.Skill == "Player"))
+                .ToList();
+            Assert.Equal(2, playerGroups.Count);
+            Assert.Contains(playerGroups, g => g.Task == "Reconnaissance");
+            Assert.Contains(playerGroups, g => g.Task == "SEAD");
+        }
+        finally
+        {
+            if (File.Exists(templatePath))
+                File.Delete(templatePath);
+        }
+    }
+
+    [Theory]
+    [InlineData("AttackObjective")]
+    [InlineData("AttackObjectiveFromAir")]
+    [InlineData("AttackObjectiveFromAirbase")]
+    public void AttackObjectiveBehaviorsUseHelicopterCompatibleCASRoute(string behaviorId)
+    {
+        var behavior = fixture.Db.GetEntry<DBEntryObjectiveTargetBehavior>(behaviorId);
+        Assert.NotNull(behavior);
+        Assert.Equal("AircraftCAS", behavior.GroupLua[(int)DCSUnitCategory.Helicopter]);
+        Assert.Equal("AircraftBomb", behavior.GroupLua[(int)DCSUnitCategory.Plane]);
+    }
+
+    [Fact]
+    public void HelicopterAttackEscortUsesCASTasksInsteadOfCarpetBombing()
+    {
+        var mission = GenerateCustomEscortMission("EscortHelicopter", "HelicopterAttack", "AttackObjectiveFromAir");
+        var targetGroup = GetObjectiveTargetGroup(mission);
+
+        Assert.Equal("CAS", targetGroup.Task);
+        Assert.Contains(targetGroup.Waypoints.First().Tasks, t => t.Id == "EngageTargets");
+        Assert.Contains(targetGroup.Waypoints.Last().Tasks, t => t.Id == "Orbit");
+        Assert.DoesNotContain(targetGroup.Waypoints.SelectMany(w => w.Tasks), t => t.Id == "CarpetBombing");
+    }
+
+    [Fact]
+    public void MultiroleTransportHelicopterPreservesAttackAndReconRoutes()
+    {
+        var attackMission = GenerateCustomEscortMission("EscortHelicopter", "HelicopterTransport", "AttackObjectiveFromAir");
+        var attackGroup = GetObjectiveTargetGroup(attackMission);
+        Assert.Equal("CAS", attackGroup.Task);
+        Assert.DoesNotContain(attackGroup.Waypoints.Last().Tasks, t => t.Id == "Land");
+
+        var reconMission = GenerateCustomEscortMission("EscortHelicopter", "HelicopterTransport", "ReconObjectiveFromAir");
+        var reconGroup = GetObjectiveTargetGroup(reconMission);
+        Assert.DoesNotContain(reconGroup.Waypoints.Last().Tasks, t => t.Id == "Land");
+    }
+
+    [Theory]
+    [InlineData("InsertAtObjective")]
+    [InlineData("InsertAtObjectiveFromAir")]
+    [InlineData("InsertAtObjectiveFromAirbase")]
+    [InlineData("AttackObjective")]
+    [InlineData("AttackObjectiveFromAir")]
+    [InlineData("AttackObjectiveFromAirbase")]
+    [InlineData("ReconObjective")]
+    [InlineData("ReconObjectiveFromAir")]
+    [InlineData("ReconObjectiveFromAirbase")]
+    public void EscortOriginBehaviorsAreRestrictedToEscortTasks(string behaviorId)
+    {
+        var behavior = fixture.Db.GetEntry<DBEntryObjectiveTargetBehavior>(behaviorId);
+        Assert.NotNull(behavior);
+
+        foreach (DBEntryObjectiveTask task in fixture.Db.GetAllEntries<DBEntryObjectiveTask>())
+        {
+            if (task.IsEscort())
+                Assert.DoesNotContain(task.ID, behavior.InvalidTasks);
+            else
+                Assert.Contains(task.ID, behavior.InvalidTasks);
+        }
+    }
+
     private DCSMission GenerateCustomEscortMission(string taskId, string targetId, string behaviorId)
     {
         var templatePath = Path.Combine(Path.GetTempPath(), $"escort-test-{Guid.NewGuid():N}.brt");
