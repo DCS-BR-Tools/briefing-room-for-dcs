@@ -43,6 +43,24 @@ namespace BriefingRoom4DCS.Generator.Mission.Objectives
 
             // Get units with validation
             ObjectiveCreationHelpers.GetUnitsWithValidation(ctx);
+
+            var presetDB = ctx.Task.HasPreset ? briefingRoom.Database.GetEntry<DBEntryObjectivePreset>(ctx.Task.Preset) : null;
+            if (presetDB != null && presetDB.DynamicEscortBehavior && ctx.UnitDBs.FirstOrDefault() is DBEntryAircraft aircraftDB)
+            {
+                string newBehaviorId = ResolveDynamicEscortBehaviorId(targetBehaviorDB.Location, aircraftDB, targetBehaviorDB.Destination);
+                if (newBehaviorId != null)
+                {
+                    targetBehaviorDB = briefingRoom.Database.GetEntry<DBEntryObjectiveTargetBehavior>(newBehaviorId);
+                    ctx.TargetBehaviorDB = targetBehaviorDB;
+                    if (newBehaviorId.StartsWith("Attack"))
+                        ctx.ExtraSettings["DCSTask"] = ResolveGroundAttackTask(aircraftDB, ctx.Mission.TemplateRecord.ContextDecade);
+
+                    int dynamicBehaviorIndex = ObjectiveUtils.GetTemplateObjectiveIndex(ctx.Mission.TemplateRecord?.Objectives, ctx.Task);
+                    if (dynamicBehaviorIndex < 0)
+                        dynamicBehaviorIndex = ctx.ObjectiveIndex;
+                    ctx.Mission.SetValue(ObjectiveUtils.DynamicBehaviorKey(dynamicBehaviorIndex), newBehaviorId);
+                }
+            }
             // Get transport origin and destination for escort
             var (originAirbase, unitCoordinates) = targetBehaviorDB.Location == DBEntryObjectiveTargetBehaviorLocation.PlayerAirbase && targetDB.UnitCategory.IsAircraft()
                 ? (ctx.Mission.PlayerAirbase, ctx.Mission.PlayerAirbase.Coordinates)
@@ -51,6 +69,8 @@ namespace BriefingRoom4DCS.Generator.Mission.Objectives
                 unitCoordinates = ObjectiveUtils.PlaceInAirbase(briefingRoom, ref ctx.Mission, ctx.ExtraSettings, targetBehaviorDB, unitCoordinates, ctx.UnitCount, ctx.UnitDBs.First(), true);
             
             var (airbase, destinationPoint) = ObjectiveTransportUtils.GetTransportDestination(briefingRoom, ref ctx.Mission, targetBehaviorDB.Location, targetBehaviorDB.Destination, unitCoordinates, objectiveCoordinates, task.TransportDistance, originAirbase?.DCSID ?? -1, true, ctx.ObjectiveTargetUnitFamily.GetUnitCategory(), targetBehaviorDB.ID.StartsWith("ToFrontLine"));
+            if (airbase == null && targetDB.UnitCategory == UnitCategory.Plane && targetBehaviorDB.ID.StartsWith("Insert"))
+                (airbase, destinationPoint) = ResolveFixedWingInsertionDestination(briefingRoom, ref ctx.Mission, ctx, targetBehaviorDB.Location, originAirbase, unitCoordinates, objectiveCoordinates, destinationPoint);
             if (airbase != null)
                 ctx.ExtraSettings.Add("EndAirbaseId", airbase.DCSID);
             ctx.ObjectiveCoordinates = destinationPoint;
@@ -63,8 +83,12 @@ namespace BriefingRoom4DCS.Generator.Mission.Objectives
 
             ObjectiveCreationHelpers.AddAircraftSpawnFlags(ctx);
 
+            var escortedAircraftDB = ctx.UnitDBs.FirstOrDefault() as DBEntryAircraft;
             var taskType = ctx.ObjectiveTargetUnitFamily switch
             {
+                _ when targetBehaviorDB.ID.StartsWith("Attack") => ResolveGroundAttackTask(escortedAircraftDB, ctx.Mission.TemplateRecord.ContextDecade),
+                _ when targetBehaviorDB.ID.StartsWith("Recon") => DCSTask.Reconnaissance,
+                _ when targetBehaviorDB.ID.StartsWith("Insert") => DCSTask.Transport,
                 UnitFamily.PlaneAttack or UnitFamily.PlaneBomber or UnitFamily.PlaneStrike => DCSTask.GroundAttack,
                 UnitFamily.PlaneSEAD => DCSTask.SEAD,
                 UnitFamily.HelicopterAttack => DCSTask.CAS,
@@ -72,11 +96,7 @@ namespace BriefingRoom4DCS.Generator.Mission.Objectives
                 UnitFamily.PlaneAWACS => DCSTask.AWACS,
                 UnitFamily.PlaneTankerBasket or UnitFamily.PlaneTankerBoom => DCSTask.Refueling,
                 UnitFamily.PlaneDrone => DCSTask.Reconnaissance,
-                UnitFamily.PlaneFighter or UnitFamily.PlaneInterceptor when targetBehaviorDB.ID.StartsWith("Recon") => DCSTask.Reconnaissance,
                 UnitFamily.PlaneFighter or UnitFamily.PlaneInterceptor => DCSTask.CAP,
-                _ when targetBehaviorDB.ID.StartsWith("Attack") => DCSTask.GroundAttack,
-                _ when targetBehaviorDB.ID.StartsWith("Recon") => DCSTask.Reconnaissance,
-                _ when targetBehaviorDB.ID.StartsWith("Insert") => DCSTask.Transport,
                 _ => DCSTask.Nothing
             };
             ctx.ExtraSettings.AddIfKeyUnused("DCSTask", taskType);
@@ -91,9 +111,17 @@ namespace BriefingRoom4DCS.Generator.Mission.Objectives
                 if (ctx.Mission.AirbaseDB.Find(x => x.DCSID == airbase.DCSID).Coalition == GeneratorTools.GetSpawnPointCoalition(ctx.Mission.TemplateRecord, Side.Enemy, true))
                     groupLua = ObjectiveCreationHelpers.GetAttackingAircraftGroupLua(ctx.ObjectiveTargetUnitFamily, groupLua);
             }
-            else if (ctx.ObjectiveTargetUnitFamily == UnitFamily.HelicopterTransport || ctx.ObjectiveTargetUnitFamily == UnitFamily.HelicopterUtility)
+            else if ((targetDB.UnitCategory == UnitCategory.Helicopter && targetBehaviorDB.ID.StartsWith("Insert")) ||
+                     ((ctx.ObjectiveTargetUnitFamily == UnitFamily.HelicopterTransport ||
+                       ctx.ObjectiveTargetUnitFamily == UnitFamily.HelicopterUtility) &&
+                      !targetBehaviorDB.ID.StartsWith("Attack") &&
+                      !targetBehaviorDB.ID.StartsWith("Recon")))
             {
                 groupLua = "HeloCombatDrop";
+            }
+            else if (airbase == null && groupLua == "AircraftLanding")
+            {
+                groupLua = "AircraftMoving";
             }
 
             if (ctx.UnitDBs.FirstOrDefault() is DBEntryAircraft escortedAircraft)
@@ -295,5 +323,148 @@ namespace BriefingRoom4DCS.Generator.Mission.Objectives
         /// </summary>
         internal static bool IsRampSpawnLocation(DBEntryObjectiveTargetBehaviorLocation location) =>
             Constants.AIRBASE_LOCATIONS.Contains(location) || location == DBEntryObjectiveTargetBehaviorLocation.PlayerAirbase;
+
+        /// <summary>
+        /// Resolves a task-specific escort target behavior ID while preserving the original origin location type.
+        /// Returns null when the behavior already specifies an explicit non-default destination (such as an airbase).
+        /// </summary>
+        internal static string ResolveDynamicEscortBehaviorId(
+            DBEntryObjectiveTargetBehaviorLocation location,
+            DBEntryAircraft aircraftDB,
+            DBEntryObjectiveTargetBehaviorLocation destination = DBEntryObjectiveTargetBehaviorLocation.Default)
+        {
+            if (destination != DBEntryObjectiveTargetBehaviorLocation.Default)
+                return null;
+
+            string behaviorPrefix = null;
+            if (aircraftDB.Tasks.Contains(DCSTask.GroundAttack) || aircraftDB.Tasks.Contains(DCSTask.CAS))
+                behaviorPrefix = "AttackObjective";
+            else if (aircraftDB.Tasks.Contains(DCSTask.Reconnaissance))
+                behaviorPrefix = "ReconObjective";
+            else if (aircraftDB.Tasks.Contains(DCSTask.Transport))
+                behaviorPrefix = "InsertAtObjective";
+
+            if (behaviorPrefix == null)
+                return null;
+
+            string behaviorSuffix = location switch
+            {
+                DBEntryObjectiveTargetBehaviorLocation.PlayerAirbase => "",
+                var loc when Constants.AIRBASE_LOCATIONS.Contains(loc) => "FromAirbase",
+                _ => "FromAir"
+            };
+
+            return $"{behaviorPrefix}{behaviorSuffix}";
+        }
+
+        /// <summary>
+        /// Selects a ground-attack <see cref="DCSTask"/> supported by <paramref name="aircraftDB"/> (preferring tasks
+        /// with available payloads for <paramref name="decade"/>) so multirole fighters receive air-to-ground ordnance.
+        /// </summary>
+        internal static DCSTask ResolveGroundAttackTask(DBEntryAircraft aircraftDB, Decade decade)
+        {
+            if (aircraftDB == null)
+                return DCSTask.GroundAttack;
+
+            bool isHelicopter = aircraftDB.Families != null &&
+                                aircraftDB.Families.Length > 0 &&
+                                aircraftDB.Families[0].GetUnitCategory() == UnitCategory.Helicopter;
+            DCSTask[] candidates = isHelicopter
+                ? [DCSTask.CAS, DCSTask.GroundAttack]
+                : [DCSTask.GroundAttack, DCSTask.CAS];
+
+            if (aircraftDB.Payloads != null && aircraftDB.Payloads.Count > 0)
+            {
+                foreach (var candidate in candidates)
+                {
+                    if (aircraftDB.Payloads.Any(p => p.tasks != null && p.tasks.Contains((int)candidate) && (int)p.decade <= (int)decade))
+                        return candidate;
+                }
+                foreach (var candidate in candidates)
+                {
+                    if (aircraftDB.Payloads.Any(p => p.tasks != null && p.tasks.Contains((int)candidate)))
+                        return candidate;
+                }
+            }
+
+            if (aircraftDB.Tasks != null)
+            {
+                foreach (var candidate in candidates)
+                {
+                    if (aircraftDB.Tasks.Contains(candidate))
+                        return candidate;
+                }
+            }
+
+            return isHelicopter ? DCSTask.CAS : DCSTask.GroundAttack;
+        }
+
+        /// <summary>
+        /// Resolves a suitable friendly destination airfield for fixed-wing insertion behaviors (which have
+        /// <c>Destination=Default</c> in INI) so <c>AircraftLanding</c> receives valid airfield coordinates and <c>EndAirbaseId</c>.
+        /// </summary>
+        private static (DBEntryAirbase airbase, Coordinates destinationPoint) ResolveFixedWingInsertionDestination(
+            IBriefingRoom briefingRoom,
+            ref DCSMission mission,
+            ObjectiveContext ctx,
+            DBEntryObjectiveTargetBehaviorLocation originLocation,
+            DBEntryAirbase originAirbase,
+            Coordinates unitCoordinates,
+            Coordinates objectiveCoordinates,
+            Coordinates fallbackCoordinates)
+        {
+            var friendlyCoalition = GeneratorTools.GetSpawnPointCoalition(mission.TemplateRecord, Side.Ally, forceSide: true);
+            var rampOriginIds = new HashSet<int>();
+            if (originLocation == DBEntryObjectiveTargetBehaviorLocation.PlayerAirbase && originAirbase != null)
+                rampOriginIds.Add(originAirbase.DCSID);
+            if (ctx.ExtraSettings.TryGetValue("GroupAirbaseID", out var groupAirbaseObj) && groupAirbaseObj is int groupAirbaseId)
+                rampOriginIds.Add(groupAirbaseId);
+
+            var preferredExcludeIds = new HashSet<int>(rampOriginIds);
+            if (originAirbase != null)
+                preferredExcludeIds.Add(originAirbase.DCSID);
+
+            if (ctx.UnitDBs.FirstOrDefault() is DBEntryAircraft insertionAircraftDB)
+            {
+                try
+                {
+                    var (selectedAirbase, _, parkingCoords) = SpawnPointSelector.GetAirbaseAndParking(
+                        briefingRoom,
+                        mission,
+                        objectiveCoordinates,
+                        ctx.UnitCount,
+                        friendlyCoalition,
+                        insertionAircraftDB,
+                        preferredExcludeIds.ToArray());
+                    if (friendlyCoalition.HasValue)
+                        mission.PopulatedAirbaseIds[friendlyCoalition.Value].Add(selectedAirbase.DCSID);
+                    var destCoords = parkingCoords.Count > 0 ? Toolbox.RandomFrom(parkingCoords) : selectedAirbase.Coordinates;
+                    return (selectedAirbase, destCoords);
+                }
+                catch (BriefingRoomException)
+                {
+                    // Fall through to compatible friendly runway fallback when parking demand cannot be satisfied.
+                }
+            }
+
+            double minAirSpawnSeparationMeters = briefingRoom.Database.Common.DropOffDistanceMeters * 10;
+            var fallbackAirbase = mission.AirbaseDB
+                .Where(a => !rampOriginIds.Contains(a.DCSID) &&
+                            (friendlyCoalition == null || friendlyCoalition == Coalition.Neutral || a.Coalition == friendlyCoalition) &&
+                            (a.RunwayLengthFt > 0 || a.ParkingSpots.Any(p => p.ParkingType != ParkingSpotType.HelicopterOnly && p.ParkingType != ParkingSpotType.Unknown)) &&
+                            (rampOriginIds.Count > 0 || unitCoordinates.GetDistanceFrom(a.Coordinates) > minAirSpawnSeparationMeters))
+                .OrderBy(a => preferredExcludeIds.Contains(a.DCSID) ? 1 : 0)
+                .ThenBy(a => objectiveCoordinates.GetDistanceFrom(a.Coordinates))
+                .FirstOrDefault();
+
+            if (fallbackAirbase != null)
+            {
+                if (friendlyCoalition.HasValue)
+                    mission.PopulatedAirbaseIds[friendlyCoalition.Value].Add(fallbackAirbase.DCSID);
+                return (fallbackAirbase, fallbackAirbase.Coordinates);
+            }
+
+            return (null, fallbackCoordinates);
+        }
     }
 }
