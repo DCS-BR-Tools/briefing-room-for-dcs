@@ -5,7 +5,10 @@
             "HelicopterAttack"
         ],
         "lowPolly": false,
-        "playerControllable": false
+        "playerControllable": false,
+        "operators": {
+            "Russia": [2010, 2020]
+        }
     },
     {
         "type": "CH_Ka52K",
@@ -13,6 +16,9 @@
             "HelicopterAttack"
         ],
         "lowPolly": false,
-        "playerControllable": false
+        "playerControllable": false,
+        "operators": {
+            "Russia": [2010, 2020]
+        }
     }
 ]

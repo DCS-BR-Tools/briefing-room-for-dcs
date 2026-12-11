@@ -8,13 +8,7 @@
     "shape": "CJ-10",
     "detectionRange": 2000000,
     "threatRangeMin": 20000,
-    "threatRange": 2000000,
-    "operators": {
-      "China": [
-        2000,
-        2020
-      ]
-    }
+    "threatRange": 2000000
   },
   {
     "type": "CH_HQ22_LN",
@@ -25,13 +19,7 @@
     "shape": "HQ22_LN",
     "detectionRange": 0,
     "threatRangeMin": 5000,
-    "threatRange": 170000,
-    "operators": {
-      "China": [
-        2010,
-        2020
-      ]
-    }
+    "threatRange": 170000
   },
   {
     "type": "CH_HQ22_SR",
@@ -41,13 +29,7 @@
     "module": "Military Asset Pack China by Currenthill",
     "shape": "HQ22_SR",
     "detectionRange": 240000,
-    "threatRange": 0,
-    "operators": {
-      "China": [
-        2010,
-        2020
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "CH_HQ22_STR",
@@ -57,13 +39,7 @@
     "module": "Military Asset Pack China by Currenthill",
     "shape": "HQ22_STR",
     "detectionRange": 200000,
-    "threatRange": 0,
-    "operators": {
-      "China": [
-        2010,
-        2020
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "CH_LD3000",
@@ -73,13 +49,7 @@
     "module": "Military Asset Pack China by Currenthill",
     "shape": "LD-3000",
     "detectionRange": 15000,
-    "threatRange": 3000,
-    "operators": {
-      "China": [
-        2020,
-        2020
-      ]
-    }
+    "threatRange": 3000
   },
   {
     "type": "CH_LD3000_stationary",
@@ -89,13 +59,7 @@
     "module": "Military Asset Pack China by Currenthill",
     "shape": "LD-3000-stationary",
     "detectionRange": 15000,
-    "threatRange": 3000,
-    "operators": {
-      "China": [
-        2020,
-        2020
-      ]
-    }
+    "threatRange": 3000
   },
   {
     "type": "CH_PCL181",
@@ -106,13 +70,7 @@
     "shape": "PCL-181",
     "detectionRange": 0,
     "threatRangeMin": 3000,
-    "threatRange": 40000,
-    "operators": {
-      "China": [
-        2010,
-        2020
-      ]
-    }
+    "threatRange": 40000
   },
   {
     "type": "CH_PGZ09",
@@ -123,13 +81,7 @@
     "shape": "PGZ-09",
     "detectionRange": 20000,
     "threatRangeMin": 50,
-    "threatRange": 4000,
-    "operators": {
-      "China": [
-        2000,
-        2020
-      ]
-    }
+    "threatRange": 4000
   },
   {
     "type": "CH_ZBD04A-AT",
@@ -140,13 +92,7 @@
     "shape": "ZBD-04A-AT",
     "detectionRange": 0,
     "threatRangeMin": 1000,
-    "threatRange": 10000,
-    "operators": {
-      "China": [
-        1990,
-        2020
-      ]
-    }
+    "threatRange": 10000
   },
   {
     "type": "CH_ZTQ_15",
@@ -157,13 +103,7 @@
     "shape": "ZTQ-15",
     "detectionRange": 7000,
     "threatRangeMin": 100,
-    "threatRange": 4000,
-    "operators": {
-      "China": [
-        2010,
-        2020
-      ]
-    }
+    "threatRange": 4000
   },
   {
     "type": "HQ17A",
@@ -174,13 +114,7 @@
     "shape": "HQ-17A",
     "detectionRange": 45000,
     "threatRangeMin": 1500,
-    "threatRange": 20000,
-    "operators": {
-      "China": [
-        2010,
-        2020
-      ]
-    }
+    "threatRange": 20000
   },
   {
     "type": "PGL_625",
@@ -191,13 +125,7 @@
     "shape": "PGL_625",
     "detectionRange": 20000,
     "threatRangeMin": 500,
-    "threatRange": 10000,
-    "operators": {
-      "China": [
-        2000,
-        2020
-      ]
-    }
+    "threatRange": 10000
   },
   {
     "type": "ZTZ_99A2",
@@ -208,12 +136,6 @@
     "shape": "ZTZ_99A2",
     "detectionRange": 8000,
     "threatRangeMin": 100,
-    "threatRange": 5000,
-    "operators": {
-      "China": [
-        2010,
-        2020
-      ]
-    }
+    "threatRange": 5000
   }
 ]

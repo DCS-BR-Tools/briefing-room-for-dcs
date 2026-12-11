@@ -5,7 +5,10 @@
             "VehicleMissile"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "China": [2000, 2020]
+        }
     },
     {
         "type": "CH_HQ22_LN",
@@ -13,7 +16,10 @@
             "VehicleSAMLong"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "China": [2010, 2020]
+        }
     },
     {
         "type": "CH_HQ22_STR",
@@ -22,7 +28,10 @@
             "VehicleEWR"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "China": [2010, 2020]
+        }
     },
     {
         "type": "CH_HQ22_SR",
@@ -31,7 +40,10 @@
             "VehicleEWR"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "China": [2010, 2020]
+        }
     },
     {
         "type": "CH_LD3000",
@@ -39,7 +51,10 @@
             "VehicleAAA"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "China": [2020, 2020]
+        }
     },
     {
         "type": "CH_LD3000_stationary",
@@ -47,7 +62,10 @@
             "VehicleAAAStatic"
         ],
         "lowPolly": false,
-        "immovable": true
+        "immovable": true,
+        "operators": {
+            "China": [2020, 2020]
+        }
     },
     {
         "type": "CH_PCL181",
@@ -55,7 +73,10 @@
             "VehicleArtillery"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "China": [2010, 2020]
+        }
     },
     {
         "type": "CH_ZBD04A-AT",
@@ -63,7 +84,10 @@
             "VehicleAPC"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "China": [1990, 2020]
+        }
     },
     {
         "type": "HQ17A",
@@ -71,7 +95,10 @@
             "VehicleSAMShort"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "China": [2010, 2020]
+        }
     },
     {
         "type": "PGL_625",
@@ -79,7 +106,10 @@
             "VehicleAAA"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "China": [2000, 2020]
+        }
     },
     {
         "type": "CH_PGZ09",
@@ -87,7 +117,10 @@
             "VehicleAAA"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "China": [2000, 2020]
+        }
     },
     {
         "type": "CH_ZTQ_15",
@@ -95,7 +128,10 @@
             "VehicleMBT"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "China": [2010, 2020]
+        }
     },
     {
         "type": "ZTZ_99A2",
@@ -103,6 +139,9 @@
             "VehicleMBT"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "China": [2010, 2020]
+        }
     }
 ]

@@ -3,12 +3,24 @@
     "type": "AH-6J",
     "families": ["HelicopterAttack"],
     "lowPolly": false,
-    "playerControllable": true
+    "playerControllable": true,
+    "operators": {
+      "USA": [1980, 2020],
+      "SouthKorea": [1980, 2020],
+      "Thailand": [1980, 2020],
+      "Jordan": [2010, 2020],
+      "SaudiArabia": [2010, 2020]
+    }
   },
   {
     "type": "MH-6J",
     "families": ["HelicopterUtility", "HelicopterTransport"],
     "lowPolly": false,
-    "playerControllable": true
+    "playerControllable": true,
+    "operators": {
+      "USA": [1980, 2020],
+      "SouthKorea": [1980, 2020],
+      "Thailand": [1980, 2020]
+    }
   }
 ]

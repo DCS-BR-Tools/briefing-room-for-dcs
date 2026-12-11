@@ -6,7 +6,17 @@
             "PlaneInterceptor"
         ],
         "lowPolly": false,
-        "playerControllable": true
+        "playerControllable": true,
+        "operators": {
+            "Pakistan": [1980, 2020],
+            "Australia": [1980, 1990],
+            "Argentina": [1980, 1990],
+            "France": [1980, 1990],
+            "Brazil": [1980, 1990],
+            "Israel": [1980, 1990],
+            "Lebanon": [1980, 1990],
+            "SouthAfrica": [1980, 1990]
+        }
     },
     {
         "type": "VSN_MirageIIIC_AG",
@@ -14,7 +24,17 @@
             "PlaneStrike"
         ],
         "lowPolly": false,
-        "playerControllable": true
+        "playerControllable": true,
+        "operators": {
+            "Pakistan": [1980, 2020],
+            "Australia": [1980, 1990],
+            "Argentina": [1980, 1990],
+            "France": [1980, 1990],
+            "Brazil": [1980, 1990],
+            "Israel": [1980, 1990],
+            "Lebanon": [1980, 1990],
+            "SouthAfrica": [1980, 1990]
+        }
     },
     {
         "type": "VSN_MirageIIIS",
@@ -24,6 +44,16 @@
             "PlaneStrike"
         ],
         "lowPolly": false,
-        "playerControllable": true
+        "playerControllable": true,
+        "operators": {
+            "Pakistan": [1980, 2020],
+            "Australia": [1980, 1990],
+            "Argentina": [1980, 1990],
+            "France": [1980, 1990],
+            "Brazil": [1980, 1990],
+            "Israel": [1980, 1990],
+            "Lebanon": [1980, 1990],
+            "SouthAfrica": [1980, 1990]
+        }
     }
 ]

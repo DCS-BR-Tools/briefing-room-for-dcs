@@ -3,12 +3,18 @@
         "type": "Strb90",
         "families": ["ShipTransport"],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Sweden": [1990, 2020]
+        }
     },
     {
         "type": "HSwMS_Visby",
         "families": ["ShipCruiser"],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Sweden": [2000, 2020]
+        }
     }
 ]

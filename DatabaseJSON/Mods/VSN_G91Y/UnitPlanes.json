@@ -4673,12 +4673,6 @@
     "maxAlt": 14375,
     "cruiseSpeed": 232,
     "shape": "VSN_G91Y",
-    "width": 9.01,
-    "operators": {
-      "Italy": [
-        1960,
-        1990
-      ]
-    }
+    "width": 9.01
   }
 ]

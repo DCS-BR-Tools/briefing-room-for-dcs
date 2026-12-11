@@ -14,12 +14,6 @@
     "shape": "vap_us_seafloat",
     "helicopterStorage": 4,
     "detectionRange": 0,
-    "threatRange": 0,
-    "operators": {
-      "USA": [
-        1950,
-        1970
-      ]
-    }
+    "threatRange": 0
   }
 ]

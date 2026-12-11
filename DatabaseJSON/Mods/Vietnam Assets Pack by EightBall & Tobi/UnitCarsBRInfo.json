@@ -5,7 +5,10 @@
             "VehicleTransport"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [1950, 1970]
+        }
     },
     {
         "type": "vap_mutt",
@@ -13,7 +16,37 @@
             "VehicleTransport"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Argentina": [1950, 1990],
+            "Bahrain": [1950, 1990],
+            "Brazil": [1950, 1990],
+            "Canada": [1950, 1990],
+            "Chile": [1950, 1990],
+            "Denmark": [1950, 1990],
+            "Egypt": [1950, 1990],
+            "France": [1950, 1990],
+            "Greece": [1950, 1990],
+            "Indonesia": [1950, 1990],
+            "Israel": [1950, 1990],
+            "Jordan": [1950, 1990],
+            "Kuwait": [1950, 1990],
+            "Lebanon": [1950, 1990],
+            "Libya": [1950, 1990],
+            "Morocco": [1950, 1990],
+            "TheNetherlands": [1950, 1990],
+            "Pakistan": [1950, 1990],
+            "Portugal": [1950, 1990],
+            "SaudiArabia": [1950, 1990],
+            "SouthKorea": [1950, 1990],
+            "Spain": [1950, 1990],
+            "Thailand": [1950, 1990],
+            "Turkey": [1950, 1990],
+            "UK": [1950, 1990],
+            "USA": [1950, 1990],
+            "Vietnam": [1950, 1990],
+            "Yemen": [1950, 1990]
+        }
     },
     {
         "type": "vap_mutt_gun",
@@ -21,7 +54,37 @@
             "VehicleTransport"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Argentina": [1950, 1990],
+            "Bahrain": [1950, 1990],
+            "Brazil": [1950, 1990],
+            "Canada": [1950, 1990],
+            "Chile": [1950, 1990],
+            "Denmark": [1950, 1990],
+            "Egypt": [1950, 1990],
+            "France": [1950, 1990],
+            "Greece": [1950, 1990],
+            "Indonesia": [1950, 1990],
+            "Israel": [1950, 1990],
+            "Jordan": [1950, 1990],
+            "Kuwait": [1950, 1990],
+            "Lebanon": [1950, 1990],
+            "Libya": [1950, 1990],
+            "Morocco": [1950, 1990],
+            "TheNetherlands": [1950, 1990],
+            "Pakistan": [1950, 1990],
+            "Portugal": [1950, 1990],
+            "SaudiArabia": [1950, 1990],
+            "SouthKorea": [1950, 1990],
+            "Spain": [1950, 1990],
+            "Thailand": [1950, 1990],
+            "Turkey": [1950, 1990],
+            "UK": [1950, 1990],
+            "USA": [1950, 1990],
+            "Vietnam": [1950, 1990],
+            "Yemen": [1950, 1990]
+        }
     },
     {
         "type": "vap_m35_truck",
@@ -29,7 +92,34 @@
             "VehicleTransport"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Argentina": [1950, 2000],
+            "Austria": [1950, 2000],
+            "Brazil": [1950, 2000],
+            "Canada": [1950, 2000],
+            "Chile": [1950, 2000],
+            "Denmark": [1950, 2000],
+            "Egypt": [1950, 2000],
+            "Georgia": [1950, 2000],
+            "Greece": [1950, 2000],
+            "Iran": [1950, 2000],
+            "Israel": [1950, 2000],
+            "Jordan": [1950, 2000],
+            "Lebanon": [1950, 2000],
+            "Morocco": [1950, 2000],
+            "Norway": [1950, 2000],
+            "Pakistan": [1950, 2000],
+            "Portugal": [1950, 2000],
+            "SouthKorea": [1950, 2000],
+            "SaudiArabia": [1950, 2000],
+            "Sweden": [1950, 2000],
+            "Thailand": [1950, 2000],
+            "Turkey": [1950, 2000],
+            "Vietnam": [1950, 2000],
+            "Venezuela": [1950, 2000],
+            "USA": [1950, 2000]
+        }
     },
     {
         "type": "vap_type63_mlrs",
@@ -38,7 +128,24 @@
             "VehicleArtillery"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "China": [1960, 2020],
+            "Egypt": [1960, 2020],
+            "Ethiopia": [1960, 2020],
+            "Indonesia": [1960, 2020],
+            "Iran": [1960, 2020],
+            "Iraq": [1960, 2020],
+            "Jordan": [1960, 2020],
+            "NorthKorea": [1960, 2020],
+            "Libya": [1960, 2020],
+            "Pakistan": [1960, 2020],
+            "SouthAfrica": [1960, 2020],
+            "Syria": [1960, 2020],
+            "Turkey": [1960, 2020],
+            "Venezuela": [1960, 2020],
+            "Vietnam": [1960, 2020]
+        }
     },
     {
         "type": "vap_vc_zil",
@@ -46,7 +153,12 @@
             "VehicleTransport"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Russia": [1940, 1980],
+            "Vietnam": [1940, 1980],
+            "China": [1940, 1980]
+        }
     },
     {
         "type": "vap_vc_zis",
@@ -54,7 +166,12 @@
             "VehicleTransport"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Russia": [1940, 1980],
+            "Vietnam": [1940, 1980],
+            "China": [1940, 1980]
+        }
     },
     {
         "type": "vap_zis_150_aa",
@@ -62,7 +179,12 @@
             "VehicleAAA"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Russia": [1940, 1980],
+            "Vietnam": [1940, 1980],
+            "China": [1940, 1980]
+        }
     },
     {
         "type": "vap_vc_bicycle",
@@ -70,7 +192,10 @@
             "VehicleTransport"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Vietnam": [1940, 1980]
+        }
     },
     {
         "type": "vap_vc_bicycle_mortar",
@@ -78,7 +203,10 @@
             "VehicleTransport"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Vietnam": [1940, 1980]
+        }
     },
     {
         "type": "vap_vc_bicycle_ak",
@@ -86,7 +214,10 @@
             "VehicleTransport"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Vietnam": [1940, 1980]
+        }
     },
     {
         "type": "vap_us_hooch_LP",
@@ -94,7 +225,10 @@
             "VehicleStatic"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [1950, 1970]
+        }
     },
     {
         "type": "vap_ammo_50cal_line",
@@ -102,7 +236,10 @@
             "VehicleStatic"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [1950, 1970]
+        }
     },
     {
         "type": "vap_ammo_50cal_pack",
@@ -110,7 +247,10 @@
             "VehicleStatic"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [1950, 1970]
+        }
     },
     {
         "type": "vap_barrels_line",
@@ -118,7 +258,10 @@
             "VehicleStatic"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "ALL": [1950, 1970]
+        }
     },
     {
         "type": "vap_barrels",
@@ -126,7 +269,10 @@
             "VehicleStatic"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "ALL": [1950, 1970]
+        }
     },
     {
         "type": "vap_ammo_box_pile",
@@ -134,7 +280,10 @@
             "VehicleStatic"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "ALL": [1950, 1970]
+        }
     },
     {
         "type": "vap_ammo_box_wood_long",
@@ -142,7 +291,10 @@
             "VehicleStatic"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "ALL": [1950, 1970]
+        }
     },
     {
         "type": "vap_ammo_box_wood_small",
@@ -150,7 +302,10 @@
             "VehicleStatic"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "ALL": [1950, 1970]
+        }
     },
     {
         "type": "vap_barrel_red",
@@ -158,7 +313,10 @@
             "VehicleStatic"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "ALL": [1950, 1970]
+        }
     },
     {
         "type": "vap_barrel_green",
@@ -166,7 +324,10 @@
             "VehicleStatic"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "ALL": [1950, 1970]
+        }
     },
     {
         "type": "vap_mre_boxes",
@@ -174,7 +335,10 @@
             "VehicleStatic"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "ALL": [1950, 1970]
+        }
     },
     {
         "type": "vap_mixed_cargo_1",
@@ -182,7 +346,10 @@
             "VehicleStatic"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "ALL": [1950, 1970]
+        }
     },
     {
         "type": "vap_mixed_cargo_2",
@@ -190,7 +357,10 @@
             "VehicleStatic"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "ALL": [1950, 1970]
+        }
     },
     {
         "type": "vap_watchtower",
@@ -198,7 +368,10 @@
             "VehicleStatic"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "ALL": [1950, 1970]
+        }
     },
     {
         "type": "vap_house_high",
@@ -206,7 +379,10 @@
             "VehicleStatic"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "ALL": [1950, 1970]
+        }
     },
     {
         "type": "vap_house_long",
@@ -214,7 +390,10 @@
             "VehicleStatic"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "ALL": [1950, 1970]
+        }
     },
     {
         "type": "vap_house_small",
@@ -222,7 +401,10 @@
             "VehicleStatic"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "ALL": [1950, 1970]
+        }
     },
     {
         "type": "vap_house_T",
@@ -230,7 +412,10 @@
             "VehicleStatic"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "ALL": [1950, 1970]
+        }
     },
     {
         "type": "vap_house_tiny",
@@ -238,7 +423,10 @@
             "VehicleStatic"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "ALL": [1950, 1970]
+        }
     },
     {
         "type": "vap_house1",
@@ -246,7 +434,10 @@
             "VehicleStatic"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "ALL": [1950, 1970]
+        }
     },
     {
         "type": "vap_us_hooch_radio",
@@ -254,7 +445,10 @@
             "VehicleStatic"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [1950, 1970]
+        }
     },
     {
         "type": "vap_us_hooch_closed",
@@ -262,7 +456,10 @@
             "VehicleStatic"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [1950, 1970]
+        }
     },
     {
         "type": "vap_vc_bunker_single",
@@ -270,7 +467,10 @@
             "VehicleStatic"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Vietnam": [1950, 1970]
+        }
     },
     {
         "type": "vap_vc_mg_nest",
@@ -278,6 +478,9 @@
             "VehicleStatic"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Vietnam": [1950, 1970]
+        }
     }
 ]

@@ -4223,25 +4223,7 @@
     "maxAlt": 15100,
     "cruiseSpeed": 237,
     "shape": "VSN_F80C",
-    "width": 11.81,
-    "operators": {
-      "USA": [
-        1940,
-        1950
-      ],
-      "Brazil": [
-        1950,
-        1970
-      ],
-      "Chile": [
-        1950,
-        1970
-      ],
-      "Peru": [
-        1950,
-        1970
-      ]
-    }
+    "width": 11.81
   },
   {
     "type": "VSN_RF80A",
@@ -7992,24 +7974,6 @@
     "maxAlt": 15100,
     "cruiseSpeed": 237,
     "shape": "VSN_RF80A",
-    "width": 11.9,
-    "operators": {
-      "USA": [
-        1940,
-        1950
-      ],
-      "Brazil": [
-        1950,
-        1970
-      ],
-      "Chile": [
-        1950,
-        1970
-      ],
-      "Peru": [
-        1950,
-        1970
-      ]
-    }
+    "width": 11.9
   }
 ]

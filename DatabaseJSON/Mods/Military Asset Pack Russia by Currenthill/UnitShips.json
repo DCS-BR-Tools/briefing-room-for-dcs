@@ -16,13 +16,7 @@
     "planeStorage": 0,
     "detectionRange": 150000,
     "threatRangeMin": 500,
-    "threatRange": 150000,
-    "operators": {
-      "Russia": [
-        2010,
-        2020
-      ]
-    }
+    "threatRange": 150000
   },
   {
     "type": "CH_Grigorovich_AShM",
@@ -41,13 +35,7 @@
     "planeStorage": 0,
     "detectionRange": 300000,
     "threatRangeMin": 1500,
-    "threatRange": 70000,
-    "operators": {
-      "Russia": [
-        2010,
-        2020
-      ]
-    }
+    "threatRange": 70000
   },
   {
     "type": "CH_Grigorovich_LACM",
@@ -66,13 +54,7 @@
     "planeStorage": 0,
     "detectionRange": 300000,
     "threatRangeMin": 1500,
-    "threatRange": 70000,
-    "operators": {
-      "Russia": [
-        2010,
-        2020
-      ]
-    }
+    "threatRange": 70000
   },
   {
     "type": "CH_Project22160",
@@ -91,13 +73,7 @@
     "planeStorage": 0,
     "detectionRange": 80000,
     "threatRangeMin": 500,
-    "threatRange": 8000,
-    "operators": {
-      "Russia": [
-        2010,
-        2020
-      ]
-    }
+    "threatRange": 8000
   },
   {
     "type": "CH_Steregushchiy",
@@ -116,13 +92,7 @@
     "planeStorage": 0,
     "detectionRange": 150000,
     "threatRangeMin": 1500,
-    "threatRange": 150000,
-    "operators": {
-      "Russia": [
-        2000,
-        2020
-      ]
-    }
+    "threatRange": 150000
   },
   {
     "type": "Karakurt_AShM",
@@ -138,13 +108,7 @@
     "planeStorage": 0,
     "detectionRange": 150000,
     "threatRangeMin": 1000,
-    "threatRange": 25000,
-    "operators": {
-      "Russia": [
-        2010,
-        2020
-      ]
-    }
+    "threatRange": 25000
   },
   {
     "type": "Karakurt_LACM",
@@ -160,12 +124,6 @@
     "planeStorage": 0,
     "detectionRange": 150000,
     "threatRangeMin": 1000,
-    "threatRange": 25000,
-    "operators": {
-      "Russia": [
-        2010,
-        2020
-      ]
-    }
+    "threatRange": 25000
   }
 ]

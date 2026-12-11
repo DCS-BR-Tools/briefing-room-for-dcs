@@ -3,7 +3,10 @@
         "type": "CH_LAVAD",
         "families": ["VehicleAAA"],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [1980, 2020]
+        }
     },
     {
         "type": "CH_M10",
@@ -11,7 +14,10 @@
             "VehicleMBT"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [2020, 2020]
+        }
     },
     {
         "type": "CH_M1A2SEPV3",
@@ -19,19 +25,29 @@
             "VehicleMBT"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [2010, 2020]
+        }
     },
     {
         "type": "CH_M551",
         "families": ["VehicleMBT"],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [1970, 2020]
+        }
     },
     {
         "type": "CH_M777LTH",
         "families": ["VehicleArtillery"],
         "lowPolly": false,
-        "immovable": true
+        "immovable": true,
+        "operators": {
+            "USA": [2000, 2020],
+            "Ukraine": [2020, 2020]
+        }
     },
     {
         "type": "CH_M777LTH_MTVR",
@@ -39,7 +55,11 @@
             "VehicleArtillery"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [2000, 2020],
+            "Ukraine": [2020, 2020]
+        }
     },
     {
         "type": "CH_MTVR",
@@ -47,7 +67,11 @@
             "VehicleTransport"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [2000, 2020],
+            "Ukraine": [2020, 2020]
+        }
     },
     {
         "type": "CH_OshkoshLATV_M2",
@@ -55,7 +79,11 @@
             "VehicleTransport"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [2010, 2020],
+            "Ukraine": [2020, 2020]
+        }
     },
     {
         "type": "CH_OshkoshLATV_MK19",
@@ -63,7 +91,11 @@
             "VehicleTransport"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [2010, 2020],
+            "Ukraine": [2020, 2020]
+        }
     },
     {
         "type": "CH_OshkoshMATV_M2",
@@ -71,7 +103,11 @@
             "VehicleTransport"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [2000, 2020],
+            "Ukraine": [2020, 2020]
+        }
     },
     {
         "type": "CH_OshkoshMATV_MK19",
@@ -79,7 +115,11 @@
             "VehicleTransport"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [2000, 2020],
+            "Ukraine": [2020, 2020]
+        }
     },
     {
         "type": "CH_USInfantry_FGM148",
@@ -87,7 +127,10 @@
             "Infantry"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [1990, 2020]
+        }
     },
     {
         "type": "CH_USInfantry_M136",
@@ -95,7 +138,10 @@
             "Infantry"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [1980, 2020]
+        }
     },
     {
         "type": "CH_USInfantry_M2",
@@ -103,7 +149,10 @@
             "Infantry"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [1930, 2020]
+        }
     },
     {
         "type": "CH_USInfantry_M82",
@@ -111,7 +160,10 @@
             "Infantry"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [1980, 2020]
+        }
     },
     {
         "type": "CH_USInfantry_MK19",
@@ -119,7 +171,10 @@
             "Infantry"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [1960, 2020]
+        }
     },
     {
         "type": "CH_USInfantry_M4",
@@ -127,7 +182,10 @@
             "Infantry"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [1990, 2020]
+        }
     },
     {
         "type": "CH_USInfantry_M240",
@@ -135,7 +193,10 @@
             "Infantry"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [1970, 2020]
+        }
     },
     {
         "type": "CH_USInfantry_M249",
@@ -143,7 +204,10 @@
             "Infantry"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [1980, 2020]
+        }
     },
     {
         "type": "CH_USInfantry_M4M203",
@@ -151,7 +215,10 @@
             "Infantry"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [1990, 2020]
+        }
     },
     {
         "type": "CH_USInfantry_FIM92",
@@ -159,7 +226,10 @@
             "InfantryMANPADS"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [1980, 2020]
+        }
     },
     {
         "type": "CH_USInfantry_M120",
@@ -167,7 +237,10 @@
             "Infantry"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [1990, 2020]
+        }
     },
     {
         "type": "CH_Centurion_C_RAM",
@@ -175,7 +248,10 @@
             "VehicleAAA"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [2000, 2020]
+        }
     },
     {
         "type": "M142_HIMARS_GLSDB",
@@ -183,7 +259,11 @@
             "VehicleArtillery"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [2020, 2020],
+            "Ukraine": [2020, 2020]
+        }
     },
     {
         "type": "M142_HIMARS_ATACMS",
@@ -191,7 +271,11 @@
             "VehicleArtillery"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [2010, 2020],
+            "Ukraine": [2020, 2020]
+        }
     },
     {
         "type": "M142_HIMARS_GMLRS",
@@ -199,102 +283,261 @@
             "VehicleArtillery"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [2000, 2020],
+            "Ukraine": [2020, 2020]
+        }
     },
     {
         "type": "M142_HIMARS_PRSM",
         "families": ["VehicleArtillery"],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [2020, 2020],
+            "Ukraine": [2020, 2020]
+        }
     },
     {
         "type": "M142_HIMARS_PRSM_ASHM",
         "families": ["VehicleArtillery"],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [2020, 2020],
+            "Ukraine": [2020, 2020]
+        }
     },
     {
         "type": "CH_M270A1_GLSDB",
         "families": ["VehicleArtillery"],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [2020, 2020],
+            "Ukraine": [2020, 2020],
+            "Finland": [2020, 2020],
+            "France": [2020, 2020],
+            "Germany": [2020, 2020],
+            "Italy": [2020, 2020],
+            "South Korea": [2020, 2020],
+            "UK": [2020, 2020]
+        }
     },
     {
         "type": "CH_M270A1_ATACMS",
         "families": ["VehicleArtillery"],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [1990, 2020],
+            "Ukraine": [1990, 2020],
+            "Finland": [1990, 2020],
+            "France": [1990, 2020],
+            "Germany": [1990, 2020],
+            "Italy": [1990, 2020],
+            "South Korea": [1990, 2020],
+            "UK": [1990, 2020]
+        }
     },
     {
         "type": "CH_M270A1_GMLRS",
         "families": ["VehicleArtillery"],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [2000, 2020],
+            "Ukraine": [2000, 2020],
+            "Finland": [2000, 2020],
+            "France": [2000, 2020],
+            "Germany": [2000, 2020],
+            "Italy": [2000, 2020],
+            "South Korea": [2000, 2020],
+            "UK": [2000, 2020]
+        }
     },
     {
         "type": "MIM104_M903_PAC2",
         "families": ["VehicleSAMLong"],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [2010, 2020],
+            "Ukraine": [2020, 2020],
+            "Germany": [2010, 2020],
+            "Greece": [2010, 2020],
+            "Israel": [2010, 2020],
+            "Japan": [2010, 2020],
+            "Poland": [2010, 2020],
+            "Spain": [2010, 2020],
+            "Romania": [2010, 2020],
+            "South Korea": [2010, 2020],
+            "Jordan": [2010, 2020],
+            "Saudi Arabia": [2010, 2020],
+            "United Arab Emirates": [2010, 2020]
+        }
     },
     {
         "type": "MIM104_M903_PAC3",
         "families": ["VehicleSAMLong"],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [2010, 2020],
+            "Ukraine": [2020, 2020],
+            "Germany": [2010, 2020],
+            "Greece": [2010, 2020],
+            "Israel": [2010, 2020],
+            "Japan": [2010, 2020],
+            "Poland": [2010, 2020],
+            "Spain": [2010, 2020],
+            "Romania": [2010, 2020],
+            "South Korea": [2010, 2020],
+            "Jordan": [2010, 2020],
+            "Saudi Arabia": [2010, 2020],
+            "United Arab Emirates": [2010, 2020]
+        }
     },
     {
         "type": "MIM104_ECS",
         "families": ["VehicleSAMLong"],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [2010, 2020],
+            "Ukraine": [2020, 2020],
+            "Germany": [2010, 2020],
+            "Greece": [2010, 2020],
+            "Israel": [2010, 2020],
+            "Japan": [2010, 2020],
+            "Poland": [2010, 2020],
+            "Spain": [2010, 2020],
+            "Romania": [2010, 2020],
+            "South Korea": [2010, 2020],
+            "Jordan": [2010, 2020],
+            "Saudi Arabia": [2010, 2020],
+            "United Arab Emirates": [2010, 2020]
+        }
     },
     {
         "type": "MIM104_ANMPQ65",
         "families": ["VehicleSAMLong"],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [2010, 2020],
+            "Ukraine": [2020, 2020],
+            "Germany": [2010, 2020],
+            "Greece": [2010, 2020],
+            "Israel": [2010, 2020],
+            "Japan": [2010, 2020],
+            "Poland": [2010, 2020],
+            "Spain": [2010, 2020],
+            "Romania": [2010, 2020],
+            "South Korea": [2010, 2020],
+            "Jordan": [2010, 2020],
+            "Saudi Arabia": [2010, 2020],
+            "United Arab Emirates": [2010, 2020]
+        }
     },
     {
         "type": "MIM104_ANMPQ65A",
         "families": ["VehicleSAMLong"],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [2010, 2020],
+            "Ukraine": [2020, 2020],
+            "Germany": [2010, 2020],
+            "Greece": [2010, 2020],
+            "Israel": [2010, 2020],
+            "Japan": [2010, 2020],
+            "Poland": [2010, 2020],
+            "Spain": [2010, 2020],
+            "Romania": [2010, 2020],
+            "South Korea": [2010, 2020],
+            "Jordan": [2010, 2020],
+            "Saudi Arabia": [2010, 2020],
+            "United Arab Emirates": [2010, 2020]
+        }
     },
     {
         "type": "MIM104_LTAMDS",
         "families": ["VehicleSAMLong"],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [2010, 2020],
+            "Ukraine": [2020, 2020],
+            "Germany": [2010, 2020],
+            "Greece": [2010, 2020],
+            "Israel": [2010, 2020],
+            "Japan": [2010, 2020],
+            "Poland": [2010, 2020],
+            "Spain": [2010, 2020],
+            "Romania": [2010, 2020],
+            "South Korea": [2010, 2020],
+            "Jordan": [2010, 2020],
+            "Saudi Arabia": [2010, 2020],
+            "United Arab Emirates": [2010, 2020]
+        }
     },
     {
         "type": "MIM104_EPP",
         "families": ["VehicleSAMLong"],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [2010, 2020],
+            "Ukraine": [2020, 2020],
+            "Germany": [2010, 2020],
+            "Greece": [2010, 2020],
+            "Israel": [2010, 2020],
+            "Japan": [2010, 2020],
+            "Poland": [2010, 2020],
+            "Spain": [2010, 2020],
+            "Romania": [2010, 2020],
+            "South Korea": [2010, 2020],
+            "Jordan": [2010, 2020],
+            "Saudi Arabia": [2010, 2020],
+            "United Arab Emirates": [2010, 2020]
+        }
     },
     {
         "type": "CH_NASAMS3_LN_AMRAAM_ER",
         "families": ["VehicleSAMMedium"],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [2020, 2020]
+        }
     },
     {
         "type": "CH_NASAMS3_LN_AIM9X2",
         "families": ["VehicleSAMMedium"],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [2020, 2020]
+        }
     },
     {
         "type": "CH_NASAMS3_SR",
         "families": ["VehicleSAMMedium"],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [2020, 2020]
+        }
     },
     {
         "type": "CH_NASAMS3_CP",
         "families": ["VehicleSAMMedium"],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [2020, 2020]
+        }
     }
 ]

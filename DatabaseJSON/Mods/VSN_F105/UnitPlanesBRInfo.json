@@ -7,7 +7,10 @@
             "PlaneStrike"
         ],
         "lowPolly": false,
-        "playerControllable": true
+        "playerControllable": true,
+        "operators": {
+            "USA": [1950, 1980]
+        }
     },
     {
         "type": "VSN_F105D",
@@ -17,6 +20,9 @@
             "PlaneStrike"
         ],
         "lowPolly": false,
-        "playerControllable": true
+        "playerControllable": true,
+        "operators": {
+            "USA": [1950, 1980]
+        }
     }
 ]

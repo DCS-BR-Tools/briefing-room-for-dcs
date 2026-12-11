@@ -3979,37 +3979,7 @@
     "maxAlt": 915,
     "cruiseSpeed": 278,
     "shape": "AH-1W",
-    "width": 14.64,
-    "operators": {
-      "USA": [
-        1980,
-        2020
-      ],
-      "Turkey": [
-        1990,
-        2020
-      ],
-      "USAFAggressors": [
-        1970,
-        2020
-      ],
-      "Israel": [
-        1970,
-        2020
-      ],
-      "Iran": [
-        1970,
-        2020
-      ],
-      "Jordan": [
-        1970,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        1970,
-        2020
-      ]
-    }
+    "width": 14.64
   },
   {
     "type": "AH-64A",
@@ -7784,49 +7754,7 @@
     "maxAlt": 3505,
     "cruiseSpeed": 296,
     "shape": "AH-64A",
-    "width": 14.63,
-    "operators": {
-      "USA": [
-        1980,
-        2010
-      ],
-      "UK": [
-        1980,
-        2010
-      ],
-      "USAFAggressors": [
-        1980,
-        2010
-      ],
-      "TheNetherlands": [
-        1990,
-        2010
-      ],
-      "Israel": [
-        1990,
-        2020
-      ],
-      "Egypt": [
-        1990,
-        2010
-      ],
-      "Greece": [
-        1990,
-        2020
-      ],
-      "SaudiArabia": [
-        1990,
-        2010
-      ],
-      "UnitedArabEmirates": [
-        1990,
-        2010
-      ],
-      "UnitedNationsPeacekeepers": [
-        1980,
-        2010
-      ]
-    }
+    "width": 14.63
   },
   {
     "type": "AH-64D",
@@ -11597,69 +11525,7 @@
     "maxAlt": 3505,
     "cruiseSpeed": 296,
     "shape": "AH-64D",
-    "width": 14.63,
-    "operators": {
-      "USA": [
-        1990,
-        2020
-      ],
-      "UK": [
-        2000,
-        2020
-      ],
-      "USAFAggressors": [
-        1990,
-        2020
-      ],
-      "TheNetherlands": [
-        2000,
-        2020
-      ],
-      "Israel": [
-        2000,
-        2020
-      ],
-      "Egypt": [
-        2010,
-        2020
-      ],
-      "Greece": [
-        2000,
-        2020
-      ],
-      "Japan": [
-        2000,
-        2020
-      ],
-      "SaudiArabia": [
-        2010,
-        2020
-      ],
-      "Indonesia": [
-        1990,
-        2020
-      ],
-      "Kuwait": [
-        2000,
-        2020
-      ],
-      "UnitedArabEmirates": [
-        2010,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        1990,
-        2020
-      ],
-      "Qatar": [
-        2010,
-        2020
-      ],
-      "SouthKorea": [
-        2010,
-        2020
-      ]
-    }
+    "width": 14.63
   },
   {
     "type": "AH-64D_BLK_II",
@@ -21851,61 +21717,7 @@
     "maxAlt": 3505,
     "cruiseSpeed": 296,
     "shape": "AH-64D_bl2",
-    "width": 14.63,
-    "operators": {
-      "USA": [
-        1990,
-        2020
-      ],
-      "UK": [
-        2000,
-        2020
-      ],
-      "TheNetherlands": [
-        2000,
-        2020
-      ],
-      "Israel": [
-        2000,
-        2020
-      ],
-      "Egypt": [
-        2010,
-        2020
-      ],
-      "Greece": [
-        2000,
-        2020
-      ],
-      "Japan": [
-        2000,
-        2020
-      ],
-      "SaudiArabia": [
-        2010,
-        2020
-      ],
-      "Indonesia": [
-        1990,
-        2020
-      ],
-      "Kuwait": [
-        2000,
-        2020
-      ],
-      "UnitedArabEmirates": [
-        2010,
-        2020
-      ],
-      "Qatar": [
-        2010,
-        2020
-      ],
-      "SouthKorea": [
-        2010,
-        2020
-      ]
-    }
+    "width": 14.63
   },
   {
     "type": "CH-47D",
@@ -26039,97 +25851,7 @@
     "maxAlt": 1675,
     "cruiseSpeed": 260,
     "shape": "CH-47D",
-    "width": 18.3,
-    "operators": {
-      "USA": [
-        1980,
-        2020
-      ],
-      "Turkey": [
-        2010,
-        2020
-      ],
-      "UK": [
-        1980,
-        2020
-      ],
-      "USAFAggressors": [
-        1980,
-        2020
-      ],
-      "Canada": [
-        1980,
-        2020
-      ],
-      "Spain": [
-        1980,
-        2020
-      ],
-      "TheNetherlands": [
-        2000,
-        2020
-      ],
-      "Italy": [
-        1980,
-        2020
-      ],
-      "Australia": [
-        1990,
-        2020
-      ],
-      "Egypt": [
-        1980,
-        2020
-      ],
-      "Greece": [
-        1980,
-        2020
-      ],
-      "Iran": [
-        1980,
-        2020
-      ],
-      "Japan": [
-        1990,
-        2020
-      ],
-      "SaudiArabia": [
-        2010,
-        2020
-      ],
-      "Thailand": [
-        1990,
-        2020
-      ],
-      "Morocco": [
-        1990,
-        2020
-      ],
-      "UnitedArabEmirates": [
-        2000,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        1980,
-        2020
-      ],
-      "Argentina": [
-        1980,
-        2000
-      ],
-      "Austria": [
-        2010,
-        2020
-      ],
-      "India": [
-        1980,
-        2020
-      ],
-      "SouthKorea": [
-        1990,
-        2020
-      ]
-    }
+    "width": 18.3
   },
   {
     "type": "CH-47Fbl1",
@@ -29960,97 +29682,7 @@
     "maxAlt": 1675,
     "cruiseSpeed": 260,
     "shape": "CH-47F_bl1",
-    "width": 18.3,
-    "operators": {
-      "USA": [
-        1980,
-        2020
-      ],
-      "Turkey": [
-        2010,
-        2020
-      ],
-      "UK": [
-        1980,
-        2020
-      ],
-      "USAFAggressors": [
-        1980,
-        2020
-      ],
-      "Canada": [
-        1980,
-        2020
-      ],
-      "Spain": [
-        1980,
-        2020
-      ],
-      "TheNetherlands": [
-        2000,
-        2020
-      ],
-      "Italy": [
-        1980,
-        2020
-      ],
-      "Australia": [
-        1990,
-        2020
-      ],
-      "Egypt": [
-        1980,
-        2020
-      ],
-      "Greece": [
-        1980,
-        2020
-      ],
-      "Iran": [
-        1980,
-        2020
-      ],
-      "Japan": [
-        1990,
-        2020
-      ],
-      "SaudiArabia": [
-        2010,
-        2020
-      ],
-      "Thailand": [
-        1990,
-        2020
-      ],
-      "Morocco": [
-        1990,
-        2020
-      ],
-      "UnitedArabEmirates": [
-        2000,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        1980,
-        2020
-      ],
-      "Argentina": [
-        1980,
-        2000
-      ],
-      "Austria": [
-        2010,
-        2020
-      ],
-      "India": [
-        1980,
-        2020
-      ],
-      "SouthKorea": [
-        1990,
-        2020
-      ]
-    }
+    "width": 18.3
   },
   {
     "type": "CH-53E",
@@ -33614,25 +33246,7 @@
     "maxAlt": 2895,
     "cruiseSpeed": 278,
     "shape": "CH-53E",
-    "width": 24.08,
-    "operators": {
-      "USA": [
-        1980,
-        2020
-      ],
-      "USAFAggressors": [
-        1980,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        1980,
-        2020
-      ],
-      "Japan": [
-        1990,
-        2020
-      ]
-    }
+    "width": 24.08
   },
   {
     "type": "CHAP_TigerUHT",
@@ -38001,25 +37615,7 @@
     "maxAlt": 3600,
     "cruiseSpeed": 265,
     "shape": "CHAP_TigerUHT",
-    "width": 13,
-    "operators": {
-      "Australia": [
-        1990,
-        2020
-      ],
-      "France": [
-        1990,
-        2020
-      ],
-      "Germany": [
-        1990,
-        2020
-      ],
-      "Spain": [
-        1990,
-        2020
-      ]
-    }
+    "width": 13
   },
   {
     "type": "Ka-27",
@@ -41599,61 +41195,7 @@
     "maxAlt": 2500,
     "cruiseSpeed": 230,
     "shape": "KA-27",
-    "width": 15.9,
-    "operators": {
-      "Russia": [
-        1980,
-        2020
-      ],
-      "Ukraine": [
-        1980,
-        2020
-      ],
-      "China": [
-        2000,
-        2020
-      ],
-      "India": [
-        1980,
-        2020
-      ],
-      "SouthKorea": [
-        1990,
-        2020
-      ],
-      "Syria": [
-        1990,
-        2020
-      ],
-      "Yemen": [
-        2000,
-        2020
-      ],
-      "Vietnam": [
-        2010,
-        2020
-      ],
-      "Yugoslavia": [
-        1980,
-        2020
-      ],
-      "USSR": [
-        1980,
-        2020
-      ],
-      "Algeria": [
-        1990,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        1980,
-        2020
-      ],
-      "Spain": [
-        1990,
-        2020
-      ]
-    }
+    "width": 15.9
   },
   {
     "type": "Ka-50",
@@ -46538,17 +46080,7 @@
     "maxAlt": 4000,
     "cruiseSpeed": 310,
     "shape": "KA-50",
-    "width": 14.4,
-    "operators": {
-      "Russia": [
-        1990,
-        2020
-      ],
-      "USSR": [
-        1990,
-        2020
-      ]
-    }
+    "width": 14.4
   },
   {
     "type": "Ka-50_3",
@@ -51679,17 +51211,7 @@
     "maxAlt": 4000,
     "cruiseSpeed": 310,
     "shape": "Ka-50_3",
-    "width": 14.4,
-    "operators": {
-      "Russia": [
-        1990,
-        2020
-      ],
-      "USSR": [
-        1990,
-        2020
-      ]
-    }
+    "width": 14.4
   },
   {
     "type": "Mi-24P",
@@ -57120,137 +56642,7 @@
     "maxAlt": 2200,
     "cruiseSpeed": 270,
     "shape": "Mi-24P",
-    "width": 17.3,
-    "operators": {
-      "Russia": [
-        1970,
-        2020
-      ],
-      "Ukraine": [
-        1970,
-        2020
-      ],
-      "Georgia": [
-        1990,
-        2020
-      ],
-      "Abkhazia": [
-        2000,
-        2020
-      ],
-      "Belarus": [
-        1970,
-        2020
-      ],
-      "Hungary": [
-        1980,
-        2020
-      ],
-      "Kazakhstan": [
-        1970,
-        2020
-      ],
-      "Sudan": [
-        1990,
-        2020
-      ],
-      "Indonesia": [
-        2000,
-        2020
-      ],
-      "Ethiopia": [
-        1990,
-        2020
-      ],
-      "USSR": [
-        1970,
-        2020
-      ],
-      "GDR": [
-        1970,
-        2020
-      ],
-      "Cyprus": [
-        2000,
-        2020
-      ],
-      "Nigeria": [
-        1970,
-        2020
-      ],
-      "Peru": [
-        1970,
-        2020
-      ],
-      "Algeria": [
-        2000,
-        2000
-      ],
-      "Bulgaria": [
-        1980,
-        2020
-      ],
-      "Croatia": [
-        1990,
-        2010
-      ],
-      "Cuba": [
-        1980,
-        2020
-      ],
-      "CzechRepublic": [
-        1970,
-        1990
-      ],
-      "Egypt": [
-        1990,
-        2020
-      ],
-      "India": [
-        1990,
-        2020
-      ],
-      "Iraq": [
-        1990,
-        2020
-      ],
-      "Libya": [
-        1990,
-        2020
-      ],
-      "NorthKorea": [
-        1990,
-        2020
-      ],
-      "Pakistan": [
-        1990,
-        2020
-      ],
-      "Poland": [
-        1990,
-        2020
-      ],
-      "Serbia": [
-        1990,
-        2010
-      ],
-      "Slovakia": [
-        1990,
-        2010
-      ],
-      "Syria": [
-        1990,
-        2020
-      ],
-      "Yemen": [
-        2000,
-        2020
-      ],
-      "Yugoslavia": [
-        1970,
-        2020
-      ]
-    }
+    "width": 17.3
   },
   {
     "type": "Mi-24V",
@@ -61668,149 +61060,7 @@
     "maxAlt": 2200,
     "cruiseSpeed": 270,
     "shape": "MI-24W",
-    "width": 17.3,
-    "operators": {
-      "Russia": [
-        1970,
-        2020
-      ],
-      "Ukraine": [
-        1970,
-        2020
-      ],
-      "Georgia": [
-        1990,
-        2020
-      ],
-      "Abkhazia": [
-        2000,
-        2020
-      ],
-      "SouthOssetia": [
-        1970,
-        2020
-      ],
-      "Belarus": [
-        1970,
-        2020
-      ],
-      "Bulgaria": [
-        1980,
-        2020
-      ],
-      "CzechRepublic": [
-        1970,
-        1990
-      ],
-      "Croatia": [
-        1990,
-        2010
-      ],
-      "Egypt": [
-        1990,
-        2020
-      ],
-      "Hungary": [
-        1980,
-        2020
-      ],
-      "India": [
-        1990,
-        2020
-      ],
-      "Kazakhstan": [
-        1970,
-        2020
-      ],
-      "Slovakia": [
-        1990,
-        2010
-      ],
-      "Syria": [
-        1990,
-        2020
-      ],
-      "Yemen": [
-        2000,
-        2020
-      ],
-      "Sudan": [
-        1990,
-        2020
-      ],
-      "Ethiopia": [
-        1990,
-        2020
-      ],
-      "USSR": [
-        1970,
-        2020
-      ],
-      "Algeria": [
-        2000,
-        2000
-      ],
-      "Cuba": [
-        1980,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        1970,
-        2020
-      ],
-      "Nigeria": [
-        1970,
-        2020
-      ],
-      "Peru": [
-        1970,
-        2020
-      ],
-      "Cyprus": [
-        2000,
-        2020
-      ],
-      "GDR": [
-        1970,
-        2020
-      ],
-      "Indonesia": [
-        2000,
-        2020
-      ],
-      "Iraq": [
-        1990,
-        2020
-      ],
-      "Libya": [
-        1990,
-        2020
-      ],
-      "NorthKorea": [
-        1990,
-        2020
-      ],
-      "Pakistan": [
-        1990,
-        2020
-      ],
-      "Poland": [
-        1990,
-        2020
-      ],
-      "Serbia": [
-        1990,
-        2010
-      ],
-      "Yugoslavia": [
-        1970,
-        2020
-      ],
-      "Afghanistan": [
-        1990,
-        2020
-      ]
-    }
+    "width": 17.3
   },
   {
     "type": "Mi-26",
@@ -65948,65 +65198,7 @@
     "maxAlt": 1000,
     "cruiseSpeed": 255,
     "shape": "MI-26",
-    "width": 32,
-    "operators": {
-      "Russia": [
-        1980,
-        2020
-      ],
-      "Ukraine": [
-        1990,
-        2020
-      ],
-      "Belarus": [
-        1980,
-        2020
-      ],
-      "China": [
-        1980,
-        2020
-      ],
-      "India": [
-        1980,
-        2020
-      ],
-      "Kazakhstan": [
-        1980,
-        2020
-      ],
-      "Venezuela": [
-        2010,
-        2020
-      ],
-      "Mexico": [
-        2000,
-        2020
-      ],
-      "Jordan": [
-        2020,
-        2020
-      ],
-      "USSR": [
-        1980,
-        2020
-      ],
-      "Algeria": [
-        2010,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        1980,
-        2020
-      ],
-      "Peru": [
-        1980,
-        2020
-      ],
-      "NorthKorea": [
-        1990,
-        2020
-      ]
-    }
+    "width": 32
   },
   {
     "type": "Mi-28N",
@@ -71372,25 +70564,7 @@
     "maxAlt": 2990,
     "cruiseSpeed": 261,
     "shape": "CHAP_Mi28N",
-    "width": 17.2,
-    "operators": {
-      "Russia": [
-        2000,
-        2020
-      ],
-      "Iraq": [
-        2010,
-        2020
-      ],
-      "Algeria": [
-        2000,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        2000,
-        2020
-      ]
-    }
+    "width": 17.2
   },
   {
     "type": "Mi-8MT",
@@ -77285,189 +76459,7 @@
     "maxAlt": 1850,
     "cruiseSpeed": 225,
     "shape": "MI-8MT",
-    "width": 21.33,
-    "operators": {
-      "Russia": [
-        1960,
-        2020
-      ],
-      "Ukraine": [
-        1960,
-        2020
-      ],
-      "Turkey": [
-        1960,
-        2020
-      ],
-      "Georgia": [
-        2010,
-        2020
-      ],
-      "Insurgents": [
-        2010,
-        2020
-      ],
-      "Abkhazia": [
-        1960,
-        2020
-      ],
-      "SouthOssetia": [
-        1960,
-        2020
-      ],
-      "Belarus": [
-        1960,
-        2020
-      ],
-      "Bulgaria": [
-        1960,
-        2020
-      ],
-      "CzechRepublic": [
-        1960,
-        2020
-      ],
-      "China": [
-        1970,
-        2020
-      ],
-      "Croatia": [
-        1960,
-        2020
-      ],
-      "Egypt": [
-        1960,
-        2020
-      ],
-      "Greece": [
-        1960,
-        2020
-      ],
-      "Hungary": [
-        1960,
-        2020
-      ],
-      "India": [
-        2010,
-        2020
-      ],
-      "Iran": [
-        2010,
-        2020
-      ],
-      "Kazakhstan": [
-        1960,
-        2020
-      ],
-      "Poland": [
-        2010,
-        2020
-      ],
-      "Romania": [
-        1960,
-        2020
-      ],
-      "Serbia": [
-        1960,
-        2020
-      ],
-      "Mexico": [
-        1990,
-        2020
-      ],
-      "Indonesia": [
-        1960,
-        2020
-      ],
-      "Chile": [
-        1960,
-        2020
-      ],
-      "USSR": [
-        1960,
-        2020
-      ],
-      "Algeria": [
-        1960,
-        2020
-      ],
-      "Cuba": [
-        1960,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        1960,
-        2020
-      ],
-      "Argentina": [
-        1960,
-        2020
-      ],
-      "Cyprus": [
-        1960,
-        2020
-      ],
-      "Slovenia": [
-        1960,
-        2020
-      ],
-      "Ghana": [
-        1960,
-        2020
-      ],
-      "Nigeria": [
-        1960,
-        2020
-      ],
-      "Peru": [
-        1960,
-        2020
-      ],
-      "Ecuador": [
-        1960,
-        2020
-      ],
-      "Ethiopia": [
-        1960,
-        2020
-      ],
-      "GDR": [
-        1960,
-        2020
-      ],
-      "Iraq": [
-        1960,
-        2020
-      ],
-      "Libya": [
-        1960,
-        2020
-      ],
-      "NorthKorea": [
-        1960,
-        2020
-      ],
-      "Pakistan": [
-        1960,
-        2020
-      ],
-      "Slovakia": [
-        1960,
-        2020
-      ],
-      "Sudan": [
-        1960,
-        2020
-      ],
-      "Syria": [
-        1960,
-        2020
-      ],
-      "Afghanistan": [
-        1960,
-        2020
-      ]
-    }
+    "width": 21.33
   },
   {
     "type": "OH-58D",
@@ -81173,53 +80165,7 @@
     "maxAlt": 6000,
     "cruiseSpeed": 195,
     "shape": "OH-58D",
-    "width": 10.53,
-    "operators": {
-      "USA": [
-        1990,
-        2020
-      ],
-      "USAFAggressors": [
-        1990,
-        2020
-      ],
-      "Croatia": [
-        2000,
-        2020
-      ],
-      "Iran": [
-        1990,
-        2020
-      ],
-      "SaudiArabia": [
-        2000,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        1990,
-        2020
-      ],
-      "Australia": [
-        2000,
-        2020
-      ],
-      "Austria": [
-        2000,
-        2020
-      ],
-      "Canada": [
-        2000,
-        2020
-      ],
-      "Greece": [
-        2000,
-        2020
-      ],
-      "Turkey": [
-        2000,
-        2020
-      ]
-    }
+    "width": 10.53
   },
   {
     "type": "OH58D",
@@ -114894,53 +113840,7 @@
     "maxAlt": 4267,
     "cruiseSpeed": 200,
     "shape": "OH58D",
-    "width": 10.668,
-    "operators": {
-      "USA": [
-        1990,
-        2020
-      ],
-      "USAFAggressors": [
-        1990,
-        2020
-      ],
-      "Croatia": [
-        2000,
-        2020
-      ],
-      "Iran": [
-        1990,
-        2020
-      ],
-      "SaudiArabia": [
-        2000,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        1990,
-        2020
-      ],
-      "Australia": [
-        2000,
-        2020
-      ],
-      "Austria": [
-        2000,
-        2020
-      ],
-      "Canada": [
-        2000,
-        2020
-      ],
-      "Greece": [
-        2000,
-        2020
-      ],
-      "Turkey": [
-        2000,
-        2020
-      ]
-    }
+    "width": 10.668
   },
   {
     "type": "SA342L",
@@ -131794,73 +130694,7 @@
     "maxAlt": 3040,
     "cruiseSpeed": 200,
     "shape": "SA342L",
-    "width": 10.5,
-    "operators": {
-      "UK": [
-        1970,
-        2020
-      ],
-      "France": [
-        1970,
-        2020
-      ],
-      "Egypt": [
-        1970,
-        2020
-      ],
-      "Iraq": [
-        1970,
-        2020
-      ],
-      "Serbia": [
-        1970,
-        2020
-      ],
-      "Syria": [
-        1970,
-        2020
-      ],
-      "Tunisia": [
-        1990,
-        2020
-      ],
-      "Morocco": [
-        1970,
-        2020
-      ],
-      "Indonesia": [
-        1970,
-        1990
-      ],
-      "Yugoslavia": [
-        1980,
-        1990
-      ],
-      "Kuwait": [
-        1970,
-        2020
-      ],
-      "Qatar": [
-        1980,
-        2020
-      ],
-      "UnitedArabEmirates": [
-        1980,
-        2020
-      ],
-      "Lebanon": [
-        1980,
-        2020
-      ],
-      "Cyprus": [
-        1990,
-        2020
-      ],
-      "Ecuador": [
-        1970,
-        1990
-      ]
-    }
+    "width": 10.5
   },
   {
     "type": "SA342M",
@@ -148635,73 +147469,7 @@
     "maxAlt": 3040,
     "cruiseSpeed": 200,
     "shape": "SA342M",
-    "width": 10.5,
-    "operators": {
-      "UK": [
-        1970,
-        2020
-      ],
-      "France": [
-        1970,
-        2020
-      ],
-      "Egypt": [
-        1970,
-        2020
-      ],
-      "Iraq": [
-        1970,
-        2020
-      ],
-      "Serbia": [
-        1970,
-        2020
-      ],
-      "Syria": [
-        1970,
-        2020
-      ],
-      "Tunisia": [
-        1990,
-        2020
-      ],
-      "Morocco": [
-        1970,
-        2020
-      ],
-      "Indonesia": [
-        1970,
-        1990
-      ],
-      "Yugoslavia": [
-        1980,
-        1990
-      ],
-      "Kuwait": [
-        1970,
-        2020
-      ],
-      "Qatar": [
-        1980,
-        2020
-      ],
-      "UnitedArabEmirates": [
-        1980,
-        2020
-      ],
-      "Lebanon": [
-        1980,
-        2020
-      ],
-      "Cyprus": [
-        1990,
-        2020
-      ],
-      "Ecuador": [
-        1970,
-        1990
-      ]
-    }
+    "width": 10.5
   },
   {
     "type": "SA342Minigun",
@@ -165444,73 +164212,7 @@
     "maxAlt": 3040,
     "cruiseSpeed": 200,
     "shape": "SA342Minigun",
-    "width": 10.5,
-    "operators": {
-      "UK": [
-        1970,
-        2020
-      ],
-      "France": [
-        1970,
-        2020
-      ],
-      "Egypt": [
-        1970,
-        2020
-      ],
-      "Iraq": [
-        1970,
-        2020
-      ],
-      "Serbia": [
-        1970,
-        2020
-      ],
-      "Syria": [
-        1970,
-        2020
-      ],
-      "Tunisia": [
-        1990,
-        2020
-      ],
-      "Morocco": [
-        1970,
-        2020
-      ],
-      "Indonesia": [
-        1970,
-        1990
-      ],
-      "Yugoslavia": [
-        1980,
-        1990
-      ],
-      "Kuwait": [
-        1970,
-        2020
-      ],
-      "Qatar": [
-        1980,
-        2020
-      ],
-      "UnitedArabEmirates": [
-        1980,
-        2020
-      ],
-      "Lebanon": [
-        1980,
-        2020
-      ],
-      "Cyprus": [
-        1990,
-        2020
-      ],
-      "Ecuador": [
-        1970,
-        1990
-      ]
-    }
+    "width": 10.5
   },
   {
     "type": "SA342Mistral",
@@ -169331,73 +168033,7 @@
     "maxAlt": 3040,
     "cruiseSpeed": 200,
     "shape": "SA342Mistral",
-    "width": 10.5,
-    "operators": {
-      "UK": [
-        1970,
-        2020
-      ],
-      "France": [
-        1970,
-        2020
-      ],
-      "Egypt": [
-        1970,
-        2020
-      ],
-      "Iraq": [
-        1970,
-        2020
-      ],
-      "Serbia": [
-        1970,
-        2020
-      ],
-      "Syria": [
-        1970,
-        2020
-      ],
-      "Tunisia": [
-        1990,
-        2020
-      ],
-      "Morocco": [
-        1970,
-        2020
-      ],
-      "Indonesia": [
-        1970,
-        1990
-      ],
-      "Yugoslavia": [
-        1980,
-        1990
-      ],
-      "Kuwait": [
-        1970,
-        2020
-      ],
-      "Qatar": [
-        1980,
-        2020
-      ],
-      "UnitedArabEmirates": [
-        1980,
-        2020
-      ],
-      "Lebanon": [
-        1980,
-        2020
-      ],
-      "Cyprus": [
-        1990,
-        2020
-      ],
-      "Ecuador": [
-        1970,
-        1990
-      ]
-    }
+    "width": 10.5
   },
   {
     "type": "SH-3W",
@@ -173507,77 +172143,7 @@
     "maxAlt": 2500,
     "cruiseSpeed": 222,
     "shape": "SH-3",
-    "width": 18.91,
-    "operators": {
-      "Argentina": [
-        1960,
-        2020
-      ],
-      "India": [
-        1960,
-        2020
-      ],
-      "Indonesia": [
-        1960,
-        2020
-      ],
-      "Iran": [
-        1960,
-        2020
-      ],
-      "Malaysia": [
-        1960,
-        2020
-      ],
-      "Peru": [
-        1960,
-        2020
-      ],
-      "Ukraine": [
-        1960,
-        2020
-      ],
-      "USA": [
-        1960,
-        2020
-      ],
-      "Venezuela": [
-        1960,
-        2020
-      ],
-      "Brazil": [
-        1960,
-        2010
-      ],
-      "Canada": [
-        1960,
-        2010
-      ],
-      "Denmark": [
-        1960,
-        2010
-      ],
-      "Iraq": [
-        1960,
-        2010
-      ],
-      "Italy": [
-        1960,
-        2010
-      ],
-      "Japan": [
-        1960,
-        2010
-      ],
-      "SaudiArabia": [
-        1960,
-        2010
-      ],
-      "Spain": [
-        1960,
-        2010
-      ]
-    }
+    "width": 18.91
   },
   {
     "type": "SH-60B",
@@ -177166,69 +175732,7 @@
     "maxAlt": 4510,
     "cruiseSpeed": 250,
     "shape": "SH-60B",
-    "width": 16.4,
-    "operators": {
-      "USA": [
-        1980,
-        2020
-      ],
-      "USAFAggressors": [
-        1980,
-        2020
-      ],
-      "Australia": [
-        1990,
-        2020
-      ],
-      "Greece": [
-        1990,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        1980,
-        2020
-      ],
-      "Brazil": [
-        1990,
-        2020
-      ],
-      "Denmark": [
-        1990,
-        2020
-      ],
-      "India": [
-        1990,
-        2020
-      ],
-      "Israel": [
-        1990,
-        2020
-      ],
-      "Japan": [
-        1990,
-        2020
-      ],
-      "SaudiArabia": [
-        1990,
-        2020
-      ],
-      "SouthKorea": [
-        1990,
-        2020
-      ],
-      "Spain": [
-        1990,
-        2020
-      ],
-      "Thailand": [
-        1990,
-        2020
-      ],
-      "Turkey": [
-        1990,
-        2020
-      ]
-    }
+    "width": 16.4
   },
   {
     "type": "UH-1H",
@@ -181231,221 +179735,7 @@
     "maxAlt": 1850,
     "cruiseSpeed": 204,
     "shape": "AB-212",
-    "width": 14.7,
-    "operators": {
-      "USA": [
-        1960,
-        2020
-      ],
-      "Turkey": [
-        1970,
-        2020
-      ],
-      "UK": [
-        1960,
-        2020
-      ],
-      "France": [
-        1960,
-        2020
-      ],
-      "Germany": [
-        1970,
-        2020
-      ],
-      "USAFAggressors": [
-        1960,
-        2020
-      ],
-      "Canada": [
-        1970,
-        2020
-      ],
-      "Spain": [
-        1960,
-        2020
-      ],
-      "TheNetherlands": [
-        1960,
-        2020
-      ],
-      "Belgium": [
-        1960,
-        2020
-      ],
-      "Norway": [
-        1960,
-        2020
-      ],
-      "Denmark": [
-        1960,
-        2020
-      ],
-      "Israel": [
-        1960,
-        2000
-      ],
-      "Georgia": [
-        2000,
-        2020
-      ],
-      "Insurgents": [
-        1960,
-        2020
-      ],
-      "Abkhazia": [
-        1960,
-        2020
-      ],
-      "SouthOssetia": [
-        1960,
-        2020
-      ],
-      "Italy": [
-        1970,
-        2020
-      ],
-      "Australia": [
-        1970,
-        2000
-      ],
-      "Greece": [
-        1970,
-        2020
-      ],
-      "Iran": [
-        1960,
-        2020
-      ],
-      "Japan": [
-        1970,
-        2020
-      ],
-      "Kazakhstan": [
-        1960,
-        2020
-      ],
-      "SaudiArabia": [
-        1970,
-        2020
-      ],
-      "Yemen": [
-        2010,
-        2020
-      ],
-      "Vietnam": [
-        1970,
-        2020
-      ],
-      "Venezuela": [
-        1970,
-        2020
-      ],
-      "Thailand": [
-        1970,
-        2020
-      ],
-      "Jordan": [
-        1990,
-        2020
-      ],
-      "Indonesia": [
-        1960,
-        2020
-      ],
-      "Honduras": [
-        1970,
-        2020
-      ],
-      "Chile": [
-        1970,
-        2020
-      ],
-      "Brazil": [
-        1970,
-        2020
-      ],
-      "Algeria": [
-        1960,
-        2020
-      ],
-      "Oman": [
-        1970,
-        2020
-      ],
-      "UnitedArabEmirates": [
-        1960,
-        2020
-      ],
-      "SouthAfrica": [
-        1960,
-        2020
-      ],
-      "Lebanon": [
-        1970,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        1960,
-        2020
-      ],
-      "Argentina": [
-        1970,
-        2020
-      ],
-      "Slovenia": [
-        1960,
-        2020
-      ],
-      "Bolivia": [
-        1960,
-        2020
-      ],
-      "Ghana": [
-        1960,
-        2020
-      ],
-      "Nigeria": [
-        1960,
-        2020
-      ],
-      "Peru": [
-        1960,
-        2020
-      ],
-      "Ecuador": [
-        1960,
-        2020
-      ],
-      "Austria": [
-        1970,
-        2000
-      ],
-      "Ethiopia": [
-        1970,
-        2020
-      ],
-      "Iraq": [
-        1970,
-        2020
-      ],
-      "Morocco": [
-        1980,
-        2020
-      ],
-      "Pakistan": [
-        1970,
-        2020
-      ],
-      "SouthKorea": [
-        1970,
-        2020
-      ],
-      "Sweden": [
-        1970,
-        2010
-      ]
-    }
+    "width": 14.7
   },
   {
     "type": "UH-60A",
@@ -185635,112 +183925,6 @@
     "maxAlt": 3170,
     "cruiseSpeed": 237,
     "shape": "UH-60A",
-    "width": 16.4,
-    "operators": {
-      "USA": [
-        1980,
-        2020
-      ],
-      "Turkey": [
-        1990,
-        2020
-      ],
-      "USAFAggressors": [
-        1980,
-        2020
-      ],
-      "Israel": [
-        1990,
-        2020
-      ],
-      "Australia": [
-        1980,
-        2020
-      ],
-      "Austria": [
-        2000,
-        2020
-      ],
-      "Egypt": [
-        1990,
-        2020
-      ],
-      "Japan": [
-        1990,
-        2020
-      ],
-      "SaudiArabia": [
-        2010,
-        2020
-      ],
-      "SouthKorea": [
-        1990,
-        2020
-      ],
-      "Thailand": [
-        1990,
-        2020
-      ],
-      "Morocco": [
-        1990,
-        2020
-      ],
-      "Mexico": [
-        1990,
-        2020
-      ],
-      "Malaysia": [
-        1990,
-        2020
-      ],
-      "Jordan": [
-        2000,
-        2020
-      ],
-      "Chile": [
-        2020,
-        2020
-      ],
-      "Brazil": [
-        2000,
-        2020
-      ],
-      "Bahrain": [
-        1990,
-        2020
-      ],
-      "UnitedArabEmirates": [
-        2010,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        1980,
-        2020
-      ],
-      "Argentina": [
-        1980,
-        2020
-      ],
-      "China": [
-        1980,
-        2020
-      ],
-      "Croatia": [
-        1990,
-        2020
-      ],
-      "Slovakia": [
-        1990,
-        2020
-      ],
-      "Sweden": [
-        1990,
-        2020
-      ],
-      "Afghanistan": [
-        2020,
-        2020
-      ]
-    }
+    "width": 16.4
   }
 ]

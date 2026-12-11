@@ -16,13 +16,7 @@
     "planeStorage": 0,
     "detectionRange": 200000,
     "threatRangeMin": 500,
-    "threatRange": 30000,
-    "operators": {
-      "UK": [
-        2020,
-        2020
-      ]
-    }
+    "threatRange": 30000
   },
   {
     "type": "Type45",
@@ -41,12 +35,6 @@
     "planeStorage": 0,
     "detectionRange": 400000,
     "threatRangeMin": 1500,
-    "threatRange": 120000,
-    "operators": {
-      "UK": [
-        2010,
-        2020
-      ]
-    }
+    "threatRange": 120000
   }
 ]

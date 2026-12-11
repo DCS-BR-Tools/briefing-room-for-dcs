@@ -5,6 +5,9 @@
             "PlaneBomber"
         ],
         "lowPolly": true,
-        "playerControllable": true
+        "playerControllable": true,
+        "operators": {
+            "USA": [1980, 2010]
+        }
     }
 ]

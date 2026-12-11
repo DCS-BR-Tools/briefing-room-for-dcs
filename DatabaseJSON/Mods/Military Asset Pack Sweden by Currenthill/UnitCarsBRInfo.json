@@ -3,7 +3,10 @@
         "type": "AG-90",
         "families": [ "Infantry"],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Sweden": [1990, 2020]
+        }
     },
     {
         "type": "Artillerisystem08",
@@ -11,7 +14,10 @@
             "VehicleArtillery"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Sweden": [2010, 2020]
+        }
     },
     {
         "type": "BV410",
@@ -19,7 +25,10 @@
             "VehicleTransport"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Sweden": [2010, 2020]
+        }
     },
     {
         "type": "CH_CV9050",
@@ -27,7 +36,10 @@
             "VehicleAPC"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Sweden": [2020, 2020]
+        }
     },
     {
         "type": "Grkpbv90",
@@ -35,7 +47,10 @@
             "VehicleArtillery"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Sweden": [2010, 2020]
+        }
     },
     {
         "type": "LvS-103_Lavett103_Rb103A",
@@ -43,7 +58,10 @@
             "VehicleSAMLong"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Sweden": [2010, 2020]
+        }
     },
     {
         "type": "LvS-103_Lavett103_Rb103B",
@@ -51,7 +69,10 @@
             "VehicleSAMLong"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Sweden": [2010, 2020]
+        }
     },
     {
         "type": "LvS-103_Lavett103_HX_Rb103A",
@@ -59,7 +80,10 @@
             "VehicleSAMLong"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Sweden": [2010, 2020]
+        }
     },
     {
         "type": "LvS-103_Lavett103_HX_Rb103B",
@@ -67,7 +91,10 @@
             "VehicleSAMLong"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Sweden": [2010, 2020]
+        }
     },
     {
         "type": "LvS-103_StriE103",
@@ -75,7 +102,10 @@
             "VehicleSAMLong"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Sweden": [2010, 2020]
+        }
     },
     {
         "type": "LvS-103_PM103",
@@ -83,7 +113,10 @@
             "VehicleSAMLong"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Sweden": [2010, 2020]
+        }
     },
     {
         "type": "LvS-103_PM103_HX",
@@ -91,31 +124,46 @@
             "VehicleSAMLong"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Sweden": [2010, 2020]
+        }
     },
     {
         "type": "LvS-103_Elverk103",
         "families": ["VehicleSAMLong"],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Sweden": [2010, 2020]
+        }
     },
     {
         "type": "LvKv9040",
         "families": ["VehicleAAA"],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Sweden": [1990, 2020]
+        }
     },
     {
         "type": "RBS-15KA",
         "families": ["VehicleMissile"],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Sweden": [1980, 2020]
+        }
     },
     {
         "type": "RBS-58",
         "families": ["Infantry"],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Sweden": [2020, 2020]
+        }
     },
     {
         "type": "RBS-70",
@@ -123,7 +171,10 @@
             "VehicleSAMShort"
         ],
         "lowPolly": false,
-        "immovable": true
+        "immovable": true,
+        "operators": {
+            "Sweden": [1970, 2020]
+        }
     },
     {
         "type": "BV410_RBS70",
@@ -131,7 +182,10 @@
             "VehicleSAMShort"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Sweden": [1970, 2020]
+        }
     },
     {
         "type": "RBS-90",
@@ -139,7 +193,10 @@
             "VehicleSAMShort"
         ],
         "lowPolly": false,
-        "immovable": true
+        "immovable": true,
+        "operators": {
+            "Sweden": [1990, 2020]
+        }
     },
     {
         "type": "BV410_RBS90",
@@ -147,7 +204,10 @@
             "VehicleSAMShort"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Sweden": [1990, 2020]
+        }
     },
     {
         "type": "RBS-98",
@@ -155,7 +215,10 @@
             "VehicleSAMShort"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Sweden": [1990, 2020]
+        }
     },
     {
         "type": "CV9040",
@@ -163,7 +226,10 @@
             "VehicleAPC"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Sweden": [1990, 2020]
+        }
     },
     {
         "type": "CH_Strf9040C",
@@ -171,7 +237,10 @@
             "VehicleAPC"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Sweden": [2000, 2020]
+        }
     },
     {
         "type": "Strv103",
@@ -179,7 +248,10 @@
             "VehicleMBT"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Sweden": [1960, 1990]
+        }
     },
     {
         "type": "Strv121",
@@ -187,7 +259,10 @@
             "VehicleMBT"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Sweden": [1990, 2000]
+        }
     },
     {
         "type": "Strv122",
@@ -195,7 +270,10 @@
             "VehicleMBT"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Sweden": [1990, 2020]
+        }
     },
     {
         "type": "Strv2000",
@@ -203,7 +281,10 @@
             "VehicleMBT"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Sweden": [1990, 2000]
+        }
     },
     {
         "type": "SwedishinfantryAK4",
@@ -211,7 +292,10 @@
             "Infantry"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Sweden": [1960, 2020]
+        }
     },
     {
         "type": "SwedishinfantryAK5",
@@ -219,7 +303,10 @@
             "Infantry"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Sweden": [1980, 2020]
+        }
     },
     {
         "type": "SwedishinfantryAK5GT",
@@ -227,7 +314,10 @@
             "Infantry"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Sweden": [1980, 2020]
+        }
     },
     {
         "type": "SwedishinfantryKSP90",
@@ -235,7 +325,10 @@
             "Infantry"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Sweden": [1990, 2020]
+        }
     },
     {
         "type": "SwedishinfantryKSP58",
@@ -243,7 +336,10 @@
             "Infantry"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Sweden": [1950, 2020]
+        }
     },
     {
         "type": "SwedishinfantryPskott86",
@@ -251,7 +347,10 @@
             "Infantry"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Sweden": [1980, 2020]
+        }
     },
     {
         "type": "RBS-57",
@@ -259,7 +358,10 @@
             "Infantry"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Sweden": [2000, 2020]
+        }
     },
     {
         "type": "UndE23",
@@ -267,7 +369,10 @@
             "VehicleEWR"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Sweden": [2000, 2020]
+        }
     },
     {
         "type": "Volvo740",
@@ -275,6 +380,9 @@
             "VehicleAPC"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Sweden": [1980, 2020]
+        }
     }
 ]

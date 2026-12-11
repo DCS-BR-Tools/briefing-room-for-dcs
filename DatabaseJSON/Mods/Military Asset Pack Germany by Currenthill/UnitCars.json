@@ -8,17 +8,7 @@
     "shape": "Marder1A5",
     "detectionRange": 6000,
     "threatRangeMin": 200,
-    "threatRange": 3000,
-    "operators": {
-      "Germany": [
-        2000,
-        2020
-      ],
-      "Ukraine": [
-        2020,
-        2020
-      ]
-    }
+    "threatRange": 3000
   },
   {
     "type": "CH_PZH2000",
@@ -29,17 +19,7 @@
     "shape": "PzH2000",
     "detectionRange": 0,
     "threatRangeMin": 50,
-    "threatRange": 50000,
-    "operators": {
-      "Germany": [
-        1990,
-        2020
-      ],
-      "Ukraine": [
-        2020,
-        2020
-      ]
-    }
+    "threatRange": 50000
   },
   {
     "type": "CH_PumaA1",
@@ -49,12 +29,6 @@
     "module": "Military Asset Pack Germany by Currenthill",
     "shape": "PumaA1",
     "detectionRange": 0,
-    "threatRange": 3000,
-    "operators": {
-      "Germany": [
-        2020,
-        2020
-      ]
-    }
+    "threatRange": 3000
   }
 ]

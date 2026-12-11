@@ -15,13 +15,7 @@
     "helicopterStorage": 1,
     "planeStorage": 0,
     "detectionRange": 180000,
-    "threatRange": 30000,
-    "operators": {
-      "Sweden": [
-        2000,
-        2020
-      ]
-    }
+    "threatRange": 30000
   },
   {
     "type": "Strb90",
@@ -37,12 +31,6 @@
     "planeStorage": 0,
     "detectionRange": 46300,
     "threatRangeMin": 500,
-    "threatRange": 10000,
-    "operators": {
-      "Sweden": [
-        1990,
-        2020
-      ]
-    }
+    "threatRange": 10000
   }
 ]

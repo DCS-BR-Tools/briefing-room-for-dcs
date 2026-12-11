@@ -10,37 +10,7 @@
     "module": "Currenthill Assets Pack",
     "shape": "CHAP_Project1124M",
     "detectionRange": 30000,
-    "threatRange": 16000,
-    "operators": {
-      "Russia": [
-        1980,
-        2020
-      ],
-      "Ukraine": [
-        2000,
-        2020
-      ],
-      "Georgia": [
-        1980,
-        2020
-      ],
-      "USSR": [
-        1980,
-        2020
-      ],
-      "Algeria": [
-        1980,
-        2020
-      ],
-      "Cuba": [
-        1980,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        1980,
-        2020
-      ]
-    }
+    "threatRange": 16000
   },
   {
     "type": "BDK-775",
@@ -53,29 +23,7 @@
     "module": "TechWeaponPack",
     "shape": "BDK_775",
     "detectionRange": 25000,
-    "threatRange": 6000,
-    "operators": {
-      "Russia": [
-        1970,
-        2020
-      ],
-      "Ukraine": [
-        1970,
-        2020
-      ],
-      "Yemen": [
-        1970,
-        2020
-      ],
-      "USSR": [
-        1970,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        1970,
-        2020
-      ]
-    }
+    "threatRange": 6000
   },
   {
     "type": "CHAP_Project22160",
@@ -93,13 +41,7 @@
     "helicopterStorage": 1,
     "planeStorage": 0,
     "detectionRange": 80000,
-    "threatRange": 7000,
-    "operators": {
-      "Russia": [
-        2010,
-        2020
-      ]
-    }
+    "threatRange": 7000
   },
   {
     "type": "CHAP_Project22160_TorM2KM",
@@ -114,13 +56,7 @@
     "helicopterStorage": 0,
     "planeStorage": 0,
     "detectionRange": 80000,
-    "threatRange": 25000,
-    "operators": {
-      "Russia": [
-        2010,
-        2020
-      ]
-    }
+    "threatRange": 25000
   },
   {
     "type": "CVN_71",
@@ -144,21 +80,7 @@
     "helicopterStorage": 6,
     "planeStorage": 72,
     "detectionRange": 50000,
-    "threatRange": 25000,
-    "operators": {
-      "USA": [
-        1980,
-        2020
-      ],
-      "USAFAggressors": [
-        1980,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        1980,
-        2020
-      ]
-    }
+    "threatRange": 25000
   },
   {
     "type": "CVN_72",
@@ -182,21 +104,7 @@
     "helicopterStorage": 6,
     "planeStorage": 72,
     "detectionRange": 50000,
-    "threatRange": 25000,
-    "operators": {
-      "USA": [
-        1990,
-        2020
-      ],
-      "USAFAggressors": [
-        1990,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        1990,
-        2020
-      ]
-    }
+    "threatRange": 25000
   },
   {
     "type": "CVN_73",
@@ -220,21 +128,7 @@
     "helicopterStorage": 6,
     "planeStorage": 72,
     "detectionRange": 50000,
-    "threatRange": 25000,
-    "operators": {
-      "USA": [
-        1990,
-        2020
-      ],
-      "USAFAggressors": [
-        1990,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        1990,
-        2020
-      ]
-    }
+    "threatRange": 25000
   },
   {
     "type": "CVN_75",
@@ -258,21 +152,7 @@
     "helicopterStorage": 6,
     "planeStorage": 72,
     "detectionRange": 50000,
-    "threatRange": 25000,
-    "operators": {
-      "USA": [
-        2000,
-        2020
-      ],
-      "USAFAggressors": [
-        2000,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        2000,
-        2020
-      ]
-    }
+    "threatRange": 25000
   },
   {
     "type": "CV_1143_5",
@@ -296,17 +176,7 @@
     "helicopterStorage": 12,
     "planeStorage": 24,
     "detectionRange": 25000,
-    "threatRange": 12000,
-    "operators": {
-      "USAFAggressors": [
-        1990,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        1990,
-        2020
-      ]
-    }
+    "threatRange": 12000
   },
   {
     "type": "CastleClass_01",
@@ -324,88 +194,28 @@
     "helicopterStorage": 2,
     "planeStorage": 0,
     "detectionRange": 25000,
-    "threatRange": 3000,
-    "operators": {
-      "USAFAggressors": [
-        1970,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        1970,
-        2020
-      ]
-    }
+    "threatRange": 3000
   },
   {
     "type": "Dry-cargo ship-1",
     "displayName": "Bulker Yakushev",
     "shape": "barge-2",
     "detectionRange": 0,
-    "threatRange": 0,
-    "operators": {
-      "ALL": [
-        1940,
-        2020
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "Dry-cargo ship-2",
     "displayName": "Cargo Ivanov",
     "shape": "barge-1",
     "detectionRange": 0,
-    "threatRange": 0,
-    "operators": {
-      "ALL": [
-        1940,
-        2020
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "ELNYA",
     "displayName": "Tanker Elnya 160",
     "shape": "elnya",
     "detectionRange": 0,
-    "threatRange": 0,
-    "operators": {
-      "Russia": [
-        1970,
-        2020
-      ],
-      "Ukraine": [
-        1970,
-        2020
-      ],
-      "Georgia": [
-        1970,
-        2020
-      ],
-      "Insurgents": [
-        1970,
-        2020
-      ],
-      "Abkhazia": [
-        1970,
-        2020
-      ],
-      "USSR": [
-        1970,
-        2020
-      ],
-      "Algeria": [
-        1970,
-        2020
-      ],
-      "Cuba": [
-        1970,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        1970,
-        2020
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "Essex",
@@ -423,13 +233,7 @@
     "helicopterStorage": 1,
     "planeStorage": 90,
     "detectionRange": 50000,
-    "threatRange": 15000,
-    "operators": {
-      "USA": [
-        1940,
-        1990
-      ]
-    }
+    "threatRange": 15000
   },
   {
     "type": "Forrestal",
@@ -453,17 +257,7 @@
     "helicopterStorage": 6,
     "planeStorage": 72,
     "detectionRange": 50000,
-    "threatRange": 25000,
-    "operators": {
-      "USAFAggressors": [
-        1990,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        1990,
-        2020
-      ]
-    }
+    "threatRange": 25000
   },
   {
     "type": "HandyWind",
@@ -477,13 +271,7 @@
     "shape": "Ship_Handy_Wind",
     "helicopterStorage": 1,
     "detectionRange": 0,
-    "threatRange": 0,
-    "operators": {
-      "ALL": [
-        1970,
-        2020
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "HarborTug",
@@ -491,13 +279,7 @@
     "module": "South_Atlantic_Assets",
     "shape": "HarborTug",
     "detectionRange": 0,
-    "threatRange": 0,
-    "operators": {
-      "ALL": [
-        1950,
-        2020
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "Higgins_boat",
@@ -510,91 +292,21 @@
     "module": "WWII Armour and Technics",
     "shape": "Higgins_boat",
     "detectionRange": 3000,
-    "threatRange": 1000,
-    "operators": {
-      "USA": [
-        1940,
-        1950
-      ],
-      "UnitedNationsPeacekeepers": [
-        1940,
-        1950
-      ]
-    }
+    "threatRange": 1000
   },
   {
     "type": "IMPROVED_KILO",
     "displayName": "SSK 636 Improved Kilo",
     "shape": "kilo_636",
     "detectionRange": 0,
-    "threatRange": 0,
-    "operators": {
-      "Russia": [
-        1980,
-        2020
-      ],
-      "USAFAggressors": [
-        1980,
-        2020
-      ],
-      "USSR": [
-        1980,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        1980,
-        2020
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "KILO",
     "displayName": "SSK 877V Kilo",
     "shape": "kilo",
     "detectionRange": 0,
-    "threatRange": 0,
-    "operators": {
-      "Russia": [
-        1980,
-        2020
-      ],
-      "Ukraine": [
-        1980,
-        2020
-      ],
-      "China": [
-        1990,
-        2020
-      ],
-      "India": [
-        1980,
-        2020
-      ],
-      "Iran": [
-        1990,
-        2020
-      ],
-      "Poland": [
-        1980,
-        2020
-      ],
-      "Romania": [
-        1980,
-        2020
-      ],
-      "USSR": [
-        1980,
-        2020
-      ],
-      "Algeria": [
-        1980,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        1980,
-        2020
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "KUZNECOW",
@@ -617,21 +329,7 @@
     "helicopterStorage": 12,
     "planeStorage": 24,
     "detectionRange": 25000,
-    "threatRange": 12000,
-    "operators": {
-      "Russia": [
-        1990,
-        2020
-      ],
-      "USSR": [
-        1990,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        1990,
-        2020
-      ]
-    }
+    "threatRange": 12000
   },
   {
     "type": "LHA_Tarawa",
@@ -652,17 +350,7 @@
     "helicopterStorage": 36,
     "planeStorage": 40,
     "detectionRange": 150000,
-    "threatRange": 20000,
-    "operators": {
-      "USA": [
-        1970,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        1970,
-        2020
-      ]
-    }
+    "threatRange": 20000
   },
   {
     "type": "LST_Mk2",
@@ -675,25 +363,7 @@
     "module": "WWII Armour and Technics",
     "shape": "LST_Mk2",
     "detectionRange": 0,
-    "threatRange": 4000,
-    "operators": {
-      "USA": [
-        1940,
-        1970
-      ],
-      "UK": [
-        1940,
-        1970
-      ],
-      "Canada": [
-        1940,
-        1970
-      ],
-      "UnitedNationsPeacekeepers": [
-        1940,
-        1970
-      ]
-    }
+    "threatRange": 4000
   },
   {
     "type": "La_Combattante_II",
@@ -706,45 +376,7 @@
     "module": "TechWeaponPack",
     "shape": "La_Combattante_II",
     "detectionRange": 19000,
-    "threatRange": 4000,
-    "operators": {
-      "Germany": [
-        1970,
-        2020
-      ],
-      "Georgia": [
-        1970,
-        2020
-      ],
-      "Greece": [
-        1970,
-        2020
-      ],
-      "Iran": [
-        1970,
-        2020
-      ],
-      "Malaysia": [
-        1970,
-        2020
-      ],
-      "Indonesia": [
-        1970,
-        2020
-      ],
-      "Chile": [
-        1970,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        1970,
-        2020
-      ],
-      "Libya": [
-        1970,
-        2020
-      ]
-    }
+    "threatRange": 4000
   },
   {
     "type": "MOLNIYA",
@@ -756,73 +388,7 @@
     ],
     "shape": "molniya",
     "detectionRange": 21000,
-    "threatRange": 2000,
-    "operators": {
-      "Russia": [
-        1980,
-        2020
-      ],
-      "Ukraine": [
-        2000,
-        2010
-      ],
-      "Georgia": [
-        1980,
-        2020
-      ],
-      "Insurgents": [
-        1980,
-        2020
-      ],
-      "Abkhazia": [
-        1980,
-        2020
-      ],
-      "Egypt": [
-        2010,
-        2020
-      ],
-      "India": [
-        1990,
-        2020
-      ],
-      "Poland": [
-        1990,
-        2010
-      ],
-      "Romania": [
-        1990,
-        2020
-      ],
-      "Yemen": [
-        1990,
-        2020
-      ],
-      "Vietnam": [
-        1990,
-        2020
-      ],
-      "USSR": [
-        1980,
-        2020
-      ],
-      "Algeria": [
-        1980,
-        2020
-      ],
-      "Cuba": [
-        1990,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        1980,
-        2020
-      ],
-      "Slovenia": [
-        1980,
-        2020
-      ]
-    }
+    "threatRange": 2000
   },
   {
     "type": "MOSCOW",
@@ -838,21 +404,7 @@
     "shape": "moscow",
     "helicopterStorage": 1,
     "detectionRange": 160000,
-    "threatRange": 75000,
-    "operators": {
-      "Russia": [
-        1980,
-        2020
-      ],
-      "USSR": [
-        1980,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        1980,
-        2020
-      ]
-    }
+    "threatRange": 75000
   },
   {
     "type": "NEUSTRASH",
@@ -868,21 +420,7 @@
     "shape": "neustrash",
     "helicopterStorage": 1,
     "detectionRange": 27000,
-    "threatRange": 12000,
-    "operators": {
-      "Russia": [
-        1990,
-        2020
-      ],
-      "USSR": [
-        1990,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        1990,
-        2020
-      ]
-    }
+    "threatRange": 12000
   },
   {
     "type": "PERRY",
@@ -898,45 +436,7 @@
     "shape": "perry",
     "helicopterStorage": 2,
     "detectionRange": 150000,
-    "threatRange": 100000,
-    "operators": {
-      "USA": [
-        1970,
-        2020
-      ],
-      "Turkey": [
-        1990,
-        2020
-      ],
-      "Spain": [
-        1980,
-        2020
-      ],
-      "Australia": [
-        1980,
-        2020
-      ],
-      "Egypt": [
-        1990,
-        2020
-      ],
-      "Pakistan": [
-        2010,
-        2020
-      ],
-      "Poland": [
-        2000,
-        2020
-      ],
-      "Bahrain": [
-        1990,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        1970,
-        2020
-      ]
-    }
+    "threatRange": 100000
   },
   {
     "type": "PIOTR",
@@ -952,17 +452,7 @@
     "shape": "Piotr_Velikiy",
     "helicopterStorage": 1,
     "detectionRange": 250000,
-    "threatRange": 190000,
-    "operators": {
-      "Russia": [
-        2000,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        2000,
-        2020
-      ]
-    }
+    "threatRange": 190000
   },
   {
     "type": "REZKY",
@@ -974,46 +464,14 @@
     ],
     "shape": "rezky",
     "detectionRange": 30000,
-    "threatRange": 16000,
-    "operators": {
-      "Russia": [
-        1970,
-        2020
-      ],
-      "Ukraine": [
-        1970,
-        2020
-      ],
-      "USSR": [
-        1970,
-        2020
-      ],
-      "Algeria": [
-        1970,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        1970,
-        2020
-      ]
-    }
+    "threatRange": 16000
   },
   {
     "type": "SOM",
     "displayName": "SSK 641B Tango",
     "shape": "som",
     "detectionRange": 0,
-    "threatRange": 0,
-    "operators": {
-      "Russia": [
-        1970,
-        2020
-      ],
-      "USSR": [
-        1970,
-        2020
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "Schnellboot_type_S130",
@@ -1026,25 +484,7 @@
     "module": "WWII Armour and Technics",
     "shape": "Schnellboot_type_S130",
     "detectionRange": 10000,
-    "threatRange": 4000,
-    "operators": {
-      "UnitedNationsPeacekeepers": [
-        1940,
-        1950
-      ],
-      "Thirdreich": [
-        1940,
-        1950
-      ],
-      "Italy": [
-        1940,
-        1950
-      ],
-      "Germany": [
-        1940,
-        1950
-      ]
-    }
+    "threatRange": 4000
   },
   {
     "type": "Seawise_Giant",
@@ -1058,13 +498,7 @@
     "shape": "seawise_giant",
     "helicopterStorage": 1,
     "detectionRange": 0,
-    "threatRange": 0,
-    "operators": {
-      "ALL": [
-        1980,
-        2020
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "Ship_Tilde_Supply",
@@ -1078,13 +512,7 @@
     "shape": "Ship_Tilde_Supply",
     "helicopterStorage": 1,
     "detectionRange": 0,
-    "threatRange": 0,
-    "operators": {
-      "UnitedNationsPeacekeepers": [
-        2000,
-        2020
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "Stennis",
@@ -1108,21 +536,7 @@
     "helicopterStorage": 6,
     "planeStorage": 72,
     "detectionRange": 50000,
-    "threatRange": 25000,
-    "operators": {
-      "USA": [
-        1990,
-        2020
-      ],
-      "USAFAggressors": [
-        1990,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        1990,
-        2020
-      ]
-    }
+    "threatRange": 25000
   },
   {
     "type": "TICONDEROG",
@@ -1138,17 +552,7 @@
     "shape": "ticonderoga",
     "helicopterStorage": 2,
     "detectionRange": 150000,
-    "threatRange": 100000,
-    "operators": {
-      "USA": [
-        1970,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        1990,
-        2020
-      ]
-    }
+    "threatRange": 100000
   },
   {
     "type": "Type_021_1",
@@ -1161,61 +565,7 @@
     "module": "China Asset Pack by Deka Ironwork Simulations and Eagle Dynamics",
     "shape": "021",
     "detectionRange": 30000,
-    "threatRange": 4000,
-    "operators": {
-      "China": [
-        1960,
-        2020
-      ],
-      "Cuba": [
-        1960,
-        2020
-      ],
-      "Egypt": [
-        1960,
-        2020
-      ],
-      "GDR": [
-        1960,
-        2020
-      ],
-      "India": [
-        1960,
-        2020
-      ],
-      "Iraq": [
-        1960,
-        2020
-      ],
-      "Iran": [
-        1960,
-        2020
-      ],
-      "NorthKorea": [
-        1960,
-        2020
-      ],
-      "Poland": [
-        1960,
-        2020
-      ],
-      "Romania": [
-        1960,
-        2020
-      ],
-      "Syria": [
-        1960,
-        2020
-      ],
-      "USSR": [
-        1960,
-        2020
-      ],
-      "Yugoslavia": [
-        1960,
-        2020
-      ]
-    }
+    "threatRange": 4000
   },
   {
     "type": "Type_052B",
@@ -1233,17 +583,7 @@
     "helicopterStorage": 1,
     "planeStorage": 0,
     "detectionRange": 100000,
-    "threatRange": 30000,
-    "operators": {
-      "China": [
-        2000,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        2000,
-        2020
-      ]
-    }
+    "threatRange": 30000
   },
   {
     "type": "Type_052C",
@@ -1261,17 +601,7 @@
     "helicopterStorage": 1,
     "planeStorage": 0,
     "detectionRange": 260000,
-    "threatRange": 150000,
-    "operators": {
-      "China": [
-        2000,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        2000,
-        2020
-      ]
-    }
+    "threatRange": 150000
   },
   {
     "type": "Type_054A",
@@ -1289,17 +619,7 @@
     "helicopterStorage": 1,
     "planeStorage": 0,
     "detectionRange": 160000,
-    "threatRange": 45000,
-    "operators": {
-      "China": [
-        2010,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        2010,
-        2020
-      ]
-    }
+    "threatRange": 45000
   },
   {
     "type": "Type_071",
@@ -1322,17 +642,7 @@
     "shape": "071",
     "helicopterStorage": 2,
     "detectionRange": 300000,
-    "threatRange": 150000,
-    "operators": {
-      "China": [
-        2000,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        2000,
-        2020
-      ]
-    }
+    "threatRange": 150000
   },
   {
     "type": "Type_093",
@@ -1345,17 +655,7 @@
     "module": "China Asset Pack by Deka Ironwork Simulations and Eagle Dynamics",
     "shape": "093",
     "detectionRange": 42000,
-    "threatRange": 42000,
-    "operators": {
-      "China": [
-        2000,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        2000,
-        2020
-      ]
-    }
+    "threatRange": 42000
   },
   {
     "type": "USS_Arleigh_Burke_IIa",
@@ -1372,17 +672,7 @@
     "shape": "Arleigh_Burke_IIa",
     "helicopterStorage": 2,
     "detectionRange": 150000,
-    "threatRange": 100000,
-    "operators": {
-      "USA": [
-        1980,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        1980,
-        2020
-      ]
-    }
+    "threatRange": 100000
   },
   {
     "type": "USS_Samuel_Chase",
@@ -1395,17 +685,7 @@
     "module": "WWII Armour and Technics",
     "shape": "uss_samuel_chase",
     "detectionRange": 0,
-    "threatRange": 15000,
-    "operators": {
-      "USA": [
-        1940,
-        1950
-      ],
-      "UnitedNationsPeacekeepers": [
-        1940,
-        1950
-      ]
-    }
+    "threatRange": 15000
   },
   {
     "type": "Uboat_VIIC",
@@ -1418,21 +698,7 @@
     "module": "WWII Armour and Technics",
     "shape": "Uboat_typeVIIC",
     "detectionRange": 20000,
-    "threatRange": 4000,
-    "operators": {
-      "Thirdreich": [
-        1940,
-        1950
-      ],
-      "Italy": [
-        1940,
-        1950
-      ],
-      "Germany": [
-        1940,
-        1950
-      ]
-    }
+    "threatRange": 4000
   },
   {
     "type": "VINSON",
@@ -1455,62 +721,14 @@
     "helicopterStorage": 6,
     "planeStorage": 72,
     "detectionRange": 30000,
-    "threatRange": 15000,
-    "operators": {
-      "USA": [
-        1980,
-        2020
-      ]
-    }
+    "threatRange": 15000
   },
   {
     "type": "ZWEZDNY",
     "displayName": "Boat Zvezdny type",
     "shape": "zwezdny",
     "detectionRange": 0,
-    "threatRange": 0,
-    "operators": {
-      "Russia": [
-        1960,
-        2020
-      ],
-      "Ukraine": [
-        1960,
-        2020
-      ],
-      "USAFAggressors": [
-        1960,
-        2020
-      ],
-      "Georgia": [
-        1960,
-        2020
-      ],
-      "Insurgents": [
-        1960,
-        2020
-      ],
-      "Abkhazia": [
-        1960,
-        2020
-      ],
-      "USSR": [
-        1960,
-        2020
-      ],
-      "Algeria": [
-        1960,
-        2020
-      ],
-      "Cuba": [
-        1960,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        1960,
-        2020
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "ara_vdm",
@@ -1534,21 +752,7 @@
     "helicopterStorage": 6,
     "planeStorage": 15,
     "detectionRange": 18000,
-    "threatRange": 5000,
-    "operators": {
-      "UK": [
-        1940,
-        1940
-      ],
-      "TheNetherlands": [
-        1940,
-        1960
-      ],
-      "Argentina": [
-        1960,
-        1990
-      ]
-    }
+    "threatRange": 5000
   },
   {
     "type": "atconveyor",
@@ -1566,13 +770,7 @@
     "helicopterStorage": 1,
     "planeStorage": 6,
     "detectionRange": 100000,
-    "threatRange": 74000,
-    "operators": {
-      "ALL": [
-        1970,
-        2020
-      ]
-    }
+    "threatRange": 74000
   },
   {
     "type": "hms_invincible",
@@ -1593,17 +791,7 @@
     "helicopterStorage": 6,
     "planeStorage": 7,
     "detectionRange": 100000,
-    "threatRange": 74000,
-    "operators": {
-      "USAFAggressors": [
-        1970,
-        2010
-      ],
-      "UnitedNationsPeacekeepers": [
-        1970,
-        2010
-      ]
-    }
+    "threatRange": 74000
   },
   {
     "type": "leander-gun-achilles",
@@ -1620,17 +808,7 @@
     "shape": "leander-gun-achilles",
     "helicopterStorage": 1,
     "detectionRange": 180000,
-    "threatRange": 8000,
-    "operators": {
-      "UnitedNationsPeacekeepers": [
-        1970,
-        1990
-      ],
-      "UK": [
-        1970,
-        1990
-      ]
-    }
+    "threatRange": 8000
   },
   {
     "type": "leander-gun-andromeda",
@@ -1647,17 +825,7 @@
     "shape": "leander-gun-andromeda",
     "helicopterStorage": 1,
     "detectionRange": 180000,
-    "threatRange": 140000,
-    "operators": {
-      "UnitedNationsPeacekeepers": [
-        1970,
-        1990
-      ],
-      "UK": [
-        1970,
-        1990
-      ]
-    }
+    "threatRange": 140000
   },
   {
     "type": "leander-gun-ariadne",
@@ -1674,17 +842,7 @@
     "shape": "leander-gun-ariadne",
     "helicopterStorage": 1,
     "detectionRange": 150000,
-    "threatRange": 100000,
-    "operators": {
-      "UnitedNationsPeacekeepers": [
-        1970,
-        1990
-      ],
-      "Chile": [
-        1970,
-        1990
-      ]
-    }
+    "threatRange": 100000
   },
   {
     "type": "leander-gun-condell",
@@ -1701,21 +859,7 @@
     "shape": "leander-gun-condell",
     "helicopterStorage": 1,
     "detectionRange": 150000,
-    "threatRange": 100000,
-    "operators": {
-      "UnitedNationsPeacekeepers": [
-        1970,
-        2010
-      ],
-      "Chile": [
-        2010,
-        2020
-      ],
-      "UK": [
-        1970,
-        2010
-      ]
-    }
+    "threatRange": 100000
   },
   {
     "type": "leander-gun-lynch",
@@ -1732,33 +876,13 @@
     "shape": "leander-gun-lynch",
     "helicopterStorage": 1,
     "detectionRange": 180000,
-    "threatRange": 140000,
-    "operators": {
-      "UnitedNationsPeacekeepers": [
-        1970,
-        1990
-      ]
-    }
+    "threatRange": 140000
   },
   {
     "type": "santafe",
     "displayName": "ARA Santa Fe S-21",
     "module": "South_Atlantic_Assets",
-    "shape": "santafe",
-    "operators": {
-      "UnitedNationsPeacekeepers": [
-        1940,
-        1970
-      ],
-      "Argentina": [
-        1970,
-        1980
-      ],
-      "USA": [
-        1940,
-        1970
-      ]
-    }
+    "shape": "santafe"
   },
   {
     "type": "speedboat",
@@ -1770,12 +894,6 @@
     ],
     "shape": "Patrol_Boat",
     "detectionRange": 5000,
-    "threatRange": 1000,
-    "operators": {
-      "ALL": [
-        1940,
-        2020
-      ]
-    }
+    "threatRange": 1000
   }
 ]

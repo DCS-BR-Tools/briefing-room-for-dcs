@@ -4870,29 +4870,7 @@
     "maxAlt": 17526,
     "cruiseSpeed": 250,
     "shape": "Rafale_A_S",
-    "width": 10.86,
-    "operators": {
-      "Egypt": [
-        1990,
-        2020
-      ],
-      "France": [
-        1990,
-        2020
-      ],
-      "Greece": [
-        1990,
-        2020
-      ],
-      "India": [
-        1990,
-        2020
-      ],
-      "Qatar": [
-        1990,
-        2020
-      ]
-    }
+    "width": 10.86
   },
   {
     "type": "Rafale_B",
@@ -9675,29 +9653,7 @@
     "maxAlt": 17526,
     "cruiseSpeed": 250,
     "shape": "Rafale_B",
-    "width": 10.86,
-    "operators": {
-      "Egypt": [
-        1990,
-        2020
-      ],
-      "France": [
-        1990,
-        2020
-      ],
-      "Greece": [
-        1990,
-        2020
-      ],
-      "India": [
-        1990,
-        2020
-      ],
-      "Qatar": [
-        1990,
-        2020
-      ]
-    }
+    "width": 10.86
   },
   {
     "type": "Rafale_C",
@@ -14930,29 +14886,7 @@
     "maxAlt": 17526,
     "cruiseSpeed": 250,
     "shape": "Rafale_C",
-    "width": 10.86,
-    "operators": {
-      "Egypt": [
-        1990,
-        2020
-      ],
-      "France": [
-        1990,
-        2020
-      ],
-      "Greece": [
-        1990,
-        2020
-      ],
-      "India": [
-        1990,
-        2020
-      ],
-      "Qatar": [
-        1990,
-        2020
-      ]
-    }
+    "width": 10.86
   },
   {
     "type": "Rafale_M",
@@ -19825,28 +19759,6 @@
     "maxAlt": 17526,
     "cruiseSpeed": 250,
     "shape": " Rafale_M",
-    "width": 10.86,
-    "operators": {
-      "Egypt": [
-        1990,
-        2020
-      ],
-      "France": [
-        1990,
-        2020
-      ],
-      "Greece": [
-        1990,
-        2020
-      ],
-      "India": [
-        1990,
-        2020
-      ],
-      "Qatar": [
-        1990,
-        2020
-      ]
-    }
+    "width": 10.86
   }
 ]

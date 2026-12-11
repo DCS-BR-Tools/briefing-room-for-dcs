@@ -5,7 +5,13 @@
             "PlaneTransport"
         ],
         "lowPolly": false,
-        "playerControllable": false
+        "playerControllable": false,
+        "operators": {
+            "Germany": [2010, 2020],
+            "UK": [2010, 2020],
+            "Belgium": [2020, 2020],
+            "Turkey": [2010, 2020]
+        }
     },
     {
         "type": "B2_Spirit",
@@ -13,7 +19,10 @@
             "PlaneBomber"
         ],
         "lowPolly": false,
-        "playerControllable": false
+        "playerControllable": false,
+        "operators": {
+            "USA": [1990, 2020]
+        }
     },
     {
         "type": "C2A_Greyhound",
@@ -22,7 +31,10 @@
             "PlaneCATOBAR"
         ],
         "lowPolly": false,
-        "playerControllable": false
+        "playerControllable": false,
+        "operators": {
+            "USA": [1960, 2020]
+        }
     },
     {
         "type": "C5_Galaxy",
@@ -30,7 +42,10 @@
             "PlaneTransport"
         ],
         "lowPolly": false,
-        "playerControllable": false
+        "playerControllable": false,
+        "operators": {
+            "USA": [1970, 2020]
+        }
     },
     {
         "type": "P3C_Orion",
@@ -38,7 +53,25 @@
             "PlaneTransport"
         ],
         "lowPolly": false,
-        "playerControllable": false
+        "playerControllable": false,
+        "operators": {
+            "Argentina": [1960, 2020],
+            "Australia": [1960, 2020],
+            "Brazil": [1960, 2020],
+            "Chile": [1960, 2020],
+            "Canada": [1960, 2020],
+            "Germany": [1960, 2020],
+            "Greece": [1960, 2020],
+            "Iran": [1960, 2020],
+            "Japan": [1960, 2020],
+            "Pakistan": [1960, 2020],
+            "Portugal": [1960, 2020],
+            "SouthKorea": [1960, 2020],
+            "USA": [1960, 2020],
+            "Norway": [1960, 2020],
+            "Spain": [1960, 2020],
+            "Thailand": [1960, 2010]
+        }
     },
     {
         "type": "KC_10_Extender",
@@ -46,7 +79,11 @@
             "PlaneTankerBoom"
         ],
         "lowPolly": false,
-        "playerControllable": false
+        "playerControllable": false,
+        "operators": {
+            "USA": [1980, 2020],
+            "TheNetherlands": [1980, 2020]
+        }
     },
     {
         "type": "KC_10_Extender_D",
@@ -54,7 +91,11 @@
             "PlaneTankerBasket"
         ],
         "lowPolly": false,
-        "playerControllable": false
+        "playerControllable": false,
+        "operators": {
+            "USA": [1980, 2020],
+            "TheNetherlands": [1980, 2020]
+        }
     },
     {
         "type": "V22_Osprey",
@@ -62,6 +103,10 @@
             "PlaneTransport"
         ],
         "lowPolly": false,
-        "playerControllable": false
+        "playerControllable": false,
+        "operators": {
+            "USA": [2000, 2020],
+            "Japan": [2000, 2020]
+        }
     }
 ]

@@ -5,7 +5,10 @@
             "ShipSpeedboat"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Iran": [2000, 2020]
+        }
     },
     {
         "type": "IranFAC_MG",
@@ -13,6 +16,9 @@
             "ShipSpeedboat"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Iran": [2000, 2020]
+        }
     }
 ]

@@ -4503,12 +4503,6 @@
     "maxAlt": 10000,
     "cruiseSpeed": 270,
     "shape": "F-117",
-    "width": 43.4,
-    "operators": {
-      "USA": [
-        1980,
-        2010
-      ]
-    }
+    "width": 43.4
   }
 ]

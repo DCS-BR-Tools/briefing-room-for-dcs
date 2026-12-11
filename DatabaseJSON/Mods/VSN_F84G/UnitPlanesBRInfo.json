@@ -7,6 +7,19 @@
             "PlaneStrike"
         ],
         "lowPolly": false,
-        "playerControllable": true
+        "playerControllable": true,
+        "operators": {
+            "USA": [1940, 1960],
+            "Belgium": [1950, 1960],
+            "Denmark": [1950, 1960],
+            "France": [1950, 1960],
+            "Greece": [1950, 1960],
+            "Iran": [1950, 1960],
+            "TheNetherlands": [1950, 1960],
+            "Norway": [1950, 1960],
+            "Portugal": [1950, 1960],
+            "Thailand": [1950, 1960],
+            "Turkey": [1950, 1960]
+        }
     }
 ]

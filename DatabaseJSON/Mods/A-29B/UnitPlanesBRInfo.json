@@ -6,6 +6,17 @@
             "PlaneStrike"
         ],
         "lowPolly": false,
-        "playerControllable": true
+        "playerControllable": true,
+        "operators": {
+            "Brazil": [2000, 2010],
+            "Chile": [2000, 2010],
+            "Ecuador": [2000, 2010],
+            "Honduras": [2000, 2010],
+            "Indonesia": [2000, 2010],
+            "Nigeria": [2000, 2010],
+            "Philippines": [2000, 2010],
+            "USA": [2000, 2010],
+            "Lebanon": [2020, 2020]
+        }
     }
 ]

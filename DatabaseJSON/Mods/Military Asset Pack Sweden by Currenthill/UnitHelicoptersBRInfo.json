@@ -5,6 +5,9 @@
             "HelicopterTransport"
         ],
         "lowPolly": false,
-        "playerControllable": false
+        "playerControllable": false,
+        "operators": {
+            "Sweden": [2000, 2020]
+        }
     }
 ]

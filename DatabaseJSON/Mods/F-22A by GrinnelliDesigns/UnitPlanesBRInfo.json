@@ -5,6 +5,9 @@
             "PlaneFighter"
         ],
         "lowPolly": false,
-        "playerControllable": true
+        "playerControllable": true,
+        "operators": {
+            "USA": [1990, 2020]
+        }
     }
 ]

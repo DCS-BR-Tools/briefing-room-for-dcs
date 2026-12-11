@@ -4132,13 +4132,7 @@
     "maxAlt": 4000,
     "cruiseSpeed": 310,
     "shape": "CH_Ka-52",
-    "width": 14.4,
-    "operators": {
-      "Russia": [
-        2010,
-        2020
-      ]
-    }
+    "width": 14.4
   },
   {
     "type": "CH_Ka52K",
@@ -8003,12 +7997,6 @@
     "maxAlt": 4000,
     "cruiseSpeed": 310,
     "shape": "CH_Ka-52K",
-    "width": 14.4,
-    "operators": {
-      "Russia": [
-        2010,
-        2020
-      ]
-    }
+    "width": 14.4
   }
 ]

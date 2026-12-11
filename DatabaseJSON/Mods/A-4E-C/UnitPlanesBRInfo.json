@@ -7,6 +7,12 @@
             "PlaneStrike"
         ],
         "lowPolly": false,
-        "playerControllable": true
+        "playerControllable": true,
+        "operators": {
+            "UnitedNationsPeacekeepers": [1980, 2020],
+            "Argentina": [1980, 2020],
+            "Israel": [1980, 2020],
+            "USA": [1980, 2020]
+        }
     }
 ]

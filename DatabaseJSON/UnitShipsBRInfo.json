@@ -5,7 +5,10 @@
             "ShipSpeedboat"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "ALL": [1940, 2020]
+        }
     },
     {
         "message": "Ship has been effectively removed from the game do not classify as a carrier",
@@ -14,7 +17,10 @@
             "ShipSpeedboat"
         ],
         "lowPolly": true,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [1980, 2020]
+        }
     },
     {
         "type": "ara_vdm",
@@ -23,7 +29,12 @@
             "ShipCarrierSTOVL"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "UK": [1940, 1940],
+            "TheNetherlands": [1940, 1960],
+            "Argentina": [1960, 1990]
+        }
     },
     {
         "type": "PERRY",
@@ -32,7 +43,18 @@
             "ShipCarrierSTOVL"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [1970, 2020],
+            "Turkey": [1990, 2020],
+            "Spain": [1980, 2020],
+            "Australia": [1980, 2020],
+            "Egypt": [1990, 2020],
+            "Pakistan": [2010, 2020],
+            "Poland": [2000, 2020],
+            "Bahrain": [1990, 2020],
+            "UnitedNationsPeacekeepers": [1970, 2020]
+        }
     },
     {
         "type": "TICONDEROG",
@@ -41,7 +63,11 @@
             "ShipCarrierSTOVL"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [1970, 2020],
+            "UnitedNationsPeacekeepers": [1990, 2020]
+        }
     },
     {
         "type": "ALBATROS",
@@ -49,7 +75,16 @@
             "ShipFrigate"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Russia": [1980, 2020],
+            "Ukraine": [2000, 2020],
+            "Georgia": [1980, 2020],
+            "USSR": [1980, 2020],
+            "Algeria": [1980, 2020],
+            "Cuba": [1980, 2020],
+            "UnitedNationsPeacekeepers": [1980, 2020]
+        }
     },
     {
         "type": "KUZNECOW",
@@ -58,7 +93,12 @@
             "ShipCarrierSTOVL"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Russia": [1990, 2020],
+            "USSR": [1990, 2020],
+            "UnitedNationsPeacekeepers": [1990, 2020]
+        }
     },
     {
         "type": "MOLNIYA",
@@ -66,7 +106,25 @@
             "ShipFrigate"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Russia": [1980, 2020],
+            "Ukraine": [2000, 2010],
+            "Georgia": [1980, 2020],
+            "Insurgents": [1980, 2020],
+            "Abkhazia": [1980, 2020],
+            "Egypt": [2010, 2020],
+            "India": [1990, 2020],
+            "Poland": [1990, 2010],
+            "Romania": [1990, 2020],
+            "Yemen": [1990, 2020],
+            "Vietnam": [1990, 2020],
+            "USSR": [1980, 2020],
+            "Algeria": [1980, 2020],
+            "Cuba": [1990, 2020],
+            "UnitedNationsPeacekeepers": [1980, 2020],
+            "Slovenia": [1980, 2020]
+        }
     },
     {
         "type": "MOSCOW",
@@ -75,7 +133,12 @@
             "ShipCarrierSTOVL"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Russia": [1980, 2020],
+            "USSR": [1980, 2020],
+            "UnitedNationsPeacekeepers": [1980, 2020]
+        }
     },
     {
         "type": "NEUSTRASH",
@@ -84,7 +147,12 @@
             "ShipCarrierSTOVL"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Russia": [1990, 2020],
+            "USSR": [1990, 2020],
+            "UnitedNationsPeacekeepers": [1990, 2020]
+        }
     },
     {
         "type": "PIOTR",
@@ -93,7 +161,11 @@
             "ShipCarrierSTOVL"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Russia": [2000, 2020],
+            "UnitedNationsPeacekeepers": [2000, 2020]
+        }
     },
     {
         "type": "REZKY",
@@ -101,7 +173,14 @@
             "ShipFrigate"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Russia": [1970, 2020],
+            "Ukraine": [1970, 2020],
+            "USSR": [1970, 2020],
+            "Algeria": [1970, 2020],
+            "UnitedNationsPeacekeepers": [1970, 2020]
+        }
     },
     {
         "type": "ELNYA",
@@ -109,7 +188,18 @@
             "ShipTransport"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Russia": [1970, 2020],
+            "Ukraine": [1970, 2020],
+            "Georgia": [1970, 2020],
+            "Insurgents": [1970, 2020],
+            "Abkhazia": [1970, 2020],
+            "USSR": [1970, 2020],
+            "Algeria": [1970, 2020],
+            "Cuba": [1970, 2020],
+            "UnitedNationsPeacekeepers": [1970, 2020]
+        }
     },
     {
         "type": "Dry-cargo ship-2",
@@ -117,7 +207,10 @@
             "ShipTransport"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "ALL": [1940, 2020]
+        }
     },
     {
         "type": "Dry-cargo ship-1",
@@ -125,7 +218,10 @@
             "ShipTransport"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "ALL": [1940, 2020]
+        }
     },
     {
         "type": "ZWEZDNY",
@@ -133,7 +229,19 @@
             "ShipTransport"
         ],
         "lowPolly": true,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Russia": [1960, 2020],
+            "Ukraine": [1960, 2020],
+            "USAFAggressors": [1960, 2020],
+            "Georgia": [1960, 2020],
+            "Insurgents": [1960, 2020],
+            "Abkhazia": [1960, 2020],
+            "USSR": [1960, 2020],
+            "Algeria": [1960, 2020],
+            "Cuba": [1960, 2020],
+            "UnitedNationsPeacekeepers": [1960, 2020]
+        }
     },
     {
         "type": "KILO",
@@ -141,7 +249,19 @@
             "ShipSubmarine"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Russia": [1980, 2020],
+            "Ukraine": [1980, 2020],
+            "China": [1990, 2020],
+            "India": [1980, 2020],
+            "Iran": [1990, 2020],
+            "Poland": [1980, 2020],
+            "Romania": [1980, 2020],
+            "USSR": [1980, 2020],
+            "Algeria": [1980, 2020],
+            "UnitedNationsPeacekeepers": [1980, 2020]
+        }
     },
     {
         "type": "IMPROVED_KILO",
@@ -149,7 +269,13 @@
             "ShipSubmarine"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Russia": [1980, 2020],
+            "USAFAggressors": [1980, 2020],
+            "USSR": [1980, 2020],
+            "UnitedNationsPeacekeepers": [1980, 2020]
+        }
     },
     {
         "type": "SOM",
@@ -157,7 +283,11 @@
             "ShipSubmarine"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Russia": [1970, 2020],
+            "USSR": [1970, 2020]
+        }
     },
     {
         "type": "CV_1143_5",
@@ -166,7 +296,11 @@
             "ShipCarrierSTOVL"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USAFAggressors": [1990, 2020],
+            "UnitedNationsPeacekeepers": [1990, 2020]
+        }
     },
     {
         "type": "CastleClass_01",
@@ -175,7 +309,11 @@
             "ShipCarrierSTOVL"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USAFAggressors": [1970, 2020],
+            "UnitedNationsPeacekeepers": [1970, 2020]
+        }
     },
     {
         "type": "HarborTug",
@@ -183,7 +321,10 @@
             "ShipTransport"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "ALL": [1950, 2020]
+        }
     },
     {
         "type": "hms_invincible",
@@ -191,7 +332,11 @@
             "ShipCarrierSTOVL"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USAFAggressors": [1970, 2010],
+            "UnitedNationsPeacekeepers": [1970, 2010]
+        }
     },
     {
         "type": "leander-gun-achilles",
@@ -200,7 +345,11 @@
             "ShipCarrierSTOVL"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "UnitedNationsPeacekeepers": [1970, 1990],
+            "UK": [1970, 1990]
+        }
     },
     {
         "type": "leander-gun-andromeda",
@@ -209,7 +358,11 @@
             "ShipCarrierSTOVL"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "UnitedNationsPeacekeepers": [1970, 1990],
+            "UK": [1970, 1990]
+        }
     },
     {
         "type": "leander-gun-ariadne",
@@ -218,7 +371,11 @@
             "ShipCarrierSTOVL"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "UnitedNationsPeacekeepers": [1970, 1990],
+            "Chile": [1970, 1990]
+        }
     },
     {
         "type": "leander-gun-condell",
@@ -227,7 +384,12 @@
             "ShipCarrierSTOVL"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "UnitedNationsPeacekeepers": [1970, 2010],
+            "Chile": [2010, 2020],
+            "UK": [1970, 2010]
+        }
     },
     {
         "type": "leander-gun-lynch",
@@ -236,7 +398,10 @@
             "ShipCarrierSTOVL"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "UnitedNationsPeacekeepers": [1970, 1990]
+        }
     },
     {
         "type": "Ship_Tilde_Supply",
@@ -244,7 +409,10 @@
             "ShipTransport"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "UnitedNationsPeacekeepers": [2000, 2020]
+        }
     },
     {
         "type": "santafe",
@@ -252,7 +420,12 @@
             "ShipSubmarine"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "UnitedNationsPeacekeepers": [1940, 1970],
+            "Argentina": [1970, 1980],
+            "USA": [1940, 1970]
+        }
     },
     {
         "type": "HandyWind",
@@ -261,7 +434,10 @@
             "ShipCarrierSTOVL"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "ALL": [1970, 2020]
+        }
     },
     {
         "type": "atconveyor",
@@ -270,7 +446,10 @@
             "ShipCarrierSTOVL"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "ALL": [1970, 2020]
+        }
     },
     {
         "type": "Seawise_Giant",
@@ -279,7 +458,10 @@
             "ShipCarrierSTOVL"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "ALL": [1980, 2020]
+        }
     },
     {
         "type": "La_Combattante_II",
@@ -287,7 +469,18 @@
             "ShipFrigate"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Germany": [1970, 2020],
+            "Georgia": [1970, 2020],
+            "Greece": [1970, 2020],
+            "Iran": [1970, 2020],
+            "Malaysia": [1970, 2020],
+            "Indonesia": [1970, 2020],
+            "Chile": [1970, 2020],
+            "UnitedNationsPeacekeepers": [1970, 2020],
+            "Libya": [1970, 2020]
+        }
     },
     {
         "type": "BDK-775",
@@ -295,7 +488,14 @@
             "ShipFrigate"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Russia": [1970, 2020],
+            "Ukraine": [1970, 2020],
+            "Yemen": [1970, 2020],
+            "USSR": [1970, 2020],
+            "UnitedNationsPeacekeepers": [1970, 2020]
+        }
     },
     {
         "type": "CVN_71",
@@ -304,7 +504,12 @@
             "ShipCarrierSTOVL"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [1980, 2020],
+            "USAFAggressors": [1980, 2020],
+            "UnitedNationsPeacekeepers": [1980, 2020]
+        }
     },
     {
         "type": "CVN_72",
@@ -313,7 +518,12 @@
             "ShipCarrierSTOVL"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [1990, 2020],
+            "USAFAggressors": [1990, 2020],
+            "UnitedNationsPeacekeepers": [1990, 2020]
+        }
     },
     {
         "type": "CVN_73",
@@ -322,7 +532,12 @@
             "ShipCarrierSTOVL"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [1990, 2020],
+            "USAFAggressors": [1990, 2020],
+            "UnitedNationsPeacekeepers": [1990, 2020]
+        }
     },
     {
         "type": "Stennis",
@@ -331,7 +546,12 @@
             "ShipCarrierSTOVL"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [1990, 2020],
+            "USAFAggressors": [1990, 2020],
+            "UnitedNationsPeacekeepers": [1990, 2020]
+        }
     },
     {
         "type": "CVN_75",
@@ -340,7 +560,12 @@
             "ShipCarrierSTOVL"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [2000, 2020],
+            "USAFAggressors": [2000, 2020],
+            "UnitedNationsPeacekeepers": [2000, 2020]
+        }
     },
     {
         "type": "USS_Arleigh_Burke_IIa",
@@ -349,7 +574,11 @@
             "ShipCarrierSTOVL"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [1980, 2020],
+            "UnitedNationsPeacekeepers": [1980, 2020]
+        }
     },
     {
         "type": "LHA_Tarawa",
@@ -357,7 +586,11 @@
             "ShipCarrierSTOVL"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [1970, 2020],
+            "UnitedNationsPeacekeepers": [1970, 2020]
+        }
     },
     {
         "type": "Essex",
@@ -365,7 +598,10 @@
             "ShipCarrierSTOVL"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [1940, 1990]
+        }
     },
     
     {
@@ -375,7 +611,11 @@
             "ShipCarrierSTOVL"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "China": [2000, 2020],
+            "UnitedNationsPeacekeepers": [2000, 2020]
+        }
     },
     {
         "type": "Type_054A",
@@ -384,7 +624,11 @@
             "ShipCarrierSTOVL"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "China": [2010, 2020],
+            "UnitedNationsPeacekeepers": [2010, 2020]
+        }
     },
     {
         "type": "Type_052C",
@@ -392,7 +636,11 @@
             "ShipFrigate"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "China": [2000, 2020],
+            "UnitedNationsPeacekeepers": [2000, 2020]
+        }
     },
     {
         "type": "Type_093",
@@ -400,7 +648,11 @@
             "ShipSubmarine"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "China": [2000, 2020],
+            "UnitedNationsPeacekeepers": [2000, 2020]
+        }
     },
     {
         "type": "Type_071",
@@ -408,7 +660,11 @@
             "ShipCarrierSTOVL"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "China": [2000, 2020],
+            "UnitedNationsPeacekeepers": [2000, 2020]
+        }
     },
     {
         "type": "Forrestal",
@@ -417,7 +673,11 @@
             "ShipCarrierSTOVL"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USAFAggressors": [1990, 2020],
+            "UnitedNationsPeacekeepers": [1990, 2020]
+        }
     },
     {
         "type": "LST_Mk2",
@@ -425,7 +685,13 @@
             "ShipTransport"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [1940, 1970],
+            "UK": [1940, 1970],
+            "Canada": [1940, 1970],
+            "UnitedNationsPeacekeepers": [1940, 1970]
+        }
     },
     {
         "type": "USS_Samuel_Chase",
@@ -433,7 +699,11 @@
             "ShipTransport"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [1940, 1950],
+            "UnitedNationsPeacekeepers": [1940, 1950]
+        }
     },
     {
         "type": "Higgins_boat",
@@ -441,7 +711,11 @@
             "ShipSpeedboat"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [1940, 1950],
+            "UnitedNationsPeacekeepers": [1940, 1950]
+        }
     },
     {
         "type": "Uboat_VIIC",
@@ -449,7 +723,12 @@
             "ShipSubmarine"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Thirdreich": [1940, 1950],
+            "Italy": [1940, 1950],
+            "Germany": [1940, 1950]
+        }
     },
     {
         "type": "Schnellboot_type_S130",
@@ -457,19 +736,31 @@
             "ShipSpeedboat"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "UnitedNationsPeacekeepers": [1940, 1950],
+            "Thirdreich": [1940, 1950],
+            "Italy": [1940, 1950],
+            "Germany": [1940, 1950]
+        }
     },
         {
         "type": "CHAP_Project22160",
         "families": ["ShipFrigate"],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+          "Russia": [2010, 2020]
+        }
     },
             {
         "type": "CHAP_Project22160_TorM2KM",
         "families": ["ShipFrigate"],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+          "Russia": [2010, 2020]
+        }
     },
     {
         "type": "Type_021_1",
@@ -477,6 +768,21 @@
             "ShipFrigate"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "China": [1960, 2020],
+            "Cuba": [1960, 2020],
+            "Egypt": [1960, 2020],
+            "GDR": [1960, 2020],
+            "India": [1960, 2020],
+            "Iraq": [1960, 2020],
+            "Iran": [1960, 2020],
+            "NorthKorea": [1960, 2020],
+            "Poland": [1960, 2020],
+            "Romania": [1960, 2020],
+            "Syria": [1960, 2020],
+            "USSR": [1960, 2020],
+            "Yugoslavia": [1960, 2020]
+        }
     }
 ]

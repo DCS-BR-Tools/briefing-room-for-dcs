@@ -3966,65 +3966,7 @@
     "maxAlt": 16500,
     "cruiseSpeed": 215,
     "shape": "VSN_F35A",
-    "width": 10.7,
-    "operators": {
-      "USA": [
-        2010,
-        2020
-      ],
-      "Australia": [
-        2010,
-        2020
-      ],
-      "Belgium": [
-        2010,
-        2020
-      ],
-      "Canada": [
-        2010,
-        2020
-      ],
-      "Denmark": [
-        2010,
-        2020
-      ],
-      "Finland": [
-        2010,
-        2020
-      ],
-      "Germany": [
-        2010,
-        2020
-      ],
-      "Israel": [
-        2010,
-        2020
-      ],
-      "Italy": [
-        2010,
-        2020
-      ],
-      "Japan": [
-        2010,
-        2020
-      ],
-      "TheNetherlands": [
-        2010,
-        2020
-      ],
-      "Norway": [
-        2010,
-        2020
-      ],
-      "Poland": [
-        2010,
-        2020
-      ],
-      "SouthKorea": [
-        2010,
-        2020
-      ]
-    }
+    "width": 10.7
   },
   {
     "type": "VSN_F35A_AG",
@@ -7993,65 +7935,7 @@
     "maxAlt": 16500,
     "cruiseSpeed": 215,
     "shape": "VSN_F35A_AG",
-    "width": 10.7,
-    "operators": {
-      "USA": [
-        2010,
-        2020
-      ],
-      "Australia": [
-        2010,
-        2020
-      ],
-      "Belgium": [
-        2010,
-        2020
-      ],
-      "Canada": [
-        2010,
-        2020
-      ],
-      "Denmark": [
-        2010,
-        2020
-      ],
-      "Finland": [
-        2010,
-        2020
-      ],
-      "Germany": [
-        2010,
-        2020
-      ],
-      "Israel": [
-        2010,
-        2020
-      ],
-      "Italy": [
-        2010,
-        2020
-      ],
-      "Japan": [
-        2010,
-        2020
-      ],
-      "TheNetherlands": [
-        2010,
-        2020
-      ],
-      "Norway": [
-        2010,
-        2020
-      ],
-      "Poland": [
-        2010,
-        2020
-      ],
-      "SouthKorea": [
-        2010,
-        2020
-      ]
-    }
+    "width": 10.7
   },
   {
     "type": "VSN_F35B",
@@ -12380,17 +12264,7 @@
     "maxAlt": 16500,
     "cruiseSpeed": 215,
     "shape": "VSN_F35B",
-    "width": 10.7,
-    "operators": {
-      "USA": [
-        2010,
-        2020
-      ],
-      "UK": [
-        2010,
-        2020
-      ]
-    }
+    "width": 10.7
   },
   {
     "type": "VSN_F35B_AG",
@@ -16719,17 +16593,7 @@
     "maxAlt": 16500,
     "cruiseSpeed": 215,
     "shape": "VSN_F35B_AG",
-    "width": 10.7,
-    "operators": {
-      "USA": [
-        2010,
-        2020
-      ],
-      "UK": [
-        2010,
-        2020
-      ]
-    }
+    "width": 10.7
   },
   {
     "type": "VSN_F35C",
@@ -20608,13 +20472,7 @@
     "maxAlt": 16500,
     "cruiseSpeed": 215,
     "shape": "VSN_F35C",
-    "width": 10.7,
-    "operators": {
-      "USA": [
-        2010,
-        2020
-      ]
-    }
+    "width": 10.7
   },
   {
     "type": "VSN_F35C_AG",
@@ -24493,12 +24351,6 @@
     "maxAlt": 16500,
     "cruiseSpeed": 215,
     "shape": "VSN_F35C_AG",
-    "width": 10.7,
-    "operators": {
-      "USA": [
-        2010,
-        2020
-      ]
-    }
+    "width": 10.7
   }
 ]

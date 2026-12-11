@@ -15884,33 +15884,7 @@
     "maxAlt": 16000,
     "cruiseSpeed": 220,
     "shape": "JAS39Gripen",
-    "width": 8.4,
-    "operators": {
-      "Brazil": [
-        1980,
-        2020
-      ],
-      "CzechRepublic": [
-        1980,
-        2020
-      ],
-      "Hungary": [
-        1980,
-        2020
-      ],
-      "SouthAfrica": [
-        1980,
-        2020
-      ],
-      "Sweden": [
-        1980,
-        2020
-      ],
-      "Thailand": [
-        1980,
-        2020
-      ]
-    }
+    "width": 8.4
   },
   {
     "type": "JAS39Gripen_AG",
@@ -32359,33 +32333,7 @@
     "maxAlt": 16000,
     "cruiseSpeed": 220,
     "shape": "JAS39Gripen_AG",
-    "width": 8.4,
-    "operators": {
-      "Brazil": [
-        1980,
-        2020
-      ],
-      "CzechRepublic": [
-        1980,
-        2020
-      ],
-      "Hungary": [
-        1980,
-        2020
-      ],
-      "SouthAfrica": [
-        1980,
-        2020
-      ],
-      "Sweden": [
-        1980,
-        2020
-      ],
-      "Thailand": [
-        1980,
-        2020
-      ]
-    }
+    "width": 8.4
   },
   {
     "type": "JAS39Gripen_BVR",
@@ -48272,32 +48220,6 @@
     "maxAlt": 16000,
     "cruiseSpeed": 220,
     "shape": "JAS39Gripen",
-    "width": 8.4,
-    "operators": {
-      "Brazil": [
-        1980,
-        2020
-      ],
-      "CzechRepublic": [
-        1980,
-        2020
-      ],
-      "Hungary": [
-        1980,
-        2020
-      ],
-      "SouthAfrica": [
-        1980,
-        2020
-      ],
-      "Sweden": [
-        1980,
-        2020
-      ],
-      "Thailand": [
-        1980,
-        2020
-      ]
-    }
+    "width": 8.4
   }
 ]

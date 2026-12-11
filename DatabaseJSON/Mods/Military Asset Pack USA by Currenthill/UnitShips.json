@@ -15,13 +15,7 @@
     "helicopterStorage": 2,
     "detectionRange": 450000,
     "threatRangeMin": 1000,
-    "threatRange": 240000,
-    "operators": {
-      "USA": [
-        2020,
-        2020
-      ]
-    }
+    "threatRange": 240000
   },
   {
     "type": "Arleigh_Burke_Flight_III_LACM",
@@ -39,13 +33,7 @@
     "helicopterStorage": 2,
     "detectionRange": 450000,
     "threatRangeMin": 1000,
-    "threatRange": 240000,
-    "operators": {
-      "USA": [
-        2020,
-        2020
-      ]
-    }
+    "threatRange": 240000
   },
   {
     "type": "Arleigh_Burke_Flight_III_SAM",
@@ -63,13 +51,7 @@
     "helicopterStorage": 2,
     "detectionRange": 450000,
     "threatRangeMin": 1000,
-    "threatRange": 240000,
-    "operators": {
-      "USA": [
-        2020,
-        2020
-      ]
-    }
+    "threatRange": 240000
   },
   {
     "type": "Ticonderoga_CMP_AShM",
@@ -87,13 +69,7 @@
     "helicopterStorage": 2,
     "detectionRange": 370000,
     "threatRangeMin": 1000,
-    "threatRange": 240000,
-    "operators": {
-      "USA": [
-        2020,
-        2020
-      ]
-    }
+    "threatRange": 240000
   },
   {
     "type": "Ticonderoga_CMP_LACM",
@@ -111,13 +87,7 @@
     "helicopterStorage": 2,
     "detectionRange": 370000,
     "threatRangeMin": 1000,
-    "threatRange": 240000,
-    "operators": {
-      "USA": [
-        2020,
-        2020
-      ]
-    }
+    "threatRange": 240000
   },
   {
     "type": "Ticonderoga_CMP_SAM",
@@ -135,12 +105,6 @@
     "helicopterStorage": 2,
     "detectionRange": 370000,
     "threatRangeMin": 1000,
-    "threatRange": 240000,
-    "operators": {
-      "USA": [
-        2020,
-        2020
-      ]
-    }
+    "threatRange": 240000
   }
 ]

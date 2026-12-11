@@ -7,13 +7,7 @@
     "module": "Military Asset Pack Russia by Currenthill",
     "shape": "2S38",
     "detectionRange": 12000,
-    "threatRange": 5000,
-    "operators": {
-      "Russia": [
-        2010,
-        2020
-      ]
-    }
+    "threatRange": 5000
   },
   {
     "type": "CH_2S38_LG",
@@ -24,13 +18,7 @@
     "shape": "2S38",
     "detectionRange": 12000,
     "threatRangeMin": 500,
-    "threatRange": 8000,
-    "operators": {
-      "Russia": [
-        2010,
-        2020
-      ]
-    }
+    "threatRange": 8000
   },
   {
     "type": "CH_3K60_BAL",
@@ -41,13 +29,7 @@
     "shape": "3K60_Bal",
     "detectionRange": 260000,
     "threatRangeMin": 7000,
-    "threatRange": 260000,
-    "operators": {
-      "Russia": [
-        2010,
-        2020
-      ]
-    }
+    "threatRange": 260000
   },
   {
     "type": "CH_DSHK_HMG_RUS",
@@ -57,13 +39,7 @@
     "module": "Military Asset Pack Russia by Currenthill",
     "shape": "DShK-MG-Rus",
     "detectionRange": 5000,
-    "threatRange": 1800,
-    "operators": {
-      "Russia": [
-        1940,
-        2020
-      ]
-    }
+    "threatRange": 1800
   },
   {
     "type": "CH_DSHK_HMG_UKR",
@@ -73,13 +49,7 @@
     "module": "Military Asset Pack Russia by Currenthill",
     "shape": "DShK-MG-Ukr",
     "detectionRange": 5000,
-    "threatRange": 1800,
-    "operators": {
-      "Ukraine": [
-        1940,
-        2020
-      ]
-    }
+    "threatRange": 1800
   },
   {
     "type": "CH_IskanderK",
@@ -90,13 +60,7 @@
     "shape": "Iskander-K",
     "detectionRange": 1500000,
     "threatRangeMin": 20000,
-    "threatRange": 1500000,
-    "operators": {
-      "Russia": [
-        2000,
-        2020
-      ]
-    }
+    "threatRange": 1500000
   },
   {
     "type": "CH_IskanderM",
@@ -107,13 +71,7 @@
     "shape": "Iskander-M",
     "detectionRange": 500000,
     "threatRangeMin": 150000,
-    "threatRange": 500000,
-    "operators": {
-      "Russia": [
-        2000,
-        2020
-      ]
-    }
+    "threatRange": 500000
   },
   {
     "type": "CH_S350_50K6",
@@ -123,13 +81,7 @@
     "module": "Military Asset Pack Russia by Currenthill",
     "shape": "S350_50K6",
     "detectionRange": 0,
-    "threatRange": 0,
-    "operators": {
-      "Russia": [
-        2010,
-        2020
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "CH_S350_50N6",
@@ -139,13 +91,7 @@
     "module": "Military Asset Pack Russia by Currenthill",
     "shape": "S350_50N6",
     "detectionRange": 200000,
-    "threatRange": 0,
-    "operators": {
-      "Russia": [
-        2010,
-        2020
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "CH_S350_50P6_9M100",
@@ -156,13 +102,7 @@
     "shape": "S350_50P6_9M100",
     "detectionRange": 0,
     "threatRangeMin": 1500,
-    "threatRange": 15000,
-    "operators": {
-      "Russia": [
-        2010,
-        2020
-      ]
-    }
+    "threatRange": 15000
   },
   {
     "type": "CH_S350_50P6_9M96D",
@@ -173,13 +113,7 @@
     "shape": "S350_50P6_9M96D",
     "detectionRange": 0,
     "threatRangeMin": 2500,
-    "threatRange": 150000,
-    "operators": {
-      "Russia": [
-        2010,
-        2020
-      ]
-    }
+    "threatRange": 150000
   },
   {
     "type": "CH_S350_96L6",
@@ -189,13 +123,7 @@
     "module": "Military Asset Pack Russia by Currenthill",
     "shape": "S350_96L6",
     "detectionRange": 300000,
-    "threatRange": 0,
-    "operators": {
-      "Russia": [
-        2010,
-        2020
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "CH_T14",
@@ -206,13 +134,7 @@
     "shape": "T-14",
     "detectionRange": 8000,
     "threatRangeMin": 100,
-    "threatRange": 5000,
-    "operators": {
-      "Russia": [
-        2020,
-        2020
-      ]
-    }
+    "threatRange": 5000
   },
   {
     "type": "CH_T90M",
@@ -223,13 +145,7 @@
     "shape": "T-90M",
     "detectionRange": 8000,
     "threatRangeMin": 100,
-    "threatRange": 5000,
-    "operators": {
-      "Russia": [
-        2010,
-        2020
-      ]
-    }
+    "threatRange": 5000
   },
   {
     "type": "CH_TigrM",
@@ -239,13 +155,7 @@
     "module": "Military Asset Pack Russia by Currenthill",
     "shape": "TigrM",
     "detectionRange": 0,
-    "threatRange": 1200,
-    "operators": {
-      "Russia": [
-        2000,
-        2020
-      ]
-    }
+    "threatRange": 1200
   },
   {
     "type": "K300P",
@@ -256,13 +166,7 @@
     "shape": "K-300P",
     "detectionRange": 400000,
     "threatRangeMin": 4500,
-    "threatRange": 400000,
-    "operators": {
-      "Russia": [
-        2010,
-        2020
-      ]
-    }
+    "threatRange": 400000
   },
   {
     "type": "MonolitB",
@@ -272,13 +176,7 @@
     "module": "Military Asset Pack Russia by Currenthill",
     "shape": "Monolit-B",
     "detectionRange": 800000,
-    "threatRange": 0,
-    "operators": {
-      "Russia": [
-        2010,
-        2020
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "PantsirS1",
@@ -650,13 +548,7 @@
     "shape": "Pantsir-S1",
     "detectionRange": 36000,
     "threatRangeMin": 1200,
-    "threatRange": 20000,
-    "operators": {
-      "Russia": [
-        2010,
-        2020
-      ]
-    }
+    "threatRange": 20000
   },
   {
     "type": "PantsirS2",
@@ -1028,13 +920,7 @@
     "shape": "Pantsir-S2",
     "detectionRange": 40000,
     "threatRangeMin": 1200,
-    "threatRange": 30000,
-    "operators": {
-      "Russia": [
-        2010,
-        2020
-      ]
-    }
+    "threatRange": 30000
   },
   {
     "type": "TorM2",
@@ -1045,13 +931,7 @@
     "shape": "Tor-M2",
     "detectionRange": 25000,
     "threatRangeMin": 1000,
-    "threatRange": 12000,
-    "operators": {
-      "Russia": [
-        2000,
-        2020
-      ]
-    }
+    "threatRange": 12000
   },
   {
     "type": "TorM2K",
@@ -1062,13 +942,7 @@
     "shape": "Tor-M2K",
     "detectionRange": 25000,
     "threatRangeMin": 1000,
-    "threatRange": 12000,
-    "operators": {
-      "Russia": [
-        2000,
-        2020
-      ]
-    }
+    "threatRange": 12000
   },
   {
     "type": "TorM2M",
@@ -1079,12 +953,6 @@
     "shape": "Tor-M2M",
     "detectionRange": 25000,
     "threatRangeMin": 1000,
-    "threatRange": 16000,
-    "operators": {
-      "Russia": [
-        2010,
-        2020
-      ]
-    }
+    "threatRange": 16000
   }
 ]

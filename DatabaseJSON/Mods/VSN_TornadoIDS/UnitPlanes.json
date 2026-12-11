@@ -4220,29 +4220,7 @@
     "maxAlt": 18300,
     "cruiseSpeed": 220,
     "shape": "VSN_TornadoGR4",
-    "width": 13.05,
-    "operators": {
-      "UK": [
-        1970,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        1970,
-        2020
-      ],
-      "Germany": [
-        1970,
-        2020
-      ],
-      "Italy": [
-        1970,
-        2020
-      ],
-      "SaudiArabia": [
-        1970,
-        2020
-      ]
-    }
+    "width": 13.05
   },
   {
     "type": "VSN_TornadoIDS",
@@ -8375,28 +8353,6 @@
     "maxAlt": 18300,
     "cruiseSpeed": 220,
     "shape": "VSN_TornadoIDS",
-    "width": 13.05,
-    "operators": {
-      "Germany": [
-        1970,
-        2020
-      ],
-      "Italy": [
-        1970,
-        2020
-      ],
-      "SaudiArabia": [
-        1970,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        1970,
-        2020
-      ],
-      "UK": [
-        1970,
-        2020
-      ]
-    }
+    "width": 13.05
   }
 ]

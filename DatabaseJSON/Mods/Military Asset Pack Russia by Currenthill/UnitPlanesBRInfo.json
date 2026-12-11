@@ -3,6 +3,9 @@
         "type": "CH_Tu-95MSM",
         "families": ["PlaneBomber"],
         "lowPolly": false,
-        "playerControllable": false
+        "playerControllable": false,
+        "operators": {
+            "Russia": [2020, 2020]
+        }
     }
 ]

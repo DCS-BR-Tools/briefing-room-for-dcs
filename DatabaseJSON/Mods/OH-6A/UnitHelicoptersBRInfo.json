@@ -7,6 +7,12 @@
             "HelicopterTransport"
         ],
         "lowPolly": false,
-        "playerControllable": true
+        "playerControllable": true,
+        "operators": {
+            "USA": [1960, 2020],
+            "Japan": [1960, 2020],
+            "Spain": [1960, 2020],
+            "Denmark": [1960, 2020]
+        }
     }
 ]

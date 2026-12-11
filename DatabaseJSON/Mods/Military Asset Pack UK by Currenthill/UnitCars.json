@@ -7,12 +7,6 @@
     "module": "Military Asset Pack UK by Currenthill",
     "shape": "Challenger3",
     "detectionRange": 0,
-    "threatRange": 8000,
-    "operators": {
-      "UK": [
-        1990,
-        2020
-      ]
-    }
+    "threatRange": 8000
   }
 ]

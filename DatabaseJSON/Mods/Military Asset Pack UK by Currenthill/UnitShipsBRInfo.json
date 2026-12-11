@@ -3,12 +3,18 @@
         "type": "CH_Type26",
         "families": ["ShipFrigate"],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "UK": [2020, 2020]
+        }
     },
     {
         "type": "Type45",
         "families": ["ShipFrigate"],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "UK": [2010, 2020]
+        }
     }
 ]

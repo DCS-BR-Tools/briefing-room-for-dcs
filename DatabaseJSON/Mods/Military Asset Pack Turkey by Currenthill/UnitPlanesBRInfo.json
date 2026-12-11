@@ -3,6 +3,10 @@
         "type": "TB-2 UCAV",
         "families": ["PlaneDrone"],
         "lowPolly": false,
-        "playerControllable": false
+        "playerControllable": false,
+        "operators": {
+            "Turkey": [2010, 2020],
+            "Ukraine": [2020, 2020]
+        }
     }
 ]

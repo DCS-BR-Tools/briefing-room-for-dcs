@@ -7,6 +7,9 @@
             "PlaneStrike"
         ],
         "lowPolly": false,
-        "playerControllable": true
+        "playerControllable": true,
+        "operators": {
+            "Italy": [1960, 1990]
+        }
     }
 ]

@@ -7,7 +7,14 @@
             "PlaneStrike"
         ],
         "lowPolly": false,
-        "playerControllable": true
+        "playerControllable": true,
+        "operators": {
+            "Egypt": [1990, 2020],
+            "France": [1990, 2020],
+            "Greece": [1990, 2020],
+            "India": [1990, 2020],
+            "Qatar": [1990, 2020]
+        }
     },
     {
         "type": "Rafale_M",
@@ -17,7 +24,14 @@
             "PlaneStrike"
         ],
         "lowPolly": false,
-        "playerControllable": true
+        "playerControllable": true,
+        "operators": {
+            "Egypt": [1990, 2020],
+            "France": [1990, 2020],
+            "Greece": [1990, 2020],
+            "India": [1990, 2020],
+            "Qatar": [1990, 2020]
+        }
     },
     {
         "type": "Rafale_C",
@@ -27,7 +41,14 @@
             "PlaneStrike"
         ],
         "lowPolly": false,
-        "playerControllable": true
+        "playerControllable": true,
+        "operators": {
+            "Egypt": [1990, 2020],
+            "France": [1990, 2020],
+            "Greece": [1990, 2020],
+            "India": [1990, 2020],
+            "Qatar": [1990, 2020]
+        }
     },
     {
         "type": "Rafale_B",
@@ -37,6 +58,13 @@
             "PlaneStrike"
         ],
         "lowPolly": false,
-        "playerControllable": true
+        "playerControllable": true,
+        "operators": {
+            "Egypt": [1990, 2020],
+            "France": [1990, 2020],
+            "Greece": [1990, 2020],
+            "India": [1990, 2020],
+            "Qatar": [1990, 2020]
+        }
     }
 ]

@@ -5147,12 +5147,6 @@
     "maxAlt": 12192,
     "cruiseSpeed": 237,
     "shape": "VSN_A6A",
-    "width": 10.15,
-    "operators": {
-      "USA": [
-        1960,
-        1990
-      ]
-    }
+    "width": 10.15
   }
 ]

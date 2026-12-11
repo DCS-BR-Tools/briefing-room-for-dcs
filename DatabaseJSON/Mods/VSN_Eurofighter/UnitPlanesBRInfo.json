@@ -6,7 +6,18 @@
             "PlaneInterceptor"
         ],
         "lowPolly": false,
-        "playerControllable": true
+        "playerControllable": true,
+        "operators": {
+            "Austria": [2000, 2020],
+            "Germany": [2000, 2020],
+            "Italy": [2000, 2020],
+            "Kuwait": [2000, 2020],
+            "Oman": [2000, 2020],
+            "SaudiArabia": [2000, 2020],
+            "Spain": [2000, 2020],
+            "UK": [2000, 2020],
+            "Qatar": [2000, 2020]
+        }
     },
     {
         "type": "VSN_Eurofighter_AG",
@@ -15,6 +26,17 @@
             "PlaneStrike"
         ],
         "lowPolly": false,
-        "playerControllable": true
+        "playerControllable": true,
+        "operators": {
+            "Austria": [2000, 2020],
+            "Germany": [2000, 2020],
+            "Italy": [2000, 2020],
+            "Kuwait": [2000, 2020],
+            "Oman": [2000, 2020],
+            "SaudiArabia": [2000, 2020],
+            "Spain": [2000, 2020],
+            "UK": [2000, 2020],
+            "Qatar": [2000, 2020]
+        }
     }
 ]

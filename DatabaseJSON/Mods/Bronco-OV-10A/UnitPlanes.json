@@ -5727,28 +5727,6 @@
     "maxAlt": 15240,
     "cruiseSpeed": 110,
     "shape": "OV-10A",
-    "width": 12.9,
-    "operators": {
-      "USA": [
-        1960,
-        2000
-      ],
-      "Philippines": [
-        1960,
-        2020
-      ],
-      "Indonesia": [
-        1960,
-        2020
-      ],
-      "Thailand": [
-        1960,
-        2020
-      ],
-      "Germany": [
-        1960,
-        2020
-      ]
-    }
+    "width": 12.9
   }
 ]

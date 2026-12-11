@@ -6,6 +6,13 @@
             "PlaneCATOBAR"
         ],
         "lowPolly": false,
-        "playerControllable": true
+        "playerControllable": true,
+        "operators": {
+            "USA": [1960, 2020],
+            "Egypt": [1960, 2020],
+            "France": [1960, 2020],
+            "Japan": [1960, 2020],
+            "Israel": [1960, 2020]
+        }
     }
 ]

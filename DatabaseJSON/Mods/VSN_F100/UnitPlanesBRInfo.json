@@ -7,6 +7,12 @@
             "PlaneStrike"
         ],
         "lowPolly": false,
-        "playerControllable": true
+        "playerControllable": true,
+        "operators": {
+            "USA": [1950, 1970],
+            "Denmark": [1950, 1970],
+            "France": [1950, 1970],
+            "Turkey": [1950, 1970]
+        }
     }
 ]

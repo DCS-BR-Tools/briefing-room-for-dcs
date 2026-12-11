@@ -9740,17 +9740,7 @@
     },
     "maxAlt": 16000,
     "cruiseSpeed": 220,
-    "width": 13.62456,
-    "operators": {
-      "USA": [
-        2000,
-        2020
-      ],
-      "Australia": [
-        2000,
-        2020
-      ]
-    }
+    "width": 13.62456
   },
   {
     "type": "FA-18E",
@@ -20212,17 +20202,7 @@
     },
     "maxAlt": 16000,
     "cruiseSpeed": 220,
-    "width": 13.62456,
-    "operators": {
-      "USA": [
-        1990,
-        2020
-      ],
-      "Kuwait": [
-        1990,
-        2020
-      ]
-    }
+    "width": 13.62456
   },
   {
     "type": "FA-18ET",
@@ -26732,17 +26712,7 @@
     "maxAlt": 16000,
     "cruiseSpeed": 220,
     "shape": "FA_18ET",
-    "width": 13.62456,
-    "operators": {
-      "USA": [
-        1990,
-        2020
-      ],
-      "Kuwait": [
-        1990,
-        2020
-      ]
-    }
+    "width": 13.62456
   },
   {
     "type": "FA-18F",
@@ -37466,17 +37436,7 @@
     },
     "maxAlt": 16000,
     "cruiseSpeed": 220,
-    "width": 13.62456,
-    "operators": {
-      "USA": [
-        1990,
-        2020
-      ],
-      "Australia": [
-        1990,
-        2020
-      ]
-    }
+    "width": 13.62456
   },
   {
     "type": "FA-18FT",
@@ -43993,16 +43953,6 @@
     "maxAlt": 16000,
     "cruiseSpeed": 220,
     "shape": "FA_18FT",
-    "width": 13.62456,
-    "operators": {
-      "USA": [
-        1990,
-        2020
-      ],
-      "Australia": [
-        1990,
-        2020
-      ]
-    }
+    "width": 13.62456
   }
 ]

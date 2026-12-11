@@ -3,6 +3,9 @@
         "type": "CH_Challenger3",
         "families": ["VehicleMBT"],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "UK": [1990, 2020]
+        }
     }
 ]

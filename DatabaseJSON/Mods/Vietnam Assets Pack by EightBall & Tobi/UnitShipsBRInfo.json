@@ -3,6 +3,9 @@
         "type": "vap_us_seafloat",
         "families": ["ShipTransport"],
         "lowPolly": false,
-        "immovable": true
+        "immovable": true,
+        "operators": {
+            "USA": [1950, 1970]
+        }
     },
 ]

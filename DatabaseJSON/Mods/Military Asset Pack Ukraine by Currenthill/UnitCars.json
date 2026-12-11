@@ -8,13 +8,7 @@
     "shape": "BTR-4",
     "detectionRange": 0,
     "threatRangeMin": 150,
-    "threatRange": 5000,
-    "operators": {
-      "Ukraine": [
-        2010,
-        2020
-      ]
-    }
+    "threatRange": 5000
   },
   {
     "type": "CH_Alligator_Sniper",
@@ -24,13 +18,7 @@
     "module": "Military Asset Pack Ukraine by Currenthill",
     "shape": "Alligator_Sniper",
     "detectionRange": 5000,
-    "threatRange": 3000,
-    "operators": {
-      "Ukraine": [
-        2020,
-        2020
-      ]
-    }
+    "threatRange": 3000
   },
   {
     "type": "CH_Stugna_P",
@@ -40,13 +28,7 @@
     "module": "Military Asset Pack Ukraine by Currenthill",
     "shape": "Stugna-P",
     "detectionRange": 5500,
-    "threatRange": 5500,
-    "operators": {
-      "Ukraine": [
-        2010,
-        2020
-      ]
-    }
+    "threatRange": 5500
   },
   {
     "type": "CH_T64BV",
@@ -57,13 +39,7 @@
     "shape": "T-64BV",
     "detectionRange": 5000,
     "threatRangeMin": 100,
-    "threatRange": 4000,
-    "operators": {
-      "Ukraine": [
-        2010,
-        2020
-      ]
-    }
+    "threatRange": 4000
   },
   {
     "type": "T84_OplotM",
@@ -74,12 +50,6 @@
     "shape": "T-84_OplotM",
     "detectionRange": 8000,
     "threatRangeMin": 100,
-    "threatRange": 5000,
-    "operators": {
-      "Ukraine": [
-        2010,
-        2020
-      ]
-    }
+    "threatRange": 5000
   }
 ]

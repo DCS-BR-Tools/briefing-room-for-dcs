@@ -7,7 +7,15 @@
             "PlaneStrike"
         ],
         "lowPolly": false,
-        "playerControllable": true
+        "playerControllable": true,
+        "operators": {
+            "Brazil": [1980, 2020],
+            "CzechRepublic": [1980, 2020],
+            "Hungary": [1980, 2020],
+            "SouthAfrica": [1980, 2020],
+            "Sweden": [1980, 2020],
+            "Thailand": [1980, 2020]
+        }
     },
     {
         "type": "JAS39Gripen_AG",
@@ -17,7 +25,15 @@
             "PlaneStrike"
         ],
         "lowPolly": false,
-        "playerControllable": true
+        "playerControllable": true,
+        "operators": {
+            "Brazil": [1980, 2020],
+            "CzechRepublic": [1980, 2020],
+            "Hungary": [1980, 2020],
+            "SouthAfrica": [1980, 2020],
+            "Sweden": [1980, 2020],
+            "Thailand": [1980, 2020]
+        }
     },
         {
         "type": "JAS39Gripen_BVR",
@@ -25,6 +41,14 @@
             "PlaneFighter"
         ],
         "lowPolly": false,
-        "playerControllable": true
+        "playerControllable": true,
+        "operators": {
+          "Brazil": [1980, 2020],
+          "CzechRepublic": [1980, 2020],
+          "Hungary": [1980, 2020],
+          "SouthAfrica": [1980, 2020],
+          "Sweden": [1980, 2020],
+          "Thailand": [1980, 2020]
+        }
     }
 ]

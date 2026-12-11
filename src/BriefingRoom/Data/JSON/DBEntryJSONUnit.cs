@@ -69,13 +69,24 @@ namespace BriefingRoom4DCS.Data
             return new List<Decade> { min, max };
         }
 
-        internal static Dictionary<Country, (Decade start, Decade end)> GetOperationalCountries(Unit unit)
+        internal static Dictionary<Country, (Decade start, Decade end)> GetOperationalCountries(Unit unit, BRInfo supportInfo = null)
         {
             var unitId = string.IsNullOrWhiteSpace(unit?.type) ? "<unknown>" : unit.type;
-            if (unit?.Operators == null || unit.Operators.Count == 0)
+            var supportOperators = supportInfo?.operators;
+            var unitOperators = unit?.Operators;
+            if (supportOperators != null && unitOperators != null &&
+                (supportOperators.Count != unitOperators.Count || supportOperators.Any(info =>
+                    !unitOperators.Any(legacy =>
+                        string.Equals(info.Key.Replace(" ", ""), legacy.Key.Replace(" ", ""), StringComparison.InvariantCultureIgnoreCase) &&
+                        ((info.Value == null && legacy.Value == null) ||
+                         (info.Value != null && legacy.Value != null && info.Value.SequenceEqual(legacy.Value)))))))
+                BriefingRoom.PrintToLog($"\"{unitId}\" has conflicting operational data in BRInfo and unit data; using BRInfo.", LogMessageErrorLevel.Warning);
+
+            var operators = supportOperators ?? unitOperators;
+            if (operators == null || operators.Count == 0)
                 BriefingRoom.PrintToLog($"\"{unitId}\" operational data is empty.", LogMessageErrorLevel.Warning);
 
-            return (unit?.Operators ?? new Dictionary<string, List<int>>())
+            return (operators ?? new Dictionary<string, List<int>>())
                 .ToDictionary(x => (Country)Enum.Parse(typeof(Country), x.Key.Replace(" ", ""), true), x => (start: (Decade)x.Value[0], end: (Decade)x.Value[1]));
         }
     }

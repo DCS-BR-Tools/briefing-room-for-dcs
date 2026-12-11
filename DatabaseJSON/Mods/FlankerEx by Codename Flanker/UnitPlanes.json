@@ -4240,57 +4240,7 @@
     "maxAlt": 18500,
     "cruiseSpeed": 170,
     "shape": "Su-30MK",
-    "width": 14.7,
-    "operators": {
-      "Russia": [
-        1990,
-        2020
-      ],
-      "Belarus": [
-        2020,
-        2020
-      ],
-      "China": [
-        2000,
-        2020
-      ],
-      "India": [
-        2000,
-        2020
-      ],
-      "Kazakhstan": [
-        2010,
-        2020
-      ],
-      "Vietnam": [
-        2000,
-        2020
-      ],
-      "Venezuela": [
-        2000,
-        2020
-      ],
-      "Malaysia": [
-        2000,
-        2020
-      ],
-      "Indonesia": [
-        2000,
-        2020
-      ],
-      "Algeria": [
-        2000,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        1990,
-        2020
-      ],
-      "USSR": [
-        1990,
-        2020
-      ]
-    }
+    "width": 14.7
   },
   {
     "type": "Su-30MKA-AG",
@@ -8533,57 +8483,7 @@
     "maxAlt": 18500,
     "cruiseSpeed": 170,
     "shape": "Su-30MK",
-    "width": 14.7,
-    "operators": {
-      "Russia": [
-        1990,
-        2020
-      ],
-      "Belarus": [
-        2020,
-        2020
-      ],
-      "China": [
-        2000,
-        2020
-      ],
-      "India": [
-        2000,
-        2020
-      ],
-      "Kazakhstan": [
-        2010,
-        2020
-      ],
-      "Vietnam": [
-        2000,
-        2020
-      ],
-      "Venezuela": [
-        2000,
-        2020
-      ],
-      "Malaysia": [
-        2000,
-        2020
-      ],
-      "Indonesia": [
-        2000,
-        2020
-      ],
-      "Algeria": [
-        2000,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        1990,
-        2020
-      ],
-      "USSR": [
-        1990,
-        2020
-      ]
-    }
+    "width": 14.7
   },
   {
     "type": "Su-30MKI",
@@ -13006,57 +12906,7 @@
     "maxAlt": 18500,
     "cruiseSpeed": 170,
     "shape": "Su-30MK",
-    "width": 14.7,
-    "operators": {
-      "Russia": [
-        1990,
-        2020
-      ],
-      "Belarus": [
-        2020,
-        2020
-      ],
-      "China": [
-        2000,
-        2020
-      ],
-      "India": [
-        2000,
-        2020
-      ],
-      "Kazakhstan": [
-        2010,
-        2020
-      ],
-      "Vietnam": [
-        2000,
-        2020
-      ],
-      "Venezuela": [
-        2000,
-        2020
-      ],
-      "Malaysia": [
-        2000,
-        2020
-      ],
-      "Indonesia": [
-        2000,
-        2020
-      ],
-      "Algeria": [
-        2000,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        1990,
-        2020
-      ],
-      "USSR": [
-        1990,
-        2020
-      ]
-    }
+    "width": 14.7
   },
   {
     "type": "Su-30MKI-AG",
@@ -17479,57 +17329,7 @@
     "maxAlt": 18500,
     "cruiseSpeed": 170,
     "shape": "Su-30MK",
-    "width": 14.7,
-    "operators": {
-      "Russia": [
-        1990,
-        2020
-      ],
-      "Belarus": [
-        2020,
-        2020
-      ],
-      "China": [
-        2000,
-        2020
-      ],
-      "India": [
-        2000,
-        2020
-      ],
-      "Kazakhstan": [
-        2010,
-        2020
-      ],
-      "Vietnam": [
-        2000,
-        2020
-      ],
-      "Venezuela": [
-        2000,
-        2020
-      ],
-      "Malaysia": [
-        2000,
-        2020
-      ],
-      "Indonesia": [
-        2000,
-        2020
-      ],
-      "Algeria": [
-        2000,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        1990,
-        2020
-      ],
-      "USSR": [
-        1990,
-        2020
-      ]
-    }
+    "width": 14.7
   },
   {
     "type": "Su-30MKM",
@@ -21772,57 +21572,7 @@
     "maxAlt": 18500,
     "cruiseSpeed": 170,
     "shape": "Su-30MK",
-    "width": 14.7,
-    "operators": {
-      "Russia": [
-        1990,
-        2020
-      ],
-      "Belarus": [
-        2020,
-        2020
-      ],
-      "China": [
-        2000,
-        2020
-      ],
-      "India": [
-        2000,
-        2020
-      ],
-      "Kazakhstan": [
-        2010,
-        2020
-      ],
-      "Vietnam": [
-        2000,
-        2020
-      ],
-      "Venezuela": [
-        2000,
-        2020
-      ],
-      "Malaysia": [
-        2000,
-        2020
-      ],
-      "Indonesia": [
-        2000,
-        2020
-      ],
-      "Algeria": [
-        2000,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        1990,
-        2020
-      ],
-      "USSR": [
-        1990,
-        2020
-      ]
-    }
+    "width": 14.7
   },
   {
     "type": "Su-30MKM-AG",
@@ -26065,57 +25815,7 @@
     "maxAlt": 18500,
     "cruiseSpeed": 170,
     "shape": "Su-30MK",
-    "width": 14.7,
-    "operators": {
-      "Russia": [
-        1990,
-        2020
-      ],
-      "Belarus": [
-        2020,
-        2020
-      ],
-      "China": [
-        2000,
-        2020
-      ],
-      "India": [
-        2000,
-        2020
-      ],
-      "Kazakhstan": [
-        2010,
-        2020
-      ],
-      "Vietnam": [
-        2000,
-        2020
-      ],
-      "Venezuela": [
-        2000,
-        2020
-      ],
-      "Malaysia": [
-        2000,
-        2020
-      ],
-      "Indonesia": [
-        2000,
-        2020
-      ],
-      "Algeria": [
-        2000,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        1990,
-        2020
-      ],
-      "USSR": [
-        1990,
-        2020
-      ]
-    }
+    "width": 14.7
   },
   {
     "type": "Su-30SM",
@@ -30898,57 +30598,7 @@
     "maxAlt": 18500,
     "cruiseSpeed": 170,
     "shape": "Su-30MK",
-    "width": 14.7,
-    "operators": {
-      "Russia": [
-        1990,
-        2020
-      ],
-      "Belarus": [
-        2020,
-        2020
-      ],
-      "China": [
-        2000,
-        2020
-      ],
-      "India": [
-        2000,
-        2020
-      ],
-      "Kazakhstan": [
-        2010,
-        2020
-      ],
-      "Vietnam": [
-        2000,
-        2020
-      ],
-      "Venezuela": [
-        2000,
-        2020
-      ],
-      "Malaysia": [
-        2000,
-        2020
-      ],
-      "Indonesia": [
-        2000,
-        2020
-      ],
-      "Algeria": [
-        2000,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        1990,
-        2020
-      ],
-      "USSR": [
-        1990,
-        2020
-      ]
-    }
+    "width": 14.7
   },
   {
     "type": "Su-30SM-AG",
@@ -35731,56 +35381,6 @@
     "maxAlt": 18500,
     "cruiseSpeed": 170,
     "shape": "Su-30MK",
-    "width": 14.7,
-    "operators": {
-      "Russia": [
-        1990,
-        2020
-      ],
-      "Belarus": [
-        2020,
-        2020
-      ],
-      "China": [
-        2000,
-        2020
-      ],
-      "India": [
-        2000,
-        2020
-      ],
-      "Kazakhstan": [
-        2010,
-        2020
-      ],
-      "Vietnam": [
-        2000,
-        2020
-      ],
-      "Venezuela": [
-        2000,
-        2020
-      ],
-      "Malaysia": [
-        2000,
-        2020
-      ],
-      "Indonesia": [
-        2000,
-        2020
-      ],
-      "Algeria": [
-        2000,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        1990,
-        2020
-      ],
-      "USSR": [
-        1990,
-        2020
-      ]
-    }
+    "width": 14.7
   }
 ]

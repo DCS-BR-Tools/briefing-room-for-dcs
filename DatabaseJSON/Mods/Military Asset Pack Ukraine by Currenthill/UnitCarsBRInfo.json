@@ -3,30 +3,45 @@
         "type": "CH_Alligator_Sniper",
         "families": ["Infantry"],
         "lowPolly": false,
-        "immovable": true
+        "immovable": true,
+        "operators": {
+            "Ukraine": [2020, 2020]
+        }
     },
     {
         "type": "BTR-4",
         "families": ["VehicleAPC"],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Ukraine": [2010, 2020]
+        }
     },
     {
         "type": "CH_Stugna_P",
         "families": ["Infantry"],
         "lowPolly": false,
-        "immovable": true
+        "immovable": true,
+        "operators": {
+            "Ukraine": [2010, 2020]
+        }
     },
     {
         "type": "CH_T64BV",
         "families": ["VehicleMBT"],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Ukraine": [2010, 2020]
+        }
     },
     {
         "type": "T84_OplotM",
         "families": ["VehicleMBT"],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Ukraine": [2010, 2020]
+        }
     }
 ]

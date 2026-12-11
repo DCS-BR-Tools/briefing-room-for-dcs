@@ -7,13 +7,7 @@
     "module": "Military Asset Pack USA by Currenthill",
     "shape": "Centurion_C-RAM",
     "detectionRange": 20000,
-    "threatRange": 2000,
-    "operators": {
-      "USA": [
-        2000,
-        2020
-      ]
-    }
+    "threatRange": 2000
   },
   {
     "type": "CH_LAVAD",
@@ -24,13 +18,7 @@
     "shape": "LAV-AD",
     "detectionRange": 10000,
     "threatRangeMin": 160,
-    "threatRange": 8000,
-    "operators": {
-      "USA": [
-        1980,
-        2020
-      ]
-    }
+    "threatRange": 8000
   },
   {
     "type": "CH_M10",
@@ -401,13 +389,7 @@
     "module": "Military Asset Pack USA by Currenthill",
     "shape": "M10",
     "detectionRange": 0,
-    "threatRange": 4000,
-    "operators": {
-      "USA": [
-        2020,
-        2020
-      ]
-    }
+    "threatRange": 4000
   },
   {
     "type": "CH_M1A2SEPV3",
@@ -778,13 +760,7 @@
     "module": "Military Asset Pack USA by Currenthill",
     "shape": "M1A2SEPV3",
     "detectionRange": 0,
-    "threatRange": 5000,
-    "operators": {
-      "USA": [
-        2010,
-        2020
-      ]
-    }
+    "threatRange": 5000
   },
   {
     "type": "CH_M270A1_ATACMS",
@@ -795,41 +771,7 @@
     "shape": "M270A1_ATACMS",
     "detectionRange": 0,
     "threatRangeMin": 74000,
-    "threatRange": 296000,
-    "operators": {
-      "USA": [
-        1990,
-        2020
-      ],
-      "Ukraine": [
-        1990,
-        2020
-      ],
-      "Finland": [
-        1990,
-        2020
-      ],
-      "France": [
-        1990,
-        2020
-      ],
-      "Germany": [
-        1990,
-        2020
-      ],
-      "Italy": [
-        1990,
-        2020
-      ],
-      "South Korea": [
-        1990,
-        2020
-      ],
-      "UK": [
-        1990,
-        2020
-      ]
-    }
+    "threatRange": 296000
   },
   {
     "type": "CH_M270A1_GLSDB",
@@ -840,41 +782,7 @@
     "shape": "M270A1",
     "detectionRange": 0,
     "threatRangeMin": 55000,
-    "threatRange": 150000,
-    "operators": {
-      "USA": [
-        2020,
-        2020
-      ],
-      "Ukraine": [
-        2020,
-        2020
-      ],
-      "Finland": [
-        2020,
-        2020
-      ],
-      "France": [
-        2020,
-        2020
-      ],
-      "Germany": [
-        2020,
-        2020
-      ],
-      "Italy": [
-        2020,
-        2020
-      ],
-      "South Korea": [
-        2020,
-        2020
-      ],
-      "UK": [
-        2020,
-        2020
-      ]
-    }
+    "threatRange": 150000
   },
   {
     "type": "CH_M270A1_GMLRS",
@@ -885,41 +793,7 @@
     "shape": "M270A1",
     "detectionRange": 0,
     "threatRangeMin": 15000,
-    "threatRange": 92000,
-    "operators": {
-      "USA": [
-        2000,
-        2020
-      ],
-      "Ukraine": [
-        2000,
-        2020
-      ],
-      "Finland": [
-        2000,
-        2020
-      ],
-      "France": [
-        2000,
-        2020
-      ],
-      "Germany": [
-        2000,
-        2020
-      ],
-      "Italy": [
-        2000,
-        2020
-      ],
-      "South Korea": [
-        2000,
-        2020
-      ],
-      "UK": [
-        2000,
-        2020
-      ]
-    }
+    "threatRange": 92000
   },
   {
     "type": "CH_M551",
@@ -1290,13 +1164,7 @@
     "module": "Military Asset Pack USA by Currenthill",
     "shape": "M551",
     "detectionRange": 0,
-    "threatRange": 3000,
-    "operators": {
-      "USA": [
-        1970,
-        2020
-      ]
-    }
+    "threatRange": 3000
   },
   {
     "type": "CH_M777LTH",
@@ -1668,17 +1536,7 @@
     "shape": "M777",
     "detectionRange": 0,
     "threatRangeMin": 50,
-    "threatRange": 50000,
-    "operators": {
-      "USA": [
-        2000,
-        2020
-      ],
-      "Ukraine": [
-        2020,
-        2020
-      ]
-    }
+    "threatRange": 50000
   },
   {
     "type": "CH_M777LTH_MTVR",
@@ -2050,17 +1908,7 @@
     "shape": "M777_MTVR",
     "detectionRange": 0,
     "threatRangeMin": 50,
-    "threatRange": 50000,
-    "operators": {
-      "USA": [
-        2000,
-        2020
-      ],
-      "Ukraine": [
-        2020,
-        2020
-      ]
-    }
+    "threatRange": 50000
   },
   {
     "type": "CH_MTVR",
@@ -2431,17 +2279,7 @@
     "module": "Military Asset Pack USA by Currenthill",
     "shape": "MTVR",
     "detectionRange": 0,
-    "threatRange": 0,
-    "operators": {
-      "USA": [
-        2000,
-        2020
-      ],
-      "Ukraine": [
-        2020,
-        2020
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "CH_NASAMS3_CP",
@@ -2451,13 +2289,7 @@
     "module": "Military Asset Pack USA by Currenthill",
     "shape": "NASAMS_Command_Post",
     "detectionRange": 0,
-    "threatRange": 0,
-    "operators": {
-      "USA": [
-        2020,
-        2020
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "CH_NASAMS3_LN_AIM9X2",
@@ -2468,13 +2300,7 @@
     "shape": "NASAMS3_HX_LCHR",
     "detectionRange": 0,
     "threatRangeMin": 200,
-    "threatRange": 20000,
-    "operators": {
-      "USA": [
-        2020,
-        2020
-      ]
-    }
+    "threatRange": 20000
   },
   {
     "type": "CH_NASAMS3_LN_AMRAAM_ER",
@@ -2485,13 +2311,7 @@
     "shape": "NASAMS3_HX_LCHR",
     "detectionRange": 0,
     "threatRangeMin": 2000,
-    "threatRange": 50000,
-    "operators": {
-      "USA": [
-        2020,
-        2020
-      ]
-    }
+    "threatRange": 50000
   },
   {
     "type": "CH_NASAMS3_SR",
@@ -2501,13 +2321,7 @@
     "module": "Military Asset Pack USA by Currenthill",
     "shape": "NASAMS_Radar_MPQ64F1",
     "detectionRange": 120000,
-    "threatRange": 0,
-    "operators": {
-      "USA": [
-        2020,
-        2020
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "CH_OshkoshLATV_M2",
@@ -2878,17 +2692,7 @@
     "module": "Military Asset Pack USA by Currenthill",
     "shape": "OshkoshLATV_M2",
     "detectionRange": 0,
-    "threatRange": 1800,
-    "operators": {
-      "USA": [
-        2010,
-        2020
-      ],
-      "Ukraine": [
-        2020,
-        2020
-      ]
-    }
+    "threatRange": 1800
   },
   {
     "type": "CH_OshkoshLATV_MK19",
@@ -3260,17 +3064,7 @@
     "shape": "OshkoshLATV_MK19",
     "detectionRange": 0,
     "threatRangeMin": 75,
-    "threatRange": 2000,
-    "operators": {
-      "USA": [
-        2010,
-        2020
-      ],
-      "Ukraine": [
-        2020,
-        2020
-      ]
-    }
+    "threatRange": 2000
   },
   {
     "type": "CH_OshkoshMATV_M2",
@@ -3641,17 +3435,7 @@
     "module": "Military Asset Pack USA by Currenthill",
     "shape": "OshkoshMATV_M2",
     "detectionRange": 0,
-    "threatRange": 1800,
-    "operators": {
-      "USA": [
-        2000,
-        2020
-      ],
-      "Ukraine": [
-        2020,
-        2020
-      ]
-    }
+    "threatRange": 1800
   },
   {
     "type": "CH_OshkoshMATV_MK19",
@@ -4023,17 +3807,7 @@
     "shape": "OshkoshMATV_MK19",
     "detectionRange": 0,
     "threatRangeMin": 75,
-    "threatRange": 2000,
-    "operators": {
-      "USA": [
-        2000,
-        2020
-      ],
-      "Ukraine": [
-        2020,
-        2020
-      ]
-    }
+    "threatRange": 2000
   },
   {
     "type": "CH_USInfantry_FGM148",
@@ -4044,13 +3818,7 @@
     "shape": "US_Infantry_FGM148",
     "detectionRange": 0,
     "threatRangeMin": 100,
-    "threatRange": 5000,
-    "operators": {
-      "USA": [
-        1990,
-        2020
-      ]
-    }
+    "threatRange": 5000
   },
   {
     "type": "CH_USInfantry_FIM92",
@@ -4061,13 +3829,7 @@
     "shape": "US_Infantry_FIM92",
     "detectionRange": 0,
     "threatRangeMin": 160,
-    "threatRange": 8000,
-    "operators": {
-      "USA": [
-        1980,
-        2020
-      ]
-    }
+    "threatRange": 8000
   },
   {
     "type": "CH_USInfantry_M120",
@@ -4078,13 +3840,7 @@
     "shape": "US_Infantry_M120",
     "detectionRange": 0,
     "threatRangeMin": 180,
-    "threatRange": 7200,
-    "operators": {
-      "USA": [
-        1990,
-        2020
-      ]
-    }
+    "threatRange": 7200
   },
   {
     "type": "CH_USInfantry_M136",
@@ -4095,13 +3851,7 @@
     "shape": "US_Infantry_M136",
     "detectionRange": 0,
     "threatRangeMin": 30,
-    "threatRange": 400,
-    "operators": {
-      "USA": [
-        1980,
-        2020
-      ]
-    }
+    "threatRange": 400
   },
   {
     "type": "CH_USInfantry_M2",
@@ -4111,13 +3861,7 @@
     "module": "Military Asset Pack USA by Currenthill",
     "shape": "US_Infantry_M2",
     "detectionRange": 0,
-    "threatRange": 1800,
-    "operators": {
-      "USA": [
-        1930,
-        2020
-      ]
-    }
+    "threatRange": 1800
   },
   {
     "type": "CH_USInfantry_M240",
@@ -4127,13 +3871,7 @@
     "module": "Military Asset Pack USA by Currenthill",
     "shape": "US_Infantry_M240",
     "detectionRange": 0,
-    "threatRange": 1200,
-    "operators": {
-      "USA": [
-        1970,
-        2020
-      ]
-    }
+    "threatRange": 1200
   },
   {
     "type": "CH_USInfantry_M249",
@@ -4143,13 +3881,7 @@
     "module": "Military Asset Pack USA by Currenthill",
     "shape": "US_Infantry_M249",
     "detectionRange": 0,
-    "threatRange": 700,
-    "operators": {
-      "USA": [
-        1980,
-        2020
-      ]
-    }
+    "threatRange": 700
   },
   {
     "type": "CH_USInfantry_M4",
@@ -4159,13 +3891,7 @@
     "module": "Military Asset Pack USA by Currenthill",
     "shape": "US_Infantry_M4",
     "detectionRange": 0,
-    "threatRange": 500,
-    "operators": {
-      "USA": [
-        1990,
-        2020
-      ]
-    }
+    "threatRange": 500
   },
   {
     "type": "CH_USInfantry_M4M203",
@@ -4175,13 +3901,7 @@
     "module": "Military Asset Pack USA by Currenthill",
     "shape": "US_Infantry_M4M203",
     "detectionRange": 0,
-    "threatRange": 500,
-    "operators": {
-      "USA": [
-        1990,
-        2020
-      ]
-    }
+    "threatRange": 500
   },
   {
     "type": "CH_USInfantry_M82",
@@ -4191,13 +3911,7 @@
     "module": "Military Asset Pack USA by Currenthill",
     "shape": "US_Infantry_M82",
     "detectionRange": 0,
-    "threatRange": 1800,
-    "operators": {
-      "USA": [
-        1980,
-        2020
-      ]
-    }
+    "threatRange": 1800
   },
   {
     "type": "CH_USInfantry_MK19",
@@ -4207,13 +3921,7 @@
     "module": "Military Asset Pack USA by Currenthill",
     "shape": "US_Infantry_MK19",
     "detectionRange": 0,
-    "threatRange": 1500,
-    "operators": {
-      "USA": [
-        1960,
-        2020
-      ]
-    }
+    "threatRange": 1500
   },
   {
     "type": "M142_HIMARS_ATACMS",
@@ -4224,17 +3932,7 @@
     "shape": "M142-HIMARS-ATACMS",
     "detectionRange": 0,
     "threatRangeMin": 74000,
-    "threatRange": 296000,
-    "operators": {
-      "USA": [
-        2010,
-        2020
-      ],
-      "Ukraine": [
-        2020,
-        2020
-      ]
-    }
+    "threatRange": 296000
   },
   {
     "type": "M142_HIMARS_GLSDB",
@@ -4245,17 +3943,7 @@
     "shape": "M142-HIMARS",
     "detectionRange": 0,
     "threatRangeMin": 55000,
-    "threatRange": 150000,
-    "operators": {
-      "USA": [
-        2020,
-        2020
-      ],
-      "Ukraine": [
-        2020,
-        2020
-      ]
-    }
+    "threatRange": 150000
   },
   {
     "type": "M142_HIMARS_GMLRS",
@@ -4266,17 +3954,7 @@
     "shape": "M142-HIMARS",
     "detectionRange": 0,
     "threatRangeMin": 15000,
-    "threatRange": 92000,
-    "operators": {
-      "USA": [
-        2000,
-        2020
-      ],
-      "Ukraine": [
-        2020,
-        2020
-      ]
-    }
+    "threatRange": 92000
   },
   {
     "type": "M142_HIMARS_PRSM",
@@ -4287,17 +3965,7 @@
     "shape": "M142-HIMARS-PrSM",
     "detectionRange": 0,
     "threatRangeMin": 100000,
-    "threatRange": 500000,
-    "operators": {
-      "USA": [
-        2020,
-        2020
-      ],
-      "Ukraine": [
-        2020,
-        2020
-      ]
-    }
+    "threatRange": 500000
   },
   {
     "type": "M142_HIMARS_PRSM_ASHM",
@@ -4308,17 +3976,7 @@
     "shape": "M142-HIMARS-PrSM",
     "detectionRange": 0,
     "threatRangeMin": 100000,
-    "threatRange": 500000,
-    "operators": {
-      "USA": [
-        2020,
-        2020
-      ],
-      "Ukraine": [
-        2020,
-        2020
-      ]
-    }
+    "threatRange": 500000
   },
   {
     "type": "MIM104_ANMPQ65",
@@ -4328,61 +3986,7 @@
     "module": "Military Asset Pack USA by Currenthill",
     "shape": "MIM104_ANMPQ65",
     "detectionRange": 200000,
-    "threatRange": 0,
-    "operators": {
-      "USA": [
-        2010,
-        2020
-      ],
-      "Ukraine": [
-        2020,
-        2020
-      ],
-      "Germany": [
-        2010,
-        2020
-      ],
-      "Greece": [
-        2010,
-        2020
-      ],
-      "Israel": [
-        2010,
-        2020
-      ],
-      "Japan": [
-        2010,
-        2020
-      ],
-      "Poland": [
-        2010,
-        2020
-      ],
-      "Spain": [
-        2010,
-        2020
-      ],
-      "Romania": [
-        2010,
-        2020
-      ],
-      "South Korea": [
-        2010,
-        2020
-      ],
-      "Jordan": [
-        2010,
-        2020
-      ],
-      "Saudi Arabia": [
-        2010,
-        2020
-      ],
-      "United Arab Emirates": [
-        2010,
-        2020
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "MIM104_ANMPQ65A",
@@ -4392,61 +3996,7 @@
     "module": "Military Asset Pack USA by Currenthill",
     "shape": "MIM104_ANMPQ65A",
     "detectionRange": 260000,
-    "threatRange": 0,
-    "operators": {
-      "USA": [
-        2010,
-        2020
-      ],
-      "Ukraine": [
-        2020,
-        2020
-      ],
-      "Germany": [
-        2010,
-        2020
-      ],
-      "Greece": [
-        2010,
-        2020
-      ],
-      "Israel": [
-        2010,
-        2020
-      ],
-      "Japan": [
-        2010,
-        2020
-      ],
-      "Poland": [
-        2010,
-        2020
-      ],
-      "Spain": [
-        2010,
-        2020
-      ],
-      "Romania": [
-        2010,
-        2020
-      ],
-      "South Korea": [
-        2010,
-        2020
-      ],
-      "Jordan": [
-        2010,
-        2020
-      ],
-      "Saudi Arabia": [
-        2010,
-        2020
-      ],
-      "United Arab Emirates": [
-        2010,
-        2020
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "MIM104_ECS",
@@ -4456,61 +4006,7 @@
     "module": "Military Asset Pack USA by Currenthill",
     "shape": "MIM104_ECS",
     "detectionRange": 0,
-    "threatRange": 0,
-    "operators": {
-      "USA": [
-        2010,
-        2020
-      ],
-      "Ukraine": [
-        2020,
-        2020
-      ],
-      "Germany": [
-        2010,
-        2020
-      ],
-      "Greece": [
-        2010,
-        2020
-      ],
-      "Israel": [
-        2010,
-        2020
-      ],
-      "Japan": [
-        2010,
-        2020
-      ],
-      "Poland": [
-        2010,
-        2020
-      ],
-      "Spain": [
-        2010,
-        2020
-      ],
-      "Romania": [
-        2010,
-        2020
-      ],
-      "South Korea": [
-        2010,
-        2020
-      ],
-      "Jordan": [
-        2010,
-        2020
-      ],
-      "Saudi Arabia": [
-        2010,
-        2020
-      ],
-      "United Arab Emirates": [
-        2010,
-        2020
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "MIM104_EPP",
@@ -4520,61 +4016,7 @@
     "module": "Military Asset Pack USA by Currenthill",
     "shape": "MIM104_EPP",
     "detectionRange": 0,
-    "threatRange": 0,
-    "operators": {
-      "USA": [
-        2010,
-        2020
-      ],
-      "Ukraine": [
-        2020,
-        2020
-      ],
-      "Germany": [
-        2010,
-        2020
-      ],
-      "Greece": [
-        2010,
-        2020
-      ],
-      "Israel": [
-        2010,
-        2020
-      ],
-      "Japan": [
-        2010,
-        2020
-      ],
-      "Poland": [
-        2010,
-        2020
-      ],
-      "Spain": [
-        2010,
-        2020
-      ],
-      "Romania": [
-        2010,
-        2020
-      ],
-      "South Korea": [
-        2010,
-        2020
-      ],
-      "Jordan": [
-        2010,
-        2020
-      ],
-      "Saudi Arabia": [
-        2010,
-        2020
-      ],
-      "United Arab Emirates": [
-        2010,
-        2020
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "MIM104_LTAMDS",
@@ -4584,61 +4026,7 @@
     "module": "Military Asset Pack USA by Currenthill",
     "shape": "MIM104_LTAMDS",
     "detectionRange": 400000,
-    "threatRange": 0,
-    "operators": {
-      "USA": [
-        2010,
-        2020
-      ],
-      "Ukraine": [
-        2020,
-        2020
-      ],
-      "Germany": [
-        2010,
-        2020
-      ],
-      "Greece": [
-        2010,
-        2020
-      ],
-      "Israel": [
-        2010,
-        2020
-      ],
-      "Japan": [
-        2010,
-        2020
-      ],
-      "Poland": [
-        2010,
-        2020
-      ],
-      "Spain": [
-        2010,
-        2020
-      ],
-      "Romania": [
-        2010,
-        2020
-      ],
-      "South Korea": [
-        2010,
-        2020
-      ],
-      "Jordan": [
-        2010,
-        2020
-      ],
-      "Saudi Arabia": [
-        2010,
-        2020
-      ],
-      "United Arab Emirates": [
-        2010,
-        2020
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "MIM104_M903_PAC2",
@@ -4649,61 +4037,7 @@
     "shape": "MIM104_M903_PAC2",
     "detectionRange": 0,
     "threatRangeMin": 3000,
-    "threatRange": 150000,
-    "operators": {
-      "USA": [
-        2010,
-        2020
-      ],
-      "Ukraine": [
-        2020,
-        2020
-      ],
-      "Germany": [
-        2010,
-        2020
-      ],
-      "Greece": [
-        2010,
-        2020
-      ],
-      "Israel": [
-        2010,
-        2020
-      ],
-      "Japan": [
-        2010,
-        2020
-      ],
-      "Poland": [
-        2010,
-        2020
-      ],
-      "Spain": [
-        2010,
-        2020
-      ],
-      "Romania": [
-        2010,
-        2020
-      ],
-      "South Korea": [
-        2010,
-        2020
-      ],
-      "Jordan": [
-        2010,
-        2020
-      ],
-      "Saudi Arabia": [
-        2010,
-        2020
-      ],
-      "United Arab Emirates": [
-        2010,
-        2020
-      ]
-    }
+    "threatRange": 150000
   },
   {
     "type": "MIM104_M903_PAC3",
@@ -4714,60 +4048,6 @@
     "shape": "MIM104_M903_PAC3",
     "detectionRange": 0,
     "threatRangeMin": 1000,
-    "threatRange": 120000,
-    "operators": {
-      "USA": [
-        2010,
-        2020
-      ],
-      "Ukraine": [
-        2020,
-        2020
-      ],
-      "Germany": [
-        2010,
-        2020
-      ],
-      "Greece": [
-        2010,
-        2020
-      ],
-      "Israel": [
-        2010,
-        2020
-      ],
-      "Japan": [
-        2010,
-        2020
-      ],
-      "Poland": [
-        2010,
-        2020
-      ],
-      "Spain": [
-        2010,
-        2020
-      ],
-      "Romania": [
-        2010,
-        2020
-      ],
-      "South Korea": [
-        2010,
-        2020
-      ],
-      "Jordan": [
-        2010,
-        2020
-      ],
-      "Saudi Arabia": [
-        2010,
-        2020
-      ],
-      "United Arab Emirates": [
-        2010,
-        2020
-      ]
-    }
+    "threatRange": 120000
   }
 ]

@@ -3484,16 +3484,6 @@
     "maxAlt": 7600,
     "cruiseSpeed": 60,
     "shape": "tb2",
-    "width": 10,
-    "operators": {
-      "Turkey": [
-        2010,
-        2020
-      ],
-      "Ukraine": [
-        2020,
-        2020
-      ]
-    }
+    "width": 10
   }
 ]

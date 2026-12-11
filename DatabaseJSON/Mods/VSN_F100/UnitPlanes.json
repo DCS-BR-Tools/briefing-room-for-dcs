@@ -3965,24 +3965,6 @@
     "maxAlt": 15100,
     "cruiseSpeed": 205,
     "shape": "VSN_F100",
-    "width": 11.81,
-    "operators": {
-      "USA": [
-        1950,
-        1970
-      ],
-      "Denmark": [
-        1950,
-        1970
-      ],
-      "France": [
-        1950,
-        1970
-      ],
-      "Turkey": [
-        1950,
-        1970
-      ]
-    }
+    "width": 11.81
   }
 ]

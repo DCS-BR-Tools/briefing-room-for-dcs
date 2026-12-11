@@ -7,13 +7,7 @@
     "module": "Vietnam Assets Pack by EightBall & Tobi",
     "shape": "vap_ammo_50cal_line",
     "detectionRange": 0,
-    "threatRange": 0,
-    "operators": {
-      "USA": [
-        1950,
-        1970
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "vap_ammo_50cal_pack",
@@ -23,13 +17,7 @@
     "module": "Vietnam Assets Pack by EightBall & Tobi",
     "shape": "vap_ammo_50cal_pack",
     "detectionRange": 0,
-    "threatRange": 0,
-    "operators": {
-      "USA": [
-        1950,
-        1970
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "vap_ammo_box_pile",
@@ -39,13 +27,7 @@
     "module": "Vietnam Assets Pack by EightBall & Tobi",
     "shape": "vap_ammo_box_pile",
     "detectionRange": 0,
-    "threatRange": 0,
-    "operators": {
-      "ALL": [
-        1950,
-        1970
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "vap_ammo_box_wood_long",
@@ -55,13 +37,7 @@
     "module": "Vietnam Assets Pack by EightBall & Tobi",
     "shape": "vap_ammo_box_wood_long",
     "detectionRange": 0,
-    "threatRange": 0,
-    "operators": {
-      "ALL": [
-        1950,
-        1970
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "vap_ammo_box_wood_small",
@@ -71,13 +47,7 @@
     "module": "Vietnam Assets Pack by EightBall & Tobi",
     "shape": "vap_ammo_box_wood_small",
     "detectionRange": 0,
-    "threatRange": 0,
-    "operators": {
-      "ALL": [
-        1950,
-        1970
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "vap_barrel_green",
@@ -87,13 +57,7 @@
     "module": "Vietnam Assets Pack by EightBall & Tobi",
     "shape": "vap_barrel_green",
     "detectionRange": 0,
-    "threatRange": 0,
-    "operators": {
-      "ALL": [
-        1950,
-        1970
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "vap_barrel_red",
@@ -103,13 +67,7 @@
     "module": "Vietnam Assets Pack by EightBall & Tobi",
     "shape": "vap_barrel_red",
     "detectionRange": 0,
-    "threatRange": 0,
-    "operators": {
-      "ALL": [
-        1950,
-        1970
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "vap_barrels",
@@ -119,13 +77,7 @@
     "module": "Vietnam Assets Pack by EightBall & Tobi",
     "shape": "vap_barrels",
     "detectionRange": 0,
-    "threatRange": 0,
-    "operators": {
-      "ALL": [
-        1950,
-        1970
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "vap_barrels_line",
@@ -135,13 +87,7 @@
     "module": "Vietnam Assets Pack by EightBall & Tobi",
     "shape": "vap_barrels_line",
     "detectionRange": 0,
-    "threatRange": 0,
-    "operators": {
-      "ALL": [
-        1950,
-        1970
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "vap_house1",
@@ -151,13 +97,7 @@
     "module": "Vietnam Assets Pack by EightBall & Tobi",
     "shape": "vap_house1",
     "detectionRange": 0,
-    "threatRange": 0,
-    "operators": {
-      "ALL": [
-        1950,
-        1970
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "vap_house_T",
@@ -167,13 +107,7 @@
     "module": "Vietnam Assets Pack by EightBall & Tobi",
     "shape": "vap_house_T",
     "detectionRange": 0,
-    "threatRange": 0,
-    "operators": {
-      "ALL": [
-        1950,
-        1970
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "vap_house_high",
@@ -183,13 +117,7 @@
     "module": "Vietnam Assets Pack by EightBall & Tobi",
     "shape": "vap_house_high",
     "detectionRange": 0,
-    "threatRange": 0,
-    "operators": {
-      "ALL": [
-        1950,
-        1970
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "vap_house_long",
@@ -199,13 +127,7 @@
     "module": "Vietnam Assets Pack by EightBall & Tobi",
     "shape": "vap_house_long",
     "detectionRange": 0,
-    "threatRange": 0,
-    "operators": {
-      "ALL": [
-        1950,
-        1970
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "vap_house_small",
@@ -215,13 +137,7 @@
     "module": "Vietnam Assets Pack by EightBall & Tobi",
     "shape": "vap_house_small",
     "detectionRange": 0,
-    "threatRange": 0,
-    "operators": {
-      "ALL": [
-        1950,
-        1970
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "vap_house_tiny",
@@ -231,13 +147,7 @@
     "module": "Vietnam Assets Pack by EightBall & Tobi",
     "shape": "vap_house_tiny",
     "detectionRange": 0,
-    "threatRange": 0,
-    "operators": {
-      "ALL": [
-        1950,
-        1970
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "vap_m35_truck",
@@ -788,109 +698,7 @@
     "module": "Vietnam Assets Pack by EightBall & Tobi",
     "shape": "vap_m35_truck",
     "detectionRange": 0,
-    "threatRange": 0,
-    "operators": {
-      "Argentina": [
-        1950,
-        2000
-      ],
-      "Austria": [
-        1950,
-        2000
-      ],
-      "Brazil": [
-        1950,
-        2000
-      ],
-      "Canada": [
-        1950,
-        2000
-      ],
-      "Chile": [
-        1950,
-        2000
-      ],
-      "Denmark": [
-        1950,
-        2000
-      ],
-      "Egypt": [
-        1950,
-        2000
-      ],
-      "Georgia": [
-        1950,
-        2000
-      ],
-      "Greece": [
-        1950,
-        2000
-      ],
-      "Iran": [
-        1950,
-        2000
-      ],
-      "Israel": [
-        1950,
-        2000
-      ],
-      "Jordan": [
-        1950,
-        2000
-      ],
-      "Lebanon": [
-        1950,
-        2000
-      ],
-      "Morocco": [
-        1950,
-        2000
-      ],
-      "Norway": [
-        1950,
-        2000
-      ],
-      "Pakistan": [
-        1950,
-        2000
-      ],
-      "Portugal": [
-        1950,
-        2000
-      ],
-      "SouthKorea": [
-        1950,
-        2000
-      ],
-      "SaudiArabia": [
-        1950,
-        2000
-      ],
-      "Sweden": [
-        1950,
-        2000
-      ],
-      "Thailand": [
-        1950,
-        2000
-      ],
-      "Turkey": [
-        1950,
-        2000
-      ],
-      "Vietnam": [
-        1950,
-        2000
-      ],
-      "Venezuela": [
-        1950,
-        2000
-      ],
-      "USA": [
-        1950,
-        2000
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "vap_mixed_cargo_1",
@@ -900,13 +708,7 @@
     "module": "Vietnam Assets Pack by EightBall & Tobi",
     "shape": "vap_mixed_cargo_1",
     "detectionRange": 0,
-    "threatRange": 0,
-    "operators": {
-      "ALL": [
-        1950,
-        1970
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "vap_mixed_cargo_2",
@@ -916,13 +718,7 @@
     "module": "Vietnam Assets Pack by EightBall & Tobi",
     "shape": "vap_mixed_cargo_2",
     "detectionRange": 0,
-    "threatRange": 0,
-    "operators": {
-      "ALL": [
-        1950,
-        1970
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "vap_mre_boxes",
@@ -932,13 +728,7 @@
     "module": "Vietnam Assets Pack by EightBall & Tobi",
     "shape": "vap_mre_boxes",
     "detectionRange": 0,
-    "threatRange": 0,
-    "operators": {
-      "ALL": [
-        1950,
-        1970
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "vap_mule",
@@ -1579,13 +1369,7 @@
     "module": "Vietnam Assets Pack by EightBall & Tobi",
     "shape": "vap_mule",
     "detectionRange": 0,
-    "threatRange": 0,
-    "operators": {
-      "USA": [
-        1950,
-        1970
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "vap_mutt",
@@ -1956,121 +1740,7 @@
     "module": "Vietnam Assets Pack by EightBall & Tobi",
     "shape": "vap_mutt",
     "detectionRange": 0,
-    "threatRange": 0,
-    "operators": {
-      "Argentina": [
-        1950,
-        1990
-      ],
-      "Bahrain": [
-        1950,
-        1990
-      ],
-      "Brazil": [
-        1950,
-        1990
-      ],
-      "Canada": [
-        1950,
-        1990
-      ],
-      "Chile": [
-        1950,
-        1990
-      ],
-      "Denmark": [
-        1950,
-        1990
-      ],
-      "Egypt": [
-        1950,
-        1990
-      ],
-      "France": [
-        1950,
-        1990
-      ],
-      "Greece": [
-        1950,
-        1990
-      ],
-      "Indonesia": [
-        1950,
-        1990
-      ],
-      "Israel": [
-        1950,
-        1990
-      ],
-      "Jordan": [
-        1950,
-        1990
-      ],
-      "Kuwait": [
-        1950,
-        1990
-      ],
-      "Lebanon": [
-        1950,
-        1990
-      ],
-      "Libya": [
-        1950,
-        1990
-      ],
-      "Morocco": [
-        1950,
-        1990
-      ],
-      "TheNetherlands": [
-        1950,
-        1990
-      ],
-      "Pakistan": [
-        1950,
-        1990
-      ],
-      "Portugal": [
-        1950,
-        1990
-      ],
-      "SaudiArabia": [
-        1950,
-        1990
-      ],
-      "SouthKorea": [
-        1950,
-        1990
-      ],
-      "Spain": [
-        1950,
-        1990
-      ],
-      "Thailand": [
-        1950,
-        1990
-      ],
-      "Turkey": [
-        1950,
-        1990
-      ],
-      "UK": [
-        1950,
-        1990
-      ],
-      "USA": [
-        1950,
-        1990
-      ],
-      "Vietnam": [
-        1950,
-        1990
-      ],
-      "Yemen": [
-        1950,
-        1990
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "vap_mutt_gun",
@@ -2080,121 +1750,7 @@
     "module": "Vietnam Assets Pack by EightBall & Tobi",
     "shape": "vap_mutt_gun",
     "detectionRange": 0,
-    "threatRange": 5000,
-    "operators": {
-      "Argentina": [
-        1950,
-        1990
-      ],
-      "Bahrain": [
-        1950,
-        1990
-      ],
-      "Brazil": [
-        1950,
-        1990
-      ],
-      "Canada": [
-        1950,
-        1990
-      ],
-      "Chile": [
-        1950,
-        1990
-      ],
-      "Denmark": [
-        1950,
-        1990
-      ],
-      "Egypt": [
-        1950,
-        1990
-      ],
-      "France": [
-        1950,
-        1990
-      ],
-      "Greece": [
-        1950,
-        1990
-      ],
-      "Indonesia": [
-        1950,
-        1990
-      ],
-      "Israel": [
-        1950,
-        1990
-      ],
-      "Jordan": [
-        1950,
-        1990
-      ],
-      "Kuwait": [
-        1950,
-        1990
-      ],
-      "Lebanon": [
-        1950,
-        1990
-      ],
-      "Libya": [
-        1950,
-        1990
-      ],
-      "Morocco": [
-        1950,
-        1990
-      ],
-      "TheNetherlands": [
-        1950,
-        1990
-      ],
-      "Pakistan": [
-        1950,
-        1990
-      ],
-      "Portugal": [
-        1950,
-        1990
-      ],
-      "SaudiArabia": [
-        1950,
-        1990
-      ],
-      "SouthKorea": [
-        1950,
-        1990
-      ],
-      "Spain": [
-        1950,
-        1990
-      ],
-      "Thailand": [
-        1950,
-        1990
-      ],
-      "Turkey": [
-        1950,
-        1990
-      ],
-      "UK": [
-        1950,
-        1990
-      ],
-      "USA": [
-        1950,
-        1990
-      ],
-      "Vietnam": [
-        1950,
-        1990
-      ],
-      "Yemen": [
-        1950,
-        1990
-      ]
-    }
+    "threatRange": 5000
   },
   {
     "type": "vap_type63_mlrs",
@@ -2204,69 +1760,7 @@
     "module": "Vietnam Assets Pack by EightBall & Tobi",
     "shape": "vap_type63_mlrs",
     "detectionRange": 5000,
-    "threatRange": 5000,
-    "operators": {
-      "China": [
-        1960,
-        2020
-      ],
-      "Egypt": [
-        1960,
-        2020
-      ],
-      "Ethiopia": [
-        1960,
-        2020
-      ],
-      "Indonesia": [
-        1960,
-        2020
-      ],
-      "Iran": [
-        1960,
-        2020
-      ],
-      "Iraq": [
-        1960,
-        2020
-      ],
-      "Jordan": [
-        1960,
-        2020
-      ],
-      "NorthKorea": [
-        1960,
-        2020
-      ],
-      "Libya": [
-        1960,
-        2020
-      ],
-      "Pakistan": [
-        1960,
-        2020
-      ],
-      "SouthAfrica": [
-        1960,
-        2020
-      ],
-      "Syria": [
-        1960,
-        2020
-      ],
-      "Turkey": [
-        1960,
-        2020
-      ],
-      "Venezuela": [
-        1960,
-        2020
-      ],
-      "Vietnam": [
-        1960,
-        2020
-      ]
-    }
+    "threatRange": 5000
   },
   {
     "type": "vap_us_hooch_LP",
@@ -2276,13 +1770,7 @@
     "module": "Vietnam Assets Pack by EightBall & Tobi",
     "shape": "vap_us_hooch_LP",
     "detectionRange": 0,
-    "threatRange": 0,
-    "operators": {
-      "USA": [
-        1950,
-        1970
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "vap_us_hooch_closed",
@@ -2292,13 +1780,7 @@
     "module": "Vietnam Assets Pack by EightBall & Tobi",
     "shape": "vap_us_hooch_closed",
     "detectionRange": 0,
-    "threatRange": 0,
-    "operators": {
-      "USA": [
-        1950,
-        1970
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "vap_us_hooch_radio",
@@ -2308,13 +1790,7 @@
     "module": "Vietnam Assets Pack by EightBall & Tobi",
     "shape": "vap_us_hooch_radio",
     "detectionRange": 0,
-    "threatRange": 0,
-    "operators": {
-      "USA": [
-        1950,
-        1970
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "vap_vc_bicycle",
@@ -2324,13 +1800,7 @@
     "module": "Vietnam Assets Pack by EightBall & Tobi",
     "shape": "vap_vc_bicycle",
     "detectionRange": 0,
-    "threatRange": 0,
-    "operators": {
-      "Vietnam": [
-        1940,
-        1980
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "vap_vc_bicycle_ak",
@@ -2340,13 +1810,7 @@
     "module": "Vietnam Assets Pack by EightBall & Tobi",
     "shape": "vap_vc_bicycle_ak",
     "detectionRange": 5000,
-    "threatRange": 500,
-    "operators": {
-      "Vietnam": [
-        1940,
-        1980
-      ]
-    }
+    "threatRange": 500
   },
   {
     "type": "vap_vc_bicycle_mortar",
@@ -2357,13 +1821,7 @@
     "shape": "vap_vc_bicycle_mortar",
     "detectionRange": 0,
     "threatRangeMin": 30,
-    "threatRange": 7000,
-    "operators": {
-      "Vietnam": [
-        1940,
-        1980
-      ]
-    }
+    "threatRange": 7000
   },
   {
     "type": "vap_vc_bunker_single",
@@ -2373,13 +1831,7 @@
     "module": "Vietnam Assets Pack by EightBall & Tobi",
     "shape": "vap_vc_bunker_single",
     "detectionRange": 0,
-    "threatRange": 800,
-    "operators": {
-      "Vietnam": [
-        1950,
-        1970
-      ]
-    }
+    "threatRange": 800
   },
   {
     "type": "vap_vc_mg_nest",
@@ -2389,13 +1841,7 @@
     "module": "Vietnam Assets Pack by EightBall & Tobi",
     "shape": "vap_vc_mg_nest",
     "detectionRange": 1000,
-    "threatRange": 500,
-    "operators": {
-      "Vietnam": [
-        1950,
-        1970
-      ]
-    }
+    "threatRange": 500
   },
   {
     "type": "vap_vc_zil",
@@ -2405,21 +1851,7 @@
     "module": "Vietnam Assets Pack by EightBall & Tobi",
     "shape": "vap_vc_zil",
     "detectionRange": 5000,
-    "threatRange": 500,
-    "operators": {
-      "Russia": [
-        1940,
-        1980
-      ],
-      "Vietnam": [
-        1940,
-        1980
-      ],
-      "China": [
-        1940,
-        1980
-      ]
-    }
+    "threatRange": 500
   },
   {
     "type": "vap_vc_zis",
@@ -2429,21 +1861,7 @@
     "module": "Vietnam Assets Pack by EightBall & Tobi",
     "shape": "vap_zis_150",
     "detectionRange": 0,
-    "threatRange": 0,
-    "operators": {
-      "Russia": [
-        1940,
-        1980
-      ],
-      "Vietnam": [
-        1940,
-        1980
-      ],
-      "China": [
-        1940,
-        1980
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "vap_watchtower",
@@ -2453,13 +1871,7 @@
     "module": "Vietnam Assets Pack by EightBall & Tobi",
     "shape": "vap_watchtower",
     "detectionRange": 0,
-    "threatRange": 0,
-    "operators": {
-      "ALL": [
-        1950,
-        1970
-      ]
-    }
+    "threatRange": 0
   },
   {
     "type": "vap_zis_150_aa",
@@ -2830,20 +2242,6 @@
     "module": "Vietnam Assets Pack by EightBall & Tobi",
     "shape": "vap_zis_150_aa",
     "detectionRange": 5000,
-    "threatRange": 7000,
-    "operators": {
-      "Russia": [
-        1940,
-        1980
-      ],
-      "Vietnam": [
-        1940,
-        1980
-      ],
-      "China": [
-        1940,
-        1980
-      ]
-    }
+    "threatRange": 7000
   }
 ]

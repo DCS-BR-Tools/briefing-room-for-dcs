@@ -5,6 +5,9 @@
             "Infantry"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [1960, 2020]
+        }
     }
 ]

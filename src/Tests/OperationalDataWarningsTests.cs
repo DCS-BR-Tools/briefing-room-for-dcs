@@ -1,4 +1,7 @@
 using BriefingRoom4DCS.Data;
+using BriefingRoom4DCS.Data.JSON;
+using BriefingRoom4DCS.Generator;
+using BriefingRoom4DCS.Template;
 
 namespace BriefingRoom4DCS.Tests;
 
@@ -10,6 +13,142 @@ public class OperationalDataWarningsTests
     public OperationalDataWarningsTests(DatabaseFixture fixture)
     {
         this.fixture = fixture;
+    }
+
+    [Fact]
+    public void BunkerIsOperationalForAllCountriesDuringItsServicePeriod()
+    {
+        var bunker = fixture.Db.GetEntry<DBEntryJSONUnit>("Bunker");
+        Assert.NotNull(bunker);
+
+        foreach (var country in Enum.GetValues<Country>())
+        {
+            Assert.False(GeneratorTools.IsOperational(bunker, country, (Decade)1930));
+            Assert.True(GeneratorTools.IsOperational(bunker, country, Decade.Decade1940));
+            Assert.True(GeneratorTools.IsOperational(bunker, country, Decade.Decade2020));
+            Assert.False(GeneratorTools.IsOperational(bunker, country, (Decade)2030));
+        }
+    }
+
+    [Fact]
+    public void OperationalCountriesAreReadFromUnitData()
+    {
+        var unit = new Unit
+        {
+            type = "TEST_UNIT",
+            Operators = new Dictionary<string, List<int>>
+            {
+                ["USA"] = new() { 1980, 2020 },
+                ["UK"] = new() { 1990, 2010 }
+            }
+        };
+
+        var operators = DBEntryJSONUnit.GetOperationalCountries(unit, new BRInfo());
+
+        Assert.Equal((Decade.Decade1980, Decade.Decade2020), operators[Country.USA]);
+        Assert.Equal((Decade.Decade1990, Decade.Decade2010), operators[Country.UK]);
+    }
+
+    [Fact]
+    public void OperationalCountriesCanBeReadOnlyFromBRInfo()
+    {
+        var unit = new Unit { type = "TEST_UNIT" };
+        var info = new BRInfo
+        {
+            operators = new Dictionary<string, List<int>> { ["USA"] = new() { 1980, 2020 } }
+        };
+
+        var operators = DBEntryJSONUnit.GetOperationalCountries(unit, info);
+
+        Assert.Equal((Decade.Decade1980, Decade.Decade2020), operators[Country.USA]);
+    }
+
+    [Theory]
+    [InlineData("UnitPlanes", "PlaneFighter")]
+    [InlineData("UnitHelicopters", "HelicopterAttack")]
+    [InlineData("UnitCars", "VehicleAPC")]
+    [InlineData("UnitShips", "ShipFrigate")]
+    public void UnitLoadersPreferBRInfoOperators(string dataset, string family)
+    {
+        var data = System.Text.Json.JsonSerializer.Serialize(new[]
+        {
+            new
+            {
+                type = "TEST_UNIT",
+                Operators = new Dictionary<string, int[]> { ["UK"] = new[] { 1950, 1990 } },
+                displayName = "Test Unit",
+                module = "",
+                shape = "test-shape",
+                category = "Vehicle",
+                paintSchemes = new Dictionary<string, object>(),
+                payloadPresets = Array.Empty<object>(),
+                tasks = Array.Empty<object>(),
+                radio = new { frequency = 251.0, modulation = 0 },
+                panelRadio = Array.Empty<object>(),
+                extraProps = Array.Empty<object>(),
+                callsigns = new Dictionary<string, object>()
+            }
+        });
+        var info = System.Text.Json.JsonSerializer.Serialize(new[]
+        {
+            new
+            {
+                type = "TEST_UNIT",
+                families = new[] { family },
+                operators = new Dictionary<string, int[]> { ["USA"] = new[] { 1980, 2020 } }
+            }
+        });
+        using var tempFiles = new JsonTestFiles(dataset, data, info);
+
+        Dictionary<string, DBEntry>? entries = null;
+        var messages = CaptureWarnings(() => entries = dataset switch
+        {
+            "UnitPlanes" or "UnitHelicopters" => DBEntryAircraft.LoadJSON(fixture.Db, tempFiles.DataFilePath, fixture.Db.Language),
+            "UnitCars" => DBEntryCar.LoadJSON(tempFiles.DataFilePath, fixture.Db.Language),
+            "UnitShips" => DBEntryShip.LoadJSON(tempFiles.DataFilePath, fixture.Db.Language),
+            _ => throw new ArgumentOutOfRangeException(nameof(dataset))
+        });
+
+        var unit = Assert.IsAssignableFrom<DBEntryJSONUnit>(Assert.Single(entries!).Value);
+        Assert.Single(unit.Operators);
+        Assert.Equal((Decade.Decade1980, Decade.Decade2020), unit.Operators[Country.USA]);
+        Assert.Contains(messages, x => x.Contains("TEST_UNIT", StringComparison.Ordinal)
+            && x.Contains("conflicting operational data", StringComparison.Ordinal));
+    }
+
+    [Fact]
+    public void EmptyBRInfoOperatorsReplaceLegacyOperators()
+    {
+        var unit = new Unit
+        {
+            type = "TEST_UNIT",
+            Operators = new Dictionary<string, List<int>> { ["USA"] = new() { 1980, 2020 } }
+        };
+        var info = new BRInfo { operators = new Dictionary<string, List<int>>() };
+
+        Dictionary<Country, (Decade start, Decade end)>? operators = null;
+        var messages = CaptureWarnings(() => operators = DBEntryJSONUnit.GetOperationalCountries(unit, info));
+
+        Assert.Empty(operators!);
+        Assert.Contains(messages, x => x.Contains("operational data is empty", StringComparison.Ordinal));
+    }
+
+    [Fact]
+    public void MatchingOperatorMapsDoNotWarnAboutConflicts()
+    {
+        var unit = new Unit
+        {
+            type = "TEST_UNIT",
+            Operators = new Dictionary<string, List<int>> { ["USA"] = new() { 1980, 2020 } }
+        };
+        var info = new BRInfo
+        {
+            operators = new Dictionary<string, List<int>> { ["usa"] = new() { 1980, 2020 } }
+        };
+
+        var messages = CaptureWarnings(() => DBEntryJSONUnit.GetOperationalCountries(unit, info));
+
+        Assert.DoesNotContain(messages, x => x.Contains("conflicting operational data", StringComparison.Ordinal));
     }
 
     [Fact]

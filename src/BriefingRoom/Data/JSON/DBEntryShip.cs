@@ -59,7 +59,7 @@ namespace BriefingRoom4DCS.Data
                     ID = id,
                     UIDisplayName = new LanguageString(LangDB, GetLanguageClassName(typeof(DBEntryShip)), id, "displayName", ship.displayName),
                     DCSID = ship.type,
-                    Operators = GetOperationalCountries(ship),
+                    Operators = GetOperationalCountries(ship, infoData),
                     Module = ship.module,
                     Shape = ship.shape,
                     Families = infoData.families.Select(x => (UnitFamily)Enum.Parse(typeof(UnitFamily), x, true)).ToArray(),

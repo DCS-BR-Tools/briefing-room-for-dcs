@@ -13,13 +13,7 @@
     "planeStorage": 0,
     "detectionRange": 100000,
     "threatRangeMin": 15000,
-    "threatRange": 4000,
-    "operators": {
-      "China": [
-        2000,
-        2020
-      ]
-    }
+    "threatRange": 4000
   },
   {
     "type": "Type052D",
@@ -38,13 +32,7 @@
     "planeStorage": 0,
     "detectionRange": 400000,
     "threatRangeMin": 500,
-    "threatRange": 250000,
-    "operators": {
-      "China": [
-        2010,
-        2020
-      ]
-    }
+    "threatRange": 250000
   },
   {
     "type": "Type055",
@@ -63,12 +51,6 @@
     "planeStorage": 0,
     "detectionRange": 500000,
     "threatRangeMin": 500,
-    "threatRange": 250000,
-    "operators": {
-      "China": [
-        2020,
-        2020
-      ]
-    }
+    "threatRange": 250000
   }
 ]

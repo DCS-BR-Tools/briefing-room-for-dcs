@@ -5,7 +5,10 @@
             "VehicleAAA"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Russia": [2010, 2020]
+        }
     },
     {
         "type": "CH_2S38",
@@ -13,7 +16,10 @@
             "VehicleAAA"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Russia": [2010, 2020]
+        }
     },
     {
         "type": "K300P",
@@ -21,7 +27,10 @@
             "VehicleMissile"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Russia": [2010, 2020]
+        }
     },
     {
         "type": "MonolitB",
@@ -29,7 +38,10 @@
             "VehicleMissile"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Russia": [2010, 2020]
+        }
     },
     {
         "type": "CH_3K60_BAL",
@@ -37,7 +49,10 @@
             "VehicleMissile"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Russia": [2010, 2020]
+        }
     },
     {
         "type": "CH_DSHK_HMG_RUS",
@@ -45,7 +60,10 @@
             "Infantry"
         ],
         "lowPolly": false,
-        "immovable": true
+        "immovable": true,
+        "operators": {
+            "Russia": [1940, 2020]
+        }
     },
     {
         "type": "CH_DSHK_HMG_UKR",
@@ -53,7 +71,10 @@
             "Infantry"
         ],
         "lowPolly": false,
-        "immovable": true
+        "immovable": true,
+        "operators": {
+            "Ukraine": [1940, 2020]
+        }
     },
     {
         "type": "CH_S350_50P6_9M96D",
@@ -61,7 +82,10 @@
             "VehicleSAMMedium"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Russia": [2010, 2020]
+        }
     },
     {
         "type": "CH_S350_50P6_9M100",
@@ -69,7 +93,10 @@
             "VehicleSAMMedium"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Russia": [2010, 2020]
+        }
     },
     {
         "type": "CH_S350_50N6",
@@ -77,7 +104,10 @@
             "VehicleSAMMedium"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Russia": [2010, 2020]
+        }
     },
     {
         "type": "CH_S350_50K6",
@@ -85,7 +115,10 @@
             "VehicleSAMMedium"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Russia": [2010, 2020]
+        }
     },
     {
         "type": "CH_S350_96L6",
@@ -93,7 +126,10 @@
             "VehicleSAMMedium"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Russia": [2010, 2020]
+        }
     },
     {
         "type": "CH_T14",
@@ -101,7 +137,10 @@
             "VehicleMBT"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Russia": [2020, 2020]
+        }
     },
     {
         "type": "CH_TigrM",
@@ -109,7 +148,10 @@
             "VehicleTransport"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Russia": [2000, 2020]
+        }
     },
     {
         "type": "CH_IskanderM",
@@ -117,7 +159,10 @@
             "VehicleMissile"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Russia": [2000, 2020]
+        }
     },
     {
         "type": "CH_IskanderK",
@@ -125,7 +170,10 @@
             "VehicleMissile"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Russia": [2000, 2020]
+        }
     },
     {
         "type": "PantsirS1",
@@ -133,7 +181,10 @@
             "VehicleSAMShort"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Russia": [2010, 2020]
+        }
     },
     {
         "type": "PantsirS2",
@@ -141,7 +192,10 @@
             "VehicleSAMShort"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Russia": [2010, 2020]
+        }
     },
     {
         "type": "CH_T90M",
@@ -149,7 +203,10 @@
             "VehicleMBT"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Russia": [2010, 2020]
+        }
     },
     {
         "type": "TorM2K",
@@ -157,7 +214,10 @@
             "VehicleSAMShort"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Russia": [2000, 2020]
+        }
     },
     {
         "type": "TorM2",
@@ -165,7 +225,10 @@
             "VehicleSAMShort"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Russia": [2000, 2020]
+        }
     },
     {
         "type": "TorM2M",
@@ -173,6 +236,9 @@
             "VehicleSAMShort"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Russia": [2010, 2020]
+        }
     }
 ]

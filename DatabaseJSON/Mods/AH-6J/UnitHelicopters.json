@@ -9537,29 +9537,7 @@
     },
     "maxAlt": 3350,
     "cruiseSpeed": 250,
-    "width": 8.38,
-    "operators": {
-      "USA": [
-        1980,
-        2020
-      ],
-      "SouthKorea": [
-        1980,
-        2020
-      ],
-      "Thailand": [
-        1980,
-        2020
-      ],
-      "Jordan": [
-        2010,
-        2020
-      ],
-      "SaudiArabia": [
-        2010,
-        2020
-      ]
-    }
+    "width": 8.38
   },
   {
     "type": "MH-6J",
@@ -18865,20 +18843,6 @@
     },
     "maxAlt": 3350,
     "cruiseSpeed": 250,
-    "width": 8.38,
-    "operators": {
-      "USA": [
-        1980,
-        2020
-      ],
-      "SouthKorea": [
-        1980,
-        2020
-      ],
-      "Thailand": [
-        1980,
-        2020
-      ]
-    }
+    "width": 8.38
   }
 ]

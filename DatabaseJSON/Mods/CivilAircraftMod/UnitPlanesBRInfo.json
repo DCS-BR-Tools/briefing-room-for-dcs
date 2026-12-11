@@ -5,7 +5,28 @@
             "PlaneTransport"
         ],
         "lowPolly": false,
-        "playerControllable": false
+        "playerControllable": false,
+        "operators": {
+            "Russia": [1980, 2020],
+            "France": [1980, 2020],
+            "Italy": [1980, 2020],
+            "UK": [1980, 2020],
+            "USA": [1980, 2020],
+            "UnitedArabEmirates": [1980, 2020],
+            "Georgia": [1980, 2020],
+            "Iran": [1980, 2020],
+            "Spain": [1980, 2020],
+            "Kuwait": [1980, 2020],
+            "Canada": [1980, 2020],
+            "Qatar": [1980, 2020],
+            "Switzerland": [1980, 2020],
+            "SaudiArabia": [1980, 2020],
+            "Turkey": [1980, 2020],
+            "Vietnam": [1980, 2020],
+            "Bahrain": [1980, 2020],
+            "USSR": [1980, 2020],
+            "GDR": [1980, 2020]
+        }
     },
     {
         "type": "A_330",
@@ -13,7 +34,27 @@
             "PlaneTransport"
         ],
         "lowPolly": false,
-        "playerControllable": false
+        "playerControllable": false,
+        "operators": {
+            "Russia": [1990, 2020],
+            "Canada": [1990, 2020],
+            "China": [1990, 2020],
+            "Egypt": [1990, 2020],
+            "UnitedArabEmirates": [1990, 2020],
+            "Finland": [1990, 2020],
+            "Spain": [1990, 2020],
+            "Bahrain": [1990, 2020],
+            "Germany": [1990, 2020],
+            "Oman": [1990, 2020],
+            "Greece": [1990, 2020],
+            "Australia": [1990, 2020],
+            "UK": [1990, 2020],
+            "Switzerland": [1990, 2020],
+            "Turkey": [1990, 2020],
+            "USA": [1990, 2020],
+            "USSR": [1990, 2020],
+            "GDR": [1990, 2020]
+        }
     },
     {
         "type": "A_380",
@@ -21,7 +62,15 @@
             "PlaneTransport"
         ],
         "lowPolly": false,
-        "playerControllable": false
+        "playerControllable": false,
+        "operators": {
+            "France": [2000, 2020],
+            "UK": [2000, 2020],
+            "China": [2000, 2020],
+            "UnitedArabEmirates": [2000, 2020],
+            "Australia": [2000, 2020],
+            "Qatar": [2000, 2020]
+        }
     },
     {
         "type": "B_727",
@@ -29,7 +78,16 @@
             "PlaneTransport"
         ],
         "lowPolly": false,
-        "playerControllable": false
+        "playerControllable": false,
+        "operators": {
+            "Russia": [1960, 2020],
+            "France": [1960, 2020],
+            "USA": [1960, 2020],
+            "Italy": [1960, 2020],
+            "Germany": [1960, 2020],
+            "USSR": [1960, 2020],
+            "GDR": [1960, 2020]
+        }
     },
     {
         "type": "B_737",
@@ -37,7 +95,18 @@
             "PlaneTransport"
         ],
         "lowPolly": false,
-        "playerControllable": false
+        "playerControllable": false,
+        "operators": {
+            "Algeria": [1970, 2020],
+            "France": [1970, 2020],
+            "USA": [1970, 2020],
+            "UK": [1970, 2020],
+            "Finland": [1970, 2020],
+            "Germany": [1970, 2020],
+            "Oman": [1970, 2020],
+            "Australia": [1970, 2020],
+            "Ukraine": [1970, 2020]
+        }
     },
     {
         "type": "B_747",
@@ -45,7 +114,12 @@
             "PlaneTransport"
         ],
         "lowPolly": false,
-        "playerControllable": false
+        "playerControllable": false,
+        "operators": {
+            "USA": [1970, 2020],
+            "UK": [1970, 2020],
+            "Switzerland": [1970, 2020]
+        }
     },
     {
         "type": "B_757",
@@ -53,7 +127,10 @@
             "PlaneTransport"
         ],
         "lowPolly": false,
-        "playerControllable": false
+        "playerControllable": false,
+        "operators": {
+            "USA": [1980, 2020]
+        }
     },
     {
         "type": "Cessna_210N",
@@ -61,7 +138,11 @@
             "PlaneTransport"
         ],
         "lowPolly": false,
-        "playerControllable": false
+        "playerControllable": false,
+        "operators": {
+            "USA": [1970, 2020],
+            "Greece": [1970, 2020]
+        }
     },
     {
         "type": "DC_10",
@@ -69,6 +150,9 @@
             "PlaneTransport"
         ],
         "lowPolly": false,
-        "playerControllable": false
+        "playerControllable": false,
+        "operators": {
+            "Switzerland": [1970, 2020]
+        }
     }
 ]

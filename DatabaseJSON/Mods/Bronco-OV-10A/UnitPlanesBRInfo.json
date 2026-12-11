@@ -5,6 +5,13 @@
             "PlaneAttack"
         ],
         "lowPolly": false,
-        "playerControllable": true
+        "playerControllable": true,
+        "operators": {
+            "USA": [1960, 2000],
+            "Philippines": [1960, 2020],
+            "Indonesia": [1960, 2020],
+            "Thailand": [1960, 2020],
+            "Germany": [1960, 2020]
+        }
     }
 ]

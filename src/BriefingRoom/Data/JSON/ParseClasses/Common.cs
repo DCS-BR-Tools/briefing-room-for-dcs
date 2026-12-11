@@ -43,6 +43,7 @@ namespace BriefingRoom4DCS.Data.JSON
         public bool lowPolly { get; set; }
         public bool immovable { get; set; }
         public bool playerControllable { get; set; }
+        public Dictionary<string, List<int>> operators { get; set; }
     }
 
     public class Unit : MongoBase

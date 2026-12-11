@@ -7,12 +7,6 @@
     "module": "Military Aircraft Mod",
     "shape": "MAM_usaf_pilot",
     "detectionRange": 0,
-    "threatRange": 0,
-    "operators": {
-      "USA": [
-        1960,
-        2020
-      ]
-    }
+    "threatRange": 0
   }
 ]

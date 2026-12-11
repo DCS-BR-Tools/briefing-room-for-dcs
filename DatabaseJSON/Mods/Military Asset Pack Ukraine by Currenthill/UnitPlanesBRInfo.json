@@ -5,7 +5,10 @@
             "PlaneFighter"
         ],
         "lowPolly": false,
-        "playerControllable": false
+        "playerControllable": false,
+        "operators": {
+            "Ukraine": [2010, 2020]
+        }
     },
     {
         "type": "Su-24MU",
@@ -15,6 +18,9 @@
             "PlaneBomber"
         ],
         "lowPolly": false,
-        "playerControllable": false
+        "playerControllable": false,
+        "operators": {
+            "Ukraine": [1970, 2020]
+        }
     }
 ]

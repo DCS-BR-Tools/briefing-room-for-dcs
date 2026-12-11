@@ -5,7 +5,23 @@
             "PlaneFighter"
         ],
         "lowPolly": false,
-        "playerControllable": true
+        "playerControllable": true,
+        "operators": {
+            "USA": [2010, 2020],
+            "Australia": [2010, 2020],
+            "Belgium": [2010, 2020],
+            "Canada": [2010, 2020],
+            "Denmark": [2010, 2020],
+            "Finland": [2010, 2020],
+            "Germany": [2010, 2020],
+            "Israel": [2010, 2020],
+            "Italy": [2010, 2020],
+            "Japan": [2010, 2020],
+            "TheNetherlands": [2010, 2020],
+            "Norway": [2010, 2020],
+            "Poland": [2010, 2020],
+            "SouthKorea": [2010, 2020]
+        }
     },
     {
         "type": "VSN_F35A_AG",
@@ -14,7 +30,23 @@
             "PlaneStrike"
         ],
         "lowPolly": false,
-        "playerControllable": true
+        "playerControllable": true,
+        "operators": {
+            "USA": [2010, 2020],
+            "Australia": [2010, 2020],
+            "Belgium": [2010, 2020],
+            "Canada": [2010, 2020],
+            "Denmark": [2010, 2020],
+            "Finland": [2010, 2020],
+            "Germany": [2010, 2020],
+            "Israel": [2010, 2020],
+            "Italy": [2010, 2020],
+            "Japan": [2010, 2020],
+            "TheNetherlands": [2010, 2020],
+            "Norway": [2010, 2020],
+            "Poland": [2010, 2020],
+            "SouthKorea": [2010, 2020]
+        }
     },
     {
         "type": "VSN_F35B",
@@ -23,7 +55,11 @@
             "PlaneSTOVL"
         ],
         "lowPolly": false,
-        "playerControllable": true
+        "playerControllable": true,
+        "operators": {
+            "USA": [2010, 2020],
+            "UK": [2010, 2020]
+        }
     },
     {
         "type": "VSN_F35B_AG",
@@ -33,7 +69,11 @@
             "PlaneSTOVL"
         ],
         "lowPolly": false,
-        "playerControllable": true
+        "playerControllable": true,
+        "operators": {
+            "USA": [2010, 2020],
+            "UK": [2010, 2020]
+        }
     },
     {
         "type": "VSN_F35C",
@@ -42,7 +82,10 @@
             "PlaneInterceptor"
         ],
         "lowPolly": false,
-        "playerControllable": true
+        "playerControllable": true,
+        "operators": {
+            "USA": [2010, 2020]
+        }
     },
     {
         "type": "VSN_F35C_AG",
@@ -51,6 +94,9 @@
             "PlaneStrike"
         ],
         "lowPolly": false,
-        "playerControllable": true
+        "playerControllable": true,
+        "operators": {
+            "USA": [2010, 2020]
+        }
     }
 ]

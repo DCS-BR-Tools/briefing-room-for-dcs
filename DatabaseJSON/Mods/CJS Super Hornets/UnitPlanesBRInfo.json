@@ -3,30 +3,50 @@
     "type": "EA-18G",
     "families": ["PlaneFighter", "PlaneSEAD", "PlaneStrike", "PlaneCATOBAR"],
     "lowPolly": false,
-    "playerControllable": true
+    "playerControllable": true,
+    "operators": {
+      "USA": [2000, 2020],
+      "Australia": [2000, 2020]
+    }
   },
     {
     "type": "FA-18E",
     "families": ["PlaneFighter", "PlaneSEAD", "PlaneStrike", "PlaneCATOBAR"],
     "lowPolly": false,
-    "playerControllable": true
+    "playerControllable": true,
+    "operators": {
+      "USA": [1990, 2020],
+      "Kuwait": [1990, 2020]
+    }
   },
     {
     "type": "FA-18ET",
     "families": ["PlaneFighter", "PlaneSEAD", "PlaneStrike", "PlaneCATOBAR"],
     "lowPolly": false,
-    "playerControllable": true
+    "playerControllable": true,
+    "operators": {
+      "USA": [1990, 2020],
+      "Kuwait": [1990, 2020]
+    }
   },
     {
     "type": "FA-18F",
     "families": ["PlaneFighter", "PlaneSEAD", "PlaneStrike", "PlaneCATOBAR"],
     "lowPolly": false,
-    "playerControllable": true
+    "playerControllable": true,
+    "operators": {
+      "USA": [1990, 2020],
+      "Australia": [1990, 2020]
+    }
   },
     {
     "type": "FA-18FT",
     "families": ["PlaneFighter", "PlaneSEAD", "PlaneStrike", "PlaneCATOBAR"],
     "lowPolly": false,
-    "playerControllable": true
+    "playerControllable": true,
+    "operators": {
+      "USA": [1990, 2020],
+      "Australia": [1990, 2020]
+    }
   }
 ]

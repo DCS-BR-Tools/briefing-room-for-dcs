@@ -5441,12 +5441,6 @@
     "maxAlt": 18300,
     "cruiseSpeed": 220,
     "shape": "F-22A",
-    "width": 13.05,
-    "operators": {
-      "USA": [
-        1990,
-        2020
-      ]
-    }
+    "width": 13.05
   }
 ]

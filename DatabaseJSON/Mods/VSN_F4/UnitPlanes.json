@@ -3984,65 +3984,7 @@
     "maxAlt": 20500,
     "cruiseSpeed": 261,
     "shape": "VSN_F4B",
-    "width": 11.71,
-    "operators": {
-      "USA": [
-        1970,
-        2010
-      ],
-      "Turkey": [
-        1970,
-        2020
-      ],
-      "Germany": [
-        1970,
-        1990
-      ],
-      "USAFAggressors": [
-        1970,
-        2010
-      ],
-      "Spain": [
-        1970,
-        2000
-      ],
-      "Israel": [
-        1970,
-        2000
-      ],
-      "Australia": [
-        1970,
-        1980
-      ],
-      "Egypt": [
-        1970,
-        2020
-      ],
-      "Greece": [
-        1960,
-        2020
-      ],
-      "Iran": [
-        1970,
-        2020
-      ],
-      "SouthKorea": [
-        1970,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        1960,
-        2010
-      ],
-      "Japan": [
-        1970,
-        2020
-      ],
-      "UK": [
-        1970,
-        1990
-      ]
-    }
+    "width": 11.71
   },
   {
     "type": "VSN_F4C",
@@ -8034,64 +7976,6 @@
     "maxAlt": 20500,
     "cruiseSpeed": 261,
     "shape": "VSN_F4C",
-    "width": 11.71,
-    "operators": {
-      "USA": [
-        1970,
-        2010
-      ],
-      "Turkey": [
-        1970,
-        2020
-      ],
-      "Germany": [
-        1970,
-        1990
-      ],
-      "USAFAggressors": [
-        1970,
-        2010
-      ],
-      "Spain": [
-        1970,
-        2000
-      ],
-      "Israel": [
-        1970,
-        2000
-      ],
-      "Australia": [
-        1970,
-        1980
-      ],
-      "Egypt": [
-        1970,
-        2020
-      ],
-      "Greece": [
-        1960,
-        2020
-      ],
-      "Iran": [
-        1970,
-        2020
-      ],
-      "SouthKorea": [
-        1970,
-        2020
-      ],
-      "UnitedNationsPeacekeepers": [
-        1960,
-        2010
-      ],
-      "Japan": [
-        1970,
-        2020
-      ],
-      "UK": [
-        1970,
-        1990
-      ]
-    }
+    "width": 11.71
   }
 ]

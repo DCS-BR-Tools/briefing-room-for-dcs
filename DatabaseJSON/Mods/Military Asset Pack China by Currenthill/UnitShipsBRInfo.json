@@ -5,7 +5,10 @@
             "ShipFrigate"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "China": [2000, 2020]
+        }
     },
     {
         "type": "Type052D",
@@ -13,7 +16,10 @@
             "ShipFrigate"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "China": [2010, 2020]
+        }
     },
     {
         "type": "Type055",
@@ -21,6 +27,9 @@
             "ShipCruiser"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "China": [2020, 2020]
+        }
     }
 ]

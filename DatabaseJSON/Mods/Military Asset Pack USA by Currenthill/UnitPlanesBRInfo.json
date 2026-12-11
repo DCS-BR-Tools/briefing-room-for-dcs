@@ -3,6 +3,9 @@
         "type": "B-21",
         "families": ["PlaneBomber"],
         "lowPolly": false,
-        "playerControllable": false
+        "playerControllable": false,
+        "operators": {
+            "USA": [2020, 2020]
+        }
     }
 ]

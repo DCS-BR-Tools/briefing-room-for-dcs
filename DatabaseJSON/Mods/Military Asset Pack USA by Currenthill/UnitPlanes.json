@@ -3861,12 +3861,6 @@
     "maxAlt": 15000,
     "cruiseSpeed": 208,
     "shape": "B-21",
-    "width": 50,
-    "operators": {
-      "USA": [
-        2020,
-        2020
-      ]
-    }
+    "width": 50
   }
 ]

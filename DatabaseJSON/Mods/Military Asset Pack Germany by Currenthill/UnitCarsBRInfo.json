@@ -5,7 +5,11 @@
             "VehicleAPC"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Germany": [2000, 2020],
+            "Ukraine": [2020, 2020]
+        }
     },
     {
         "type": "CH_PumaA1",
@@ -13,7 +17,10 @@
             "VehicleAPC"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Germany": [2020, 2020]
+        }
     },
     {
         "type": "CH_PZH2000",
@@ -21,6 +28,10 @@
             "VehicleArtillery"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Germany": [1990, 2020],
+            "Ukraine": [2020, 2020]
+        }
     }
 ]

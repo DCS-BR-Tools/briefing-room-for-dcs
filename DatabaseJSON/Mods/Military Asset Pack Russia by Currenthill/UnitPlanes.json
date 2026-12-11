@@ -3769,12 +3769,6 @@
     "maxAlt": 12000,
     "cruiseSpeed": 208,
     "shape": "CH_Tu-95MSM",
-    "width": 50.04,
-    "operators": {
-      "Russia": [
-        2020,
-        2020
-      ]
-    }
+    "width": 50.04
   }
 ]

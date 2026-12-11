@@ -5,6 +5,10 @@
             "VehicleArtillery"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Iran": [2020, 2020],
+            "Russia": [2020, 2020]
+        }
     }
 ]

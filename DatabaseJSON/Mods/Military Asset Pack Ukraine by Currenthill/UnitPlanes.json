@@ -3528,13 +3528,7 @@
     "maxAlt": 18000,
     "cruiseSpeed": 222,
     "shape": "mig-29mu2",
-    "width": 11.36,
-    "operators": {
-      "Ukraine": [
-        2010,
-        2020
-      ]
-    }
+    "width": 11.36
   },
   {
     "type": "Su-24MU",
@@ -7047,12 +7041,6 @@
     "maxAlt": 17500,
     "cruiseSpeed": 210,
     "shape": "su-24mu",
-    "width": 17.64,
-    "operators": {
-      "Ukraine": [
-        1970,
-        2020
-      ]
-    }
+    "width": 17.64
   }
 ]

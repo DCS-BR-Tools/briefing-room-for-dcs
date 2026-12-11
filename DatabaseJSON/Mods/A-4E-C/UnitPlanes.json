@@ -7523,24 +7523,6 @@
     "maxAlt": 13380.720000000001,
     "cruiseSpeed": 200,
     "shape": "A-4E",
-    "width": 8.38,
-    "operators": {
-      "UnitedNationsPeacekeepers": [
-        1980,
-        2020
-      ],
-      "Argentina": [
-        1980,
-        2020
-      ],
-      "Israel": [
-        1980,
-        2020
-      ],
-      "USA": [
-        1980,
-        2020
-      ]
-    }
+    "width": 8.38
   }
 ]

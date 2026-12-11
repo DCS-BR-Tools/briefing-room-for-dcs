@@ -119,7 +119,7 @@ namespace BriefingRoom4DCS.Data
                     UIDisplayName = new LanguageString(LangDB, GetLanguageClassName(typeof(DBEntryAircraft)), id, "displayName", modAircraft ? $"{aircraft.displayName} [{aircraft.module}] " : aircraft.displayName),
                     DCSID = aircraft.type,
                     Liveries = aircraft.paintSchemes.ToDictionary(pair => (Country)Enum.Parse(typeof(Country), pair.Key.Replace(" ", ""), true), pair => pair.Value.Select(x => Tuple.Create(x[0], x[1])).ToList()),
-                    Operators = GetOperationalCountries(aircraft),
+                    Operators = GetOperationalCountries(aircraft, supportInfo),
                     Module = aircraft.module,
                     Tasks = aircraft.tasks.Where(x => x is not null).Select(x => (DCSTask)x.WorldID).ToList(),
                     Fuel = aircraft.fuel,

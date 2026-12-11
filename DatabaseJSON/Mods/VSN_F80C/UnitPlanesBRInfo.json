@@ -7,7 +7,13 @@
             "PlaneStrike"
         ],
         "lowPolly": false,
-        "playerControllable": true
+        "playerControllable": true,
+        "operators": {
+            "USA": [1940, 1950],
+            "Brazil": [1950, 1970],
+            "Chile": [1950, 1970],
+            "Peru": [1950, 1970]
+        }
     },
     {
         "type": "VSN_RF80A",
@@ -17,6 +23,12 @@
             "PlaneStrike"
         ],
         "lowPolly": false,
-        "playerControllable": true
+        "playerControllable": true,
+        "operators": {
+            "USA": [1940, 1950],
+            "Brazil": [1950, 1970],
+            "Chile": [1950, 1970],
+            "Peru": [1950, 1970]
+        }
     }
 ]

@@ -4145,13 +4145,7 @@
     "maxAlt": 14800,
     "cruiseSpeed": 266,
     "shape": "VSN_F105D",
-    "width": 10.63,
-    "operators": {
-      "USA": [
-        1950,
-        1980
-      ]
-    }
+    "width": 10.63
   },
   {
     "type": "VSN_F105G",
@@ -8119,12 +8113,6 @@
     "maxAlt": 14800,
     "cruiseSpeed": 266,
     "shape": "VSN_F105G",
-    "width": 10.63,
-    "operators": {
-      "USA": [
-        1950,
-        1980
-      ]
-    }
+    "width": 10.63
   }
 ]

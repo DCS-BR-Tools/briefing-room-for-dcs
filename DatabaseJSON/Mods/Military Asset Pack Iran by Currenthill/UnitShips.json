@@ -13,13 +13,7 @@
     "planeStorage": 0,
     "detectionRange": 40000,
     "threatRangeMin": 500,
-    "threatRange": 5200,
-    "operators": {
-      "Iran": [
-        2000,
-        2020
-      ]
-    }
+    "threatRange": 5200
   },
   {
     "type": "IranFAC_MG_AShM",
@@ -34,12 +28,6 @@
     "helicopterStorage": 0,
     "planeStorage": 0,
     "detectionRange": 40000,
-    "threatRange": 1800,
-    "operators": {
-      "Iran": [
-        2000,
-        2020
-      ]
-    }
+    "threatRange": 1800
   }
 ]

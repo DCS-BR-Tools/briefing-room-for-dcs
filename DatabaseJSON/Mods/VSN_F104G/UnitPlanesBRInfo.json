@@ -6,7 +6,23 @@
             "PlaneInterceptor"
         ],
         "lowPolly": false,
-        "playerControllable": true
+        "playerControllable": true,
+        "operators": {
+            "Belgium": [1950, 1970],
+            "Canada": [1950, 1970],
+            "Denmark": [1950, 1970],
+            "Germany": [1950, 1970],
+            "Greece": [1950, 1970],
+            "Italy": [1950, 1970],
+            "Japan": [1950, 1970],
+            "Jordan": [1950, 1970],
+            "TheNetherlands": [1950, 1970],
+            "Norway": [1950, 1970],
+            "Pakistan": [1950, 1970],
+            "Spain": [1950, 1970],
+            "Turkey": [1950, 1970],
+            "USA": [1950, 1970]
+        }
     },
     {
         "type": "VSN_F104G",
@@ -15,7 +31,23 @@
             "PlaneInterceptor"
         ],
         "lowPolly": false,
-        "playerControllable": true
+        "playerControllable": true,
+        "operators": {
+            "Belgium": [1950, 1970],
+            "Canada": [1950, 1970],
+            "Denmark": [1950, 1970],
+            "Germany": [1950, 1970],
+            "Greece": [1950, 1970],
+            "Italy": [1950, 1970],
+            "Japan": [1950, 1970],
+            "Jordan": [1950, 1970],
+            "TheNetherlands": [1950, 1970],
+            "Norway": [1950, 1970],
+            "Pakistan": [1950, 1970],
+            "Spain": [1950, 1970],
+            "Turkey": [1950, 1970],
+            "USA": [1950, 1970]
+        }
     },
     {
         "type": "VSN_F104S",
@@ -24,7 +56,23 @@
             "PlaneInterceptor"
         ],
         "lowPolly": false,
-        "playerControllable": true
+        "playerControllable": true,
+        "operators": {
+            "Belgium": [1950, 1970],
+            "Canada": [1950, 1970],
+            "Denmark": [1950, 1970],
+            "Germany": [1950, 1970],
+            "Greece": [1950, 1970],
+            "Italy": [1950, 1970],
+            "Japan": [1950, 1970],
+            "Jordan": [1950, 1970],
+            "TheNetherlands": [1950, 1970],
+            "Norway": [1950, 1970],
+            "Pakistan": [1950, 1970],
+            "Spain": [1950, 1970],
+            "Turkey": [1950, 1970],
+            "USA": [1950, 1970]
+        }
     },
     {
         "type": "VSN_F104S_AG",
@@ -33,7 +81,23 @@
             "PlaneStrike"
         ],
         "lowPolly": false,
-        "playerControllable": true
+        "playerControllable": true,
+        "operators": {
+            "Belgium": [1950, 1970],
+            "Canada": [1950, 1970],
+            "Denmark": [1950, 1970],
+            "Germany": [1950, 1970],
+            "Greece": [1950, 1970],
+            "Italy": [1950, 1970],
+            "Japan": [1950, 1970],
+            "Jordan": [1950, 1970],
+            "TheNetherlands": [1950, 1970],
+            "Norway": [1950, 1970],
+            "Pakistan": [1950, 1970],
+            "Spain": [1950, 1970],
+            "Turkey": [1950, 1970],
+            "USA": [1950, 1970]
+        }
     },
     {
         "type": "VSN_NF104A",
@@ -41,6 +105,22 @@
             "PlaneTransport"
         ],
         "lowPolly": false,
-        "playerControllable": true
+        "playerControllable": true,
+        "operators": {
+            "Belgium": [1950, 1970],
+            "Canada": [1950, 1970],
+            "Denmark": [1950, 1970],
+            "Germany": [1950, 1970],
+            "Greece": [1950, 1970],
+            "Italy": [1950, 1970],
+            "Japan": [1950, 1970],
+            "Jordan": [1950, 1970],
+            "TheNetherlands": [1950, 1970],
+            "Norway": [1950, 1970],
+            "Pakistan": [1950, 1970],
+            "Spain": [1950, 1970],
+            "Turkey": [1950, 1970],
+            "USA": [1950, 1970]
+        }
     }
 ]

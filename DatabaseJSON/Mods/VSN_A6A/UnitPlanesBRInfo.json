@@ -8,6 +8,9 @@
             "PlaneCATOBAR"
         ],
         "lowPolly": false,
-        "playerControllable": true
+        "playerControllable": true,
+        "operators": {
+            "USA": [1960, 1990]
+        }
     }
 ]

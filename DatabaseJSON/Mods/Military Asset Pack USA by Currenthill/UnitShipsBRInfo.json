@@ -6,7 +6,10 @@
             "ShipCarrierSTOVL"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [2020, 2020]
+        }
     },
     {
         "type": "Arleigh_Burke_Flight_III_AShM",
@@ -15,7 +18,10 @@
             "ShipCarrierSTOVL"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [2020, 2020]
+        }
     },
     {
         "type": "Arleigh_Burke_Flight_III_LACM",
@@ -24,7 +30,10 @@
             "ShipCarrierSTOVL"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [2020, 2020]
+        }
     },
     {
         "type": "Ticonderoga_CMP_SAM",
@@ -33,7 +42,10 @@
             "ShipCarrierSTOVL"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [2020, 2020]
+        }
     },
     {
         "type": "Ticonderoga_CMP_AShM",
@@ -42,7 +54,10 @@
             "ShipCarrierSTOVL"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [2020, 2020]
+        }
     },
     {
         "type": "Ticonderoga_CMP_LACM",
@@ -51,6 +66,9 @@
             "ShipCarrierSTOVL"
         ],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "USA": [2020, 2020]
+        }
     }
 ]

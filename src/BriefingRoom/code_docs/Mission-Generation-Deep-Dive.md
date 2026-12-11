@@ -29,6 +29,15 @@ The mission generation system consists of several major components:
 - **UnitGenerator** - Handles spawning of units and groups
 - **SpawnPointSelector** - Manages coordinate selection and validation
 
+Aircraft, helicopters, vehicles, and ships read operational countries and decade
+ranges from their matching `*BRInfo.json` record when its `operators` field is
+present. This field replaces the complete operator map, including when it is
+empty. If it is absent or null, the loader falls back to `operators` in the
+unit JSON for compatibility. Conflicting maps produce a warning and BRInfo
+takes precedence. Bundled aircraft, vehicle, and ship operator maps are
+maintained in BRInfo. Static units retain their existing hardcoded operational
+ranges.
+
 ### Flow Diagram
 
 ```

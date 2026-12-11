@@ -69,7 +69,7 @@ namespace BriefingRoom4DCS.Data
                     UIDisplayName = new LanguageString(LangDB, GetLanguageClassName(typeof(DBEntryCar)), id, "displayName",car.displayName),
                     DCSID = car.type,
                     Liveries = car.paintSchemes.ToDictionary(pair => (Country)Enum.Parse(typeof(Country), pair.Key.Replace(" ", ""), true), pair => pair.Value.Select(x => Tuple.Create(x[0], x[1])).ToList()),
-                    Operators = GetOperationalCountries(car),
+                    Operators = GetOperationalCountries(car, infoData),
                     DCSCategory = car.category,
                     Module = car.module,
                     Shape = car.shape,

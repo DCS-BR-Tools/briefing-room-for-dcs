@@ -3,42 +3,63 @@
         "type": "CH_Grigorovich_AShM",
         "families": ["ShipFrigate"],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Russia": [2010, 2020]
+        }
     },
     {
         "type": "CH_Grigorovich_LACM",
         "families": ["ShipFrigate"],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Russia": [2010, 2020]
+        }
     },
     {
         "type": "CH_Steregushchiy",
         "families": ["ShipCruiser"],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Russia": [2000, 2020]
+        }
     },
     {
         "type": "CH_Project22160",
         "families": ["ShipFrigate"],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Russia": [2010, 2020]
+        }
     },
     {
         "type": "Admiral_Gorshkov",
         "families": ["ShipFrigate"],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Russia": [2010, 2020]
+        }
     },
     {
         "type": "Karakurt_AShM",
         "families": ["ShipCruiser"],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Russia": [2010, 2020]
+        }
     },
     {
         "type": "Karakurt_LACM",
         "families": ["ShipCruiser"],
         "lowPolly": false,
-        "immovable": false
+        "immovable": false,
+        "operators": {
+            "Russia": [2010, 2020]
+        }
     }
 ]

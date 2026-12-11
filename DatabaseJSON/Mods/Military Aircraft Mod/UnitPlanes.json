@@ -5385,25 +5385,7 @@
     "maxAlt": 9315,
     "cruiseSpeed": 174,
     "shape": "A400M_Atlas",
-    "width": 40.4,
-    "operators": {
-      "Germany": [
-        2010,
-        2020
-      ],
-      "UK": [
-        2010,
-        2020
-      ],
-      "Belgium": [
-        2020,
-        2020
-      ],
-      "Turkey": [
-        2010,
-        2020
-      ]
-    }
+    "width": 40.4
   },
   {
     "type": "B2_Spirit",
@@ -8893,13 +8875,7 @@
     "maxAlt": 15240,
     "cruiseSpeed": 217,
     "shape": "B2_Spirit",
-    "width": 41.67,
-    "operators": {
-      "USA": [
-        1990,
-        2020
-      ]
-    }
+    "width": 41.67
   },
   {
     "type": "C2A_Greyhound",
@@ -14285,13 +14261,7 @@
     "maxAlt": 11275,
     "cruiseSpeed": 133.3,
     "shape": "C2A_Greyhound",
-    "width": 24.6,
-    "operators": {
-      "USA": [
-        1960,
-        2020
-      ]
-    }
+    "width": 24.6
   },
   {
     "type": "C5_Galaxy",
@@ -19769,13 +19739,7 @@
     "maxAlt": 12000,
     "cruiseSpeed": 220,
     "shape": "C5_Galaxy",
-    "width": 60.89,
-    "operators": {
-      "USA": [
-        1970,
-        2020
-      ]
-    }
+    "width": 60.89
   },
   {
     "type": "KC_10_Extender",
@@ -21232,17 +21196,7 @@
     "maxAlt": 12800,
     "cruiseSpeed": 208,
     "shape": "KC_10_Extender",
-    "width": 50.41,
-    "operators": {
-      "USA": [
-        1980,
-        2020
-      ],
-      "TheNetherlands": [
-        1980,
-        2020
-      ]
-    }
+    "width": 50.41
   },
   {
     "type": "KC_10_Extender_D",
@@ -22699,17 +22653,7 @@
     "maxAlt": 12800,
     "cruiseSpeed": 208,
     "shape": "KC_10_Extender_D",
-    "width": 50.41,
-    "operators": {
-      "USA": [
-        1980,
-        2020
-      ],
-      "TheNetherlands": [
-        1980,
-        2020
-      ]
-    }
+    "width": 50.41
   },
   {
     "type": "P3C_Orion",
@@ -26485,73 +26429,7 @@
     "maxAlt": 8625,
     "cruiseSpeed": 174,
     "shape": "P3C_Orion",
-    "width": 30.37,
-    "operators": {
-      "Argentina": [
-        1960,
-        2020
-      ],
-      "Australia": [
-        1960,
-        2020
-      ],
-      "Brazil": [
-        1960,
-        2020
-      ],
-      "Chile": [
-        1960,
-        2020
-      ],
-      "Canada": [
-        1960,
-        2020
-      ],
-      "Germany": [
-        1960,
-        2020
-      ],
-      "Greece": [
-        1960,
-        2020
-      ],
-      "Iran": [
-        1960,
-        2020
-      ],
-      "Japan": [
-        1960,
-        2020
-      ],
-      "Pakistan": [
-        1960,
-        2020
-      ],
-      "Portugal": [
-        1960,
-        2020
-      ],
-      "SouthKorea": [
-        1960,
-        2020
-      ],
-      "USA": [
-        1960,
-        2020
-      ],
-      "Norway": [
-        1960,
-        2020
-      ],
-      "Spain": [
-        1960,
-        2020
-      ],
-      "Thailand": [
-        1960,
-        2010
-      ]
-    }
+    "width": 30.37
   },
   {
     "type": "V22_Osprey",
@@ -31940,16 +31818,6 @@
     "maxAlt": 16764,
     "cruiseSpeed": 225,
     "shape": "V22_Osprey",
-    "width": 25.78,
-    "operators": {
-      "USA": [
-        2000,
-        2020
-      ],
-      "Japan": [
-        2000,
-        2020
-      ]
-    }
+    "width": 25.78
   }
 ]

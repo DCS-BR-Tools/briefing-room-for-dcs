@@ -3,7 +3,30 @@
     "type": "UH-60L",
     "families": ["HelicopterTransport", "HelicopterUtility"],
     "lowPolly": false,
-    "playerControllable": true
+    "playerControllable": true,
+    "operators": {
+      "UnitedNationsPeacekeepers": [1990, 2020],
+      "USA": [1970, 2010],
+      "Israel": [1970, 2010],
+      "Argentina": [1970, 2010],
+      "Turkey": [1990, 2020],
+      "USAFAggressors": [1990, 2020],
+      "Australia": [1990, 2020],
+      "Austria": [1990, 2020],
+      "Egypt": [1990, 2020],
+      "Japan": [1990, 2020],
+      "SaudiArabia": [1990, 2020],
+      "SouthKorea": [1990, 2020],
+      "Thailand": [1990, 2020],
+      "Morocco": [1990, 2020],
+      "Mexico": [1990, 2020],
+      "Malaysia": [1990, 2020],
+      "Jordan": [1990, 2020],
+      "Chile": [1990, 2020],
+      "Brazil": [1990, 2020],
+      "Bahrain": [1990, 2020],
+      "UnitedArabEmirates": [1990, 2020]
+    }
   },
   {
     "type": "UH-60L_DAP",
@@ -13,6 +36,29 @@
       "HelicopterAttack"
     ],
     "lowPolly": false,
-    "playerControllable": true
+    "playerControllable": true,
+    "operators": {
+      "UnitedNationsPeacekeepers": [1990, 2020],
+      "USA": [1970, 2010],
+      "Israel": [1970, 2010],
+      "Argentina": [1970, 2010],
+      "Turkey": [1990, 2020],
+      "USAFAggressors": [1990, 2020],
+      "Australia": [1990, 2020],
+      "Austria": [1990, 2020],
+      "Egypt": [1990, 2020],
+      "Japan": [1990, 2020],
+      "SaudiArabia": [1990, 2020],
+      "SouthKorea": [1990, 2020],
+      "Thailand": [1990, 2020],
+      "Morocco": [1990, 2020],
+      "Mexico": [1990, 2020],
+      "Malaysia": [1990, 2020],
+      "Jordan": [1990, 2020],
+      "Chile": [1990, 2020],
+      "Brazil": [1990, 2020],
+      "Bahrain": [1990, 2020],
+      "UnitedArabEmirates": [1990, 2020]
+    }
   }
 ]

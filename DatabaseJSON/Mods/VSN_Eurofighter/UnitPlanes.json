@@ -4685,45 +4685,7 @@
     "maxAlt": 18300,
     "cruiseSpeed": 220,
     "shape": "VSN_Eurofighter",
-    "width": 13.05,
-    "operators": {
-      "Austria": [
-        2000,
-        2020
-      ],
-      "Germany": [
-        2000,
-        2020
-      ],
-      "Italy": [
-        2000,
-        2020
-      ],
-      "Kuwait": [
-        2000,
-        2020
-      ],
-      "Oman": [
-        2000,
-        2020
-      ],
-      "SaudiArabia": [
-        2000,
-        2020
-      ],
-      "Spain": [
-        2000,
-        2020
-      ],
-      "UK": [
-        2000,
-        2020
-      ],
-      "Qatar": [
-        2000,
-        2020
-      ]
-    }
+    "width": 13.05
   },
   {
     "type": "VSN_Eurofighter_AG",
@@ -9411,44 +9373,6 @@
     "maxAlt": 18300,
     "cruiseSpeed": 220,
     "shape": "VSN_Eurofighter_AG",
-    "width": 13.05,
-    "operators": {
-      "Austria": [
-        2000,
-        2020
-      ],
-      "Germany": [
-        2000,
-        2020
-      ],
-      "Italy": [
-        2000,
-        2020
-      ],
-      "Kuwait": [
-        2000,
-        2020
-      ],
-      "Oman": [
-        2000,
-        2020
-      ],
-      "SaudiArabia": [
-        2000,
-        2020
-      ],
-      "Spain": [
-        2000,
-        2020
-      ],
-      "UK": [
-        2000,
-        2020
-      ],
-      "Qatar": [
-        2000,
-        2020
-      ]
-    }
+    "width": 13.05
   }
 ]
