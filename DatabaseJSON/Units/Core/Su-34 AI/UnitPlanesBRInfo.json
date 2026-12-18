@@ -1,0 +1,12 @@
+[
+  {
+    "type": "Su-34",
+    "families": ["PlaneStrike", "PlaneSEAD"],
+    "lowPolly": false,
+    "playerControllable": false,
+    "operators": {
+      "Russia": [2010, 2020],
+      "UnitedNationsPeacekeepers": [2010, 2020]
+    }
+  }
+]

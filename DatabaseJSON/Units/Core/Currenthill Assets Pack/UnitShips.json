@@ -1,0 +1,48 @@
+[
+  {
+    "type": "ALBATROS",
+    "displayName": "Corvette 1124M Grisha [CH]",
+    "categories": [
+      {
+        "name": "Armed Ship"
+      }
+    ],
+    "module": "Currenthill Assets Pack",
+    "shape": "CHAP_Project1124M",
+    "detectionRange": 30000,
+    "threatRange": 16000
+  },
+  {
+    "type": "CHAP_Project22160",
+    "displayName": "Patrol Ship 22160 Vasily Bykov [CH]",
+    "categories": [
+      {
+        "name": "Armed Ship"
+      },
+      {
+        "name": "HelicopterCarrier"
+      }
+    ],
+    "module": "Currenthill Assets Pack",
+    "shape": "CHAP_Project22160",
+    "helicopterStorage": 1,
+    "planeStorage": 0,
+    "detectionRange": 80000,
+    "threatRange": 7000
+  },
+  {
+    "type": "CHAP_Project22160_TorM2KM",
+    "displayName": "Patrol ship 22160 Vasily Bykov with Tor M2KM [CH]",
+    "categories": [
+      {
+        "name": "Armed Ship"
+      }
+    ],
+    "module": "Currenthill Assets Pack",
+    "shape": "CHAP_Project22160_TorM2KM",
+    "helicopterStorage": 0,
+    "planeStorage": 0,
+    "detectionRange": 80000,
+    "threatRange": 25000
+  }
+]

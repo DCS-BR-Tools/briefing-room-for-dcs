@@ -1,0 +1,207 @@
+[
+  {
+    "type": "A-20G",
+    "families": ["PlaneAttack", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": false,
+    "operators": {
+      "Australia": [1940, 1940],
+      "Russia": [1940, 1950],
+      "USA": [1940, 1940],
+      "USSR": [1940, 1950]
+    }
+  },
+  {
+    "type": "Bf-109K-4",
+    "families": ["PlaneFighter", "PlaneAttack", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": true,
+    "operators": {
+      "ItalianSocialRepublic": [1940, 1940],
+      "Germany": [1940, 1940]
+    }
+  },
+  {
+    "type": "FW-190A8",
+    "families": ["PlaneFighter", "PlaneAttack", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": true,
+    "operators": {
+      "Spain": [1940, 1940],
+      "Germany": [1940, 1940]
+    }
+  },
+  {
+    "type": "FW-190D9",
+    "families": ["PlaneFighter", "PlaneAttack", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": true,
+    "operators": {
+      "Germany": [1940, 1940]
+    }
+  },
+  {
+    "type": "MosquitoFBMkVI",
+    "families": ["PlaneAttack", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": true,
+    "operators": {
+      "USA": [1940, 1940],
+      "Turkey": [1940, 1940],
+      "UK": [1940, 1940],
+      "France": [1940, 1940],
+      "Canada": [1940, 1940],
+      "Belgium": [1940, 1940],
+      "Norway": [1940, 1940],
+      "Israel": [1940, 1940],
+      "Australia": [1940, 1940],
+      "Switzerland": [1940, 1940],
+      "China": [1940, 1940],
+      "Poland": [1940, 1940],
+      "Sweden": [1940, 1940],
+      "Venezuela": [1940, 1940],
+      "Yugoslavia": [1940, 1940],
+      "SouthAfrica": [1940, 1940],
+      "Russia": [1940, 1940],
+      "USSR": [1940, 1940]
+    }
+  },
+  {
+    "type": "P-47D-30",
+    "families": ["PlaneFighter", "PlaneAttack", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": true,
+    "operators": {
+      "USA": [1940, 1950],
+      "Ecuador": [1940, 1950]
+    }
+  },
+  {
+    "type": "P-47D-30bl1",
+    "families": ["PlaneFighter", "PlaneAttack", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": true,
+    "operators": {
+      "USA": [1940, 1950],
+      "Ecuador": [1940, 1950]
+    }
+  },
+  {
+    "type": "P-47D-40",
+    "families": ["PlaneFighter", "PlaneAttack", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": true,
+    "operators": {
+      "USA": [1940, 1950],
+      "Ecuador": [1940, 1950]
+    }
+  },
+  {
+    "type": "P-51D",
+    "families": ["PlaneFighter", "PlaneAttack", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": true,
+    "operators": {
+      "Russia": [1940, 1950],
+      "Ukraine": [1940, 1950],
+      "USA": [1940, 1950],
+      "Turkey": [1940, 1950],
+      "UK": [1940, 1940],
+      "France": [1940, 1950],
+      "USAFAggressors": [1940, 1950],
+      "Canada": [1940, 1960],
+      "Spain": [1940, 1950],
+      "TheNetherlands": [1940, 1950],
+      "Belgium": [1940, 1950],
+      "Norway": [1940, 1950],
+      "Denmark": [1940, 1950],
+      "Israel": [1940, 1960],
+      "Georgia": [1940, 1950],
+      "Abkhazia": [1940, 1950],
+      "Italy": [1940, 1960],
+      "Australia": [1940, 1960],
+      "Switzerland": [1940, 1960],
+      "China": [1940, 1940],
+      "Greece": [1940, 1950],
+      "Poland": [1940, 1940],
+      "SouthKorea": [1950, 1950],
+      "Sweden": [1940, 1950],
+      "Philippines": [1940, 1980],
+      "Indonesia": [1940, 1970],
+      "Chile": [1940, 1950],
+      "USSR": [1940, 1950],
+      "SouthAfrica": [1940, 1950],
+      "Cuba": [1960, 1960],
+      "UnitedNationsPeacekeepers": [1940, 1950],
+      "Slovenia": [1940, 1950],
+      "Bolivia": [1940, 1950]
+    }
+  },
+  {
+    "type": "P-51D-30-NA",
+    "families": ["PlaneFighter", "PlaneAttack", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": true,
+    "operators": {
+      "USA": [1940, 1950],
+      "UK": [1940, 1940],
+      "USAFAggressors": [1940, 1950],
+      "Canada": [1940, 1960],
+      "TheNetherlands": [1940, 1950],
+      "Israel": [1940, 1960],
+      "Italy": [1940, 1960],
+      "Australia": [1940, 1960],
+      "Switzerland": [1940, 1960],
+      "China": [1940, 1940],
+      "Poland": [1940, 1940],
+      "SouthKorea": [1950, 1950],
+      "Sweden": [1940, 1950],
+      "Philippines": [1940, 1980],
+      "Indonesia": [1940, 1970],
+      "SouthAfrica": [1940, 1950],
+      "Cuba": [1960, 1960],
+      "UnitedNationsPeacekeepers": [1940, 1950],
+      "Bolivia": [1940, 1950]
+    }
+  },
+  {
+    "type": "SpitfireLFMkIX",
+    "families": ["PlaneFighter", "PlaneAttack", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": true,
+    "operators": {
+      "USA": [1940, 1940],
+      "UK": [1940, 1940],
+      "France": [1940, 1940],
+      "Israel": [1940, 1940],
+      "Egypt": [1940, 1940],
+      "USSR": [1940, 1940],
+      "Russia": [1940, 1940],
+      "Portugal": [1940, 1940],
+      "Belgium": [1940, 1940],
+      "Canada": [1940, 1940],
+      "India": [1940, 1940],
+      "Norway": [1940, 1940]
+    }
+  },
+  {
+    "type": "SpitfireLFMkIXCW",
+    "families": ["PlaneFighter", "PlaneAttack", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": true,
+    "operators": {
+      "USA": [1940, 1940],
+      "UK": [1940, 1940],
+      "France": [1940, 1940],
+      "Israel": [1940, 1940],
+      "Egypt": [1940, 1940],
+      "USSR": [1940, 1940],
+      "Russia": [1940, 1940],
+      "Portugal": [1940, 1940],
+      "Belgium": [1940, 1940],
+      "Canada": [1940, 1940],
+      "India": [1940, 1940],
+      "Norway": [1940, 1940]
+    }
+  }
+]

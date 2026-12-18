@@ -1,0 +1,34 @@
+[
+  {
+    "type": "MiG-29 Fulcrum",
+    "families": ["PlaneFighter", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": true,
+    "operators": {
+      "Russia": [1980, 2020],
+      "Ukraine": [1980, 2020],
+      "Germany": [1980, 2020],
+      "USAFAggressors": [1980, 2020],
+      "Belarus": [1990, 2000],
+      "Bulgaria": [1990, 2020],
+      "CzechRepublic": [1990, 2020],
+      "Hungary": [1990, 2010],
+      "India": [1980, 2020],
+      "Iran": [1990, 2020],
+      "Iraq": [1980, 2000],
+      "Kazakhstan": [1980, 2020],
+      "NorthKorea": [1990, 2020],
+      "Poland": [1990, 2020],
+      "Romania": [1990, 2000],
+      "Serbia": [2010, 2020],
+      "Slovakia": [1990, 2020],
+      "Syria": [1980, 2020],
+      "Yugoslavia": [1980, 2020],
+      "USSR": [1980, 2020],
+      "Cuba": [1990, 2020],
+      "GDR": [1980, 2020],
+      "UnitedNationsPeacekeepers": [1980, 2020],
+      "Sudan": [2010, 2020]
+    }
+  }
+]

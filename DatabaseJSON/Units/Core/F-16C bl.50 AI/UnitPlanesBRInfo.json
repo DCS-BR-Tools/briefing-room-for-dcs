@@ -1,0 +1,24 @@
+[
+  {
+    "type": "F-16C_50",
+    "families": ["PlaneFighter", "PlaneSEAD", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": true,
+    "operators": {
+      "USA": [1990, 2020],
+      "Turkey": [1990, 2020],
+      "TheNetherlands": [2000, 2020],
+      "Israel": [1990, 2020],
+      "Egypt": [1990, 2020],
+      "Greece": [1990, 2020],
+      "Iraq": [2010, 2020],
+      "Pakistan": [2010, 2020],
+      "Poland": [2000, 2020],
+      "SouthKorea": [1990, 2020],
+      "Morocco": [2010, 2020],
+      "Chile": [2000, 2020],
+      "Oman": [2000, 2020],
+      "Portugal": [1990, 2020]
+    }
+  }
+]

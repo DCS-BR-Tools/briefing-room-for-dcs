@@ -1,0 +1,20 @@
+[
+  {
+    "type": "Essex",
+    "displayName": "Essex Class Carrier 1944",
+    "categories": [
+      {
+        "name": "AircraftCarrier"
+      },
+      {
+        "name": "Armed Ship"
+      }
+    ],
+    "module": "World War II PTO Units by Magnitude 3 LLC",
+    "shape": "Essex_Class_Carrier",
+    "helicopterStorage": 1,
+    "planeStorage": 90,
+    "detectionRange": 50000,
+    "threatRange": 15000
+  }
+]

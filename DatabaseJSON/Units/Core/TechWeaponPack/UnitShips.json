@@ -1,0 +1,56 @@
+[
+  {
+    "type": "BDK-775",
+    "displayName": "LS Ropucha",
+    "categories": [
+      {
+        "name": "Armed Ship"
+      }
+    ],
+    "module": "TechWeaponPack",
+    "shape": "BDK_775",
+    "detectionRange": 25000,
+    "threatRange": 6000
+  },
+  {
+    "type": "HandyWind",
+    "displayName": "Bulker Handy Wind",
+    "categories": [
+      {
+        "name": "HelicopterCarrier"
+      }
+    ],
+    "module": "TechWeaponPack",
+    "shape": "Ship_Handy_Wind",
+    "helicopterStorage": 1,
+    "detectionRange": 0,
+    "threatRange": 0
+  },
+  {
+    "type": "La_Combattante_II",
+    "displayName": "FAC La Combattante IIa",
+    "categories": [
+      {
+        "name": "Armed Ship"
+      }
+    ],
+    "module": "TechWeaponPack",
+    "shape": "La_Combattante_II",
+    "detectionRange": 19000,
+    "threatRange": 4000
+  },
+  {
+    "type": "Seawise_Giant",
+    "displayName": "Tanker Seawise Giant",
+    "categories": [
+      {
+        "name": "HelicopterCarrier"
+      }
+    ],
+    "module": "TechWeaponPack",
+    "shape": "seawise_giant",
+    "helicopterStorage": 1,
+    "detectionRange": 0,
+    "threatRange": 0
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "type": "Coach a passenger",
+    "families": ["VehicleStatic"],
+    "lowPolly": false,
+    "immovable": true,
+    "operators": {
+      "Russia": [1940, 2020],
+      "Ukraine": [1940, 2020],
+      "Georgia": [1940, 2020],
+      "Belarus": [1940, 2020],
+      "Kazakhstan": [1940, 2020],
+      "USSR": [1940, 2020]
+    }
+  },
+  {
+    "type": "Coach a platform",
+    "families": ["VehicleStatic"],
+    "lowPolly": false,
+    "immovable": true,
+    "operators": {
+      "Russia": [1940, 2020],
+      "Ukraine": [1940, 2020],
+      "Georgia": [1940, 2020],
+      "Belarus": [1940, 2020],
+      "Kazakhstan": [1940, 2020],
+      "USSR": [1940, 2020]
+    }
+  },
+  {
+    "type": "Coach a tank blue",
+    "families": ["VehicleStatic"],
+    "lowPolly": false,
+    "immovable": true,
+    "operators": {
+      "Russia": [1940, 2020],
+      "Ukraine": [1940, 2020],
+      "Georgia": [1940, 2020],
+      "Belarus": [1940, 2020],
+      "Kazakhstan": [1940, 2020],
+      "USSR": [1940, 2020]
+    }
+  },
+  {
+    "type": "Coach a tank yellow",
+    "families": ["VehicleStatic"],
+    "lowPolly": false,
+    "immovable": true,
+    "operators": {
+      "Russia": [1940, 2020],
+      "Ukraine": [1940, 2020],
+      "Georgia": [1940, 2020],
+      "Belarus": [1940, 2020],
+      "Kazakhstan": [1940, 2020],
+      "USSR": [1940, 2020]
+    }
+  },
+  {
+    "type": "Coach cargo",
+    "families": ["VehicleStatic"],
+    "lowPolly": false,
+    "immovable": true,
+    "operators": {
+      "Russia": [1940, 2020],
+      "Ukraine": [1940, 2020],
+      "Georgia": [1940, 2020],
+      "Belarus": [1940, 2020],
+      "Kazakhstan": [1940, 2020],
+      "USSR": [1940, 2020]
+    }
+  },
+  {
+    "type": "Coach cargo open",
+    "families": ["VehicleStatic"],
+    "lowPolly": false,
+    "immovable": true,
+    "operators": {
+      "Russia": [1940, 2020],
+      "Ukraine": [1940, 2020],
+      "Georgia": [1940, 2020],
+      "Belarus": [1940, 2020],
+      "Kazakhstan": [1940, 2020],
+      "USSR": [1940, 2020]
+    }
+  },
+  {
+    "type": "Electric locomotive",
+    "families": ["VehicleStatic"],
+    "lowPolly": false,
+    "immovable": true,
+    "operators": {
+      "Russia": [1950, 2020],
+      "Ukraine": [1950, 2020],
+      "Georgia": [1950, 2020],
+      "USSR": [1950, 2020]
+    }
+  },
+  {
+    "type": "Locomotive",
+    "families": ["VehicleStatic"],
+    "lowPolly": false,
+    "immovable": true,
+    "operators": {
+      "Russia": [1940, 2020],
+      "Ukraine": [1940, 2020],
+      "Georgia": [1940, 2020],
+      "Belarus": [1940, 2020],
+      "Kazakhstan": [1940, 2020],
+      "USSR": [1940, 2020]
+    }
+  }
+]

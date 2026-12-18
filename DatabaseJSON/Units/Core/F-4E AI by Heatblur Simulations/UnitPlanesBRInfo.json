@@ -1,0 +1,46 @@
+[
+  {
+    "type": "F-4E-45MC",
+    "families": ["PlaneFighter", "PlaneSEAD", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": true,
+    "operators": {
+      "USA": [1970, 2010],
+      "Turkey": [1970, 2020],
+      "Germany": [1970, 1990],
+      "USAFAggressors": [1970, 2010],
+      "Spain": [1970, 2000],
+      "Israel": [1970, 2000],
+      "Australia": [1970, 1980],
+      "Egypt": [1970, 2020],
+      "Greece": [1960, 2020],
+      "Iran": [1970, 2020],
+      "SouthKorea": [1970, 2020],
+      "UnitedNationsPeacekeepers": [1960, 2010],
+      "Japan": [1970, 2020],
+      "UK": [1970, 1990]
+    }
+  },
+  {
+    "type": "QF-4E",
+    "families": ["PlaneDrone"],
+    "lowPolly": false,
+    "playerControllable": false,
+    "operators": {
+      "USA": [1970, 2010],
+      "Turkey": [1970, 2020],
+      "Germany": [1970, 1990],
+      "USAFAggressors": [1970, 2010],
+      "Spain": [1970, 2000],
+      "Israel": [1970, 2000],
+      "Australia": [1970, 1980],
+      "Egypt": [1970, 2020],
+      "Greece": [1960, 2020],
+      "Iran": [1970, 2020],
+      "SouthKorea": [1970, 2020],
+      "UnitedNationsPeacekeepers": [1960, 2010],
+      "Japan": [1970, 2020],
+      "UK": [1970, 1990]
+    }
+  }
+]

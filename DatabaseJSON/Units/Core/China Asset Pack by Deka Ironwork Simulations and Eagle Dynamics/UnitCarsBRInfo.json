@@ -1,0 +1,123 @@
+[
+  {
+    "type": "GD-20",
+    "families": ["VehicleAirfield"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "ALL": [1980, 2020]
+    }
+  },
+  {
+    "type": "HQ-7_LN_P",
+    "families": ["VehicleSAMShort"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "USAFAggressors": [1980, 2020],
+      "China": [1980, 2020],
+      "Iran": [1980, 2020],
+      "Pakistan": [1980, 2020],
+      "UnitedNationsPeacekeepers": [1980, 2020]
+    }
+  },
+  {
+    "type": "HQ-7_LN_SP",
+    "families": ["VehicleSAMShort"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "USAFAggressors": [1980, 2020],
+      "China": [1980, 2020],
+      "Iran": [1980, 2020],
+      "Pakistan": [1980, 2020],
+      "UnitedNationsPeacekeepers": [1980, 2020]
+    }
+  },
+  {
+    "type": "HQ-7_STR_SP",
+    "families": ["VehicleEWR", "VehicleSAMsr", "VehicleSAMtr"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "USAFAggressors": [1980, 2020],
+      "China": [1980, 2020],
+      "Iran": [1980, 2020],
+      "Pakistan": [1980, 2020],
+      "UnitedNationsPeacekeepers": [1980, 2020]
+    }
+  },
+  {
+    "type": "PL5EII Loadout",
+    "families": ["VehicleAirfield"],
+    "lowPolly": false,
+    "immovable": true,
+    "operators": {
+      "ALL": [1980, 2020]
+    }
+  },
+  {
+    "type": "PL8 Loadout",
+    "families": ["VehicleAirfield"],
+    "lowPolly": false,
+    "immovable": true,
+    "operators": {
+      "ALL": [1980, 2020]
+    }
+  },
+  {
+    "type": "PLZ05",
+    "families": ["VehicleArtillery"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "China": [2000, 2020],
+      "UnitedNationsPeacekeepers": [2000, 2020]
+    }
+  },
+  {
+    "type": "SD10 Loadout",
+    "families": ["VehicleAirfield"],
+    "lowPolly": false,
+    "immovable": true,
+    "operators": {
+      "Japan": [1940, 1950]
+    }
+  },
+  {
+    "type": "TYPE-59",
+    "families": ["VehicleMBT"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "UnitedNationsPeacekeepers": [1950, 2020],
+      "China": [1950, 2020],
+      "NorthKorea": [1970, 2020],
+      "Pakistan": [1960, 2020],
+      "Sudan": [1970, 2020],
+      "Vietnam": [1970, 2020],
+      "Iran": [1980, 2020],
+      "Iraq": [1980, 2020]
+    }
+  },
+  {
+    "type": "ZBD04A",
+    "families": ["VehicleAPC"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "China": [2000, 2020],
+      "UnitedNationsPeacekeepers": [2000, 2020]
+    }
+  },
+  {
+    "type": "ZTZ96B",
+    "families": ["VehicleMBT"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "China": [1990, 2020],
+      "UnitedNationsPeacekeepers": [1990, 2020]
+    }
+  }
+]

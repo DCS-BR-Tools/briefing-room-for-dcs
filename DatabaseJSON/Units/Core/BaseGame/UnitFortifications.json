@@ -1,0 +1,377 @@
+[
+  {
+    "type": ".Command Center",
+    "displayName": "Command Center",
+    "shapeName": "ComCenter"
+  },
+  {
+    "type": "Airshow_Cone",
+    "displayName": "Airshow cone",
+    "shapeName": "Comp_cone"
+  },
+  {
+    "type": "Airshow_Crowd",
+    "displayName": "Airshow Crowd",
+    "shapeName": "Crowd1"
+  },
+  {
+    "type": "Barracks 2",
+    "displayName": "Barracks 2",
+    "shapeName": "kazarma2"
+  },
+  {
+    "type": "Black_Tyre",
+    "displayName": "Mark Tyre Black",
+    "shapeName": "H-tyre_B"
+  },
+  {
+    "type": "Black_Tyre_RF",
+    "displayName": "Mark Tyre with Red Flag",
+    "shapeName": "H-tyre_B_RF"
+  },
+  {
+    "type": "Black_Tyre_WF",
+    "displayName": "Mark Tyre with White Flag",
+    "shapeName": "H-tyre_B_WF"
+  },
+  {
+    "type": "Boiler-house A",
+    "displayName": "Boiler-house A",
+    "shapeName": "kotelnaya_a"
+  },
+  {
+    "type": "Cafe",
+    "displayName": "Cafe",
+    "shapeName": "stolovaya"
+  },
+  {
+    "type": "Chemical tank A",
+    "displayName": "Chemical tank A",
+    "shapeName": "him_bak_a"
+  },
+  {
+    "type": "Comms tower M",
+    "displayName": "Comms tower M",
+    "shapeName": "tele_bash_m"
+  },
+  {
+    "type": "Container brown",
+    "displayName": "Container brown",
+    "shapeName": "konteiner_brown"
+  },
+  {
+    "type": "Container red 1",
+    "displayName": "Container red 1",
+    "shapeName": "konteiner_red1"
+  },
+  {
+    "type": "Container red 2",
+    "displayName": "Container red 2",
+    "shapeName": "konteiner_red2"
+  },
+  {
+    "type": "Container red 3",
+    "displayName": "Container red 3",
+    "shapeName": "konteiner_red3"
+  },
+  {
+    "type": "Container white",
+    "displayName": "Container white",
+    "shapeName": "konteiner_white"
+  },
+  {
+    "type": "Electric power box",
+    "displayName": "Electric power box",
+    "shapeName": "tr_budka"
+  },
+  {
+    "type": "FARP Ammo Dump Coating",
+    "displayName": "FARP Ammo Storage",
+    "shapeName": "SetkaKP"
+  },
+  {
+    "type": "FARP CP Blindage",
+    "displayName": "FARP Command Post",
+    "shapeName": "kp_ug"
+  },
+  {
+    "type": "FARP Fuel Depot",
+    "displayName": "FARP Fuel Depot",
+    "shapeName": "GSM Rus"
+  },
+  {
+    "type": "FARP Tent",
+    "displayName": "FARP Tent",
+    "shapeName": "PalatkaB"
+  },
+  {
+    "type": "Farm A",
+    "displayName": "Farm A",
+    "shapeName": "ferma_a"
+  },
+  {
+    "type": "Farm B",
+    "displayName": "Farm B",
+    "shapeName": "ferma_b"
+  },
+  {
+    "type": "Fuel tank",
+    "displayName": "Fuel tank",
+    "shapeName": "toplivo-bak"
+  },
+  {
+    "type": "Garage A",
+    "displayName": "Garage A",
+    "shapeName": "garage_a"
+  },
+  {
+    "type": "Garage B",
+    "displayName": "Garage B",
+    "shapeName": "garage_b"
+  },
+  {
+    "type": "Garage small A",
+    "displayName": "Garage small A",
+    "shapeName": "garagh-small-a"
+  },
+  {
+    "type": "Garage small B",
+    "displayName": "Garage small B",
+    "shapeName": "garagh-small-b"
+  },
+  {
+    "type": "GeneratorF",
+    "displayName": "GeneratorF",
+    "shapeName": "GeneratorF"
+  },
+  {
+    "type": "Hangar A",
+    "displayName": "Hangar A",
+    "shapeName": "angar_a"
+  },
+  {
+    "type": "Hangar B",
+    "displayName": "Hangar B",
+    "shapeName": "angar_b"
+  },
+  {
+    "type": "Landmine",
+    "displayName": "Landmine",
+    "shapeName": "landmine"
+  },
+  {
+    "type": "Military staff",
+    "displayName": "Military staff",
+    "shapeName": "aviashtab"
+  },
+  {
+    "type": "Oil derrick",
+    "displayName": "Oil derrick",
+    "shapeName": "neftevyshka"
+  },
+  {
+    "type": "Oil platform",
+    "displayName": "Oil platform",
+    "shapeName": "plavbaza"
+  },
+  {
+    "type": "Pump station",
+    "displayName": "Pump station",
+    "shapeName": "nasos"
+  },
+  {
+    "type": "Railway crossing A",
+    "displayName": "Railway crossing A",
+    "shapeName": "pereezd_big"
+  },
+  {
+    "type": "Railway crossing B",
+    "displayName": "Railway crossing B",
+    "shapeName": "pereezd_small"
+  },
+  {
+    "type": "Railway station",
+    "displayName": "Railway station",
+    "shapeName": "r_vok_sd"
+  },
+  {
+    "type": "Red_Flag",
+    "displayName": "Mark Flag Red",
+    "shapeName": "H-flag_R"
+  },
+  {
+    "type": "Repair workshop",
+    "displayName": "Repair workshop",
+    "shapeName": "tech"
+  },
+  {
+    "type": "Restaurant 1",
+    "displayName": "Restaurant 1",
+    "shapeName": "restoran1"
+  },
+  {
+    "type": "Shelter",
+    "displayName": "Shelter",
+    "shapeName": "ukrytie"
+  },
+  {
+    "type": "Shelter B",
+    "displayName": "Shelter B",
+    "shapeName": "ukrytie_b"
+  },
+  {
+    "type": "Shop",
+    "displayName": "Shop",
+    "shapeName": "magazin"
+  },
+  {
+    "type": "Small house 1A",
+    "displayName": "Small house 1A",
+    "shapeName": "domik1a"
+  },
+  {
+    "type": "Small house 1A area",
+    "displayName": "Small house 1A area",
+    "shapeName": "domik1a-all"
+  },
+  {
+    "type": "Small house 1B",
+    "displayName": "Small house 1B",
+    "shapeName": "domik1b"
+  },
+  {
+    "type": "Small house 1B area",
+    "displayName": "Small house 1B area",
+    "shapeName": "domik1b-all"
+  },
+  {
+    "type": "Small house 1C area",
+    "displayName": "Small house 1C area",
+    "shapeName": "dom2c-all"
+  },
+  {
+    "type": "Small house 2C",
+    "displayName": "Small house 2C",
+    "shapeName": "dom2c"
+  },
+  {
+    "type": "Small werehouse 1",
+    "displayName": "Small warehouse 1",
+    "shapeName": "s1"
+  },
+  {
+    "type": "Small werehouse 2",
+    "displayName": "Small warehouse 2",
+    "shapeName": "s2"
+  },
+  {
+    "type": "Small werehouse 3",
+    "displayName": "Small warehouse 3",
+    "shapeName": "s3"
+  },
+  {
+    "type": "Small werehouse 4",
+    "displayName": "Small warehouse 4",
+    "shapeName": "s4"
+  },
+  {
+    "type": "Subsidiary structure 1",
+    "displayName": "Subsidiary structure 1",
+    "shapeName": "hozdomik1"
+  },
+  {
+    "type": "Subsidiary structure 2",
+    "displayName": "Subsidiary structure 2",
+    "shapeName": "hozdomik2"
+  },
+  {
+    "type": "Subsidiary structure 3",
+    "displayName": "Subsidiary structure 3",
+    "shapeName": "hozdomik3"
+  },
+  {
+    "type": "Subsidiary structure A",
+    "displayName": "Subsidiary structure A",
+    "shapeName": "saray-a"
+  },
+  {
+    "type": "Subsidiary structure B",
+    "displayName": "Subsidiary structure B",
+    "shapeName": "saray-b"
+  },
+  {
+    "type": "Subsidiary structure C",
+    "displayName": "Subsidiary structure C",
+    "shapeName": "saray-c"
+  },
+  {
+    "type": "Subsidiary structure D",
+    "displayName": "Subsidiary structure D",
+    "shapeName": "saray-d"
+  },
+  {
+    "type": "Subsidiary structure E",
+    "displayName": "Subsidiary structure E",
+    "shapeName": "saray-e"
+  },
+  {
+    "type": "Subsidiary structure F",
+    "displayName": "Subsidiary structure F",
+    "shapeName": "saray-f"
+  },
+  {
+    "type": "Subsidiary structure G",
+    "displayName": "Subsidiary structure G",
+    "shapeName": "saray-g"
+  },
+  {
+    "type": "Supermarket A",
+    "displayName": "Supermarket A",
+    "shapeName": "uniwersam_a"
+  },
+  {
+    "type": "TV tower",
+    "displayName": "TV tower",
+    "shapeName": "tele_bash"
+  },
+  {
+    "type": "Tech combine",
+    "displayName": "Tech combine",
+    "shapeName": "kombinat"
+  },
+  {
+    "type": "Tech hangar A",
+    "displayName": "Tech hangar A",
+    "shapeName": "ceh_ang_a"
+  },
+  {
+    "type": "WC",
+    "displayName": "WC",
+    "shapeName": "WC"
+  },
+  {
+    "type": "Water tower A",
+    "displayName": "Water tower A",
+    "shapeName": "wodokachka_a"
+  },
+  {
+    "type": "White_Flag",
+    "displayName": "Mark Flag White",
+    "shapeName": "H-Flag_W"
+  },
+  {
+    "type": "White_Tyre",
+    "displayName": "Mark Tyre White",
+    "shapeName": "H-tyre_W"
+  },
+  {
+    "type": "Windsock",
+    "displayName": "Windsock",
+    "shapeName": "H-Windsock_RW"
+  },
+  {
+    "type": "Workshop A",
+    "displayName": "Workshop A",
+    "shapeName": "tec_a"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "type": "Type_3_80mm_AA",
+    "category": "Air Defence",
+    "paintSchemes": {},
+    "displayName": "AAA 80mm Type 3 Flak",
+    "module": "World War II PTO Units by Magnitude 3 LLC",
+    "shape": "Type_3_80mm_AA",
+    "detectionRange": 10000,
+    "threatRange": 6480
+  },
+  {
+    "type": "Type_88_75mm_AA",
+    "category": "Air Defence",
+    "paintSchemes": {},
+    "displayName": "AAA 75mm Type 88 Flak",
+    "module": "World War II PTO Units by Magnitude 3 LLC",
+    "shape": "Type_88_75mm_AA",
+    "detectionRange": 10000,
+    "threatRange": 7800
+  },
+  {
+    "type": "Type_89_I_Go",
+    "category": "Armor",
+    "paintSchemes": {},
+    "displayName": "Tk Type 89 I Go",
+    "module": "World War II PTO Units by Magnitude 3 LLC",
+    "shape": "Type_89_I_Go",
+    "detectionRange": 5000,
+    "threatRange": 3000
+  },
+  {
+    "type": "Type_94_25mm_AA_Truck",
+    "category": "Air Defence",
+    "paintSchemes": {},
+    "displayName": "AAA 25mm x 2 Type 94 Truck",
+    "module": "World War II PTO Units by Magnitude 3 LLC",
+    "shape": "Type_94_Truck_AA",
+    "detectionRange": 10000,
+    "threatRange": 3600
+  },
+  {
+    "type": "Type_94_Truck",
+    "category": "Unarmed",
+    "paintSchemes": {},
+    "displayName": "Truck Type 94",
+    "module": "World War II PTO Units by Magnitude 3 LLC",
+    "shape": "Type_94_Truck",
+    "detectionRange": 0,
+    "threatRange": 0
+  },
+  {
+    "type": "Type_96_25mm_AA",
+    "category": "Air Defence",
+    "paintSchemes": {},
+    "displayName": "AAA 25mm x 2 Type 96",
+    "module": "World War II PTO Units by Magnitude 3 LLC",
+    "shape": "Type_96_25mm_AA",
+    "detectionRange": 10000,
+    "threatRange": 3600
+  },
+  {
+    "type": "Type_98_Ke_Ni",
+    "category": "Armor",
+    "paintSchemes": {},
+    "displayName": "Tk Type 98 Ke Ni",
+    "module": "World War II PTO Units by Magnitude 3 LLC",
+    "shape": "Type_98_Ke_Ni",
+    "detectionRange": 5000,
+    "threatRange": 3000
+  },
+  {
+    "type": "Type_98_So_Da",
+    "category": "Unarmed",
+    "paintSchemes": {},
+    "displayName": "APC Type 98 So Da",
+    "module": "World War II PTO Units by Magnitude 3 LLC",
+    "shape": "Type_98_So_Da",
+    "detectionRange": 0,
+    "threatRange": 0
+  }
+]

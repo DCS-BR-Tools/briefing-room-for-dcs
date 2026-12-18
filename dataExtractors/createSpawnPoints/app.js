@@ -1,4 +1,5 @@
 const fs = require('fs');
+const zlib = require('zlib');
 const clustersKmeans = require("@turf/clusters-kmeans").default
 const { point, featureCollection } = require('@turf/helpers')
 
@@ -7,7 +8,7 @@ const unit = fs.readFileSync('./unit.lua', 'utf8')
 const pointLua = fs.readFileSync('./point.lua', 'utf8')
 
 const map = process.argv[2];
-const spawnPoints = JSON.parse(fs.readFileSync(`../../DatabaseJSON/TheaterSpawnPoints/${map}.json`, 'utf8'))
+const spawnPoints = JSON.parse(zlib.gunzipSync(fs.readFileSync(`../../DatabaseJSON/Theaters/${map}/SpawnPoints.json.gz`)).toString('utf8'))
 
 const spots = {
     "LandSmall": [],

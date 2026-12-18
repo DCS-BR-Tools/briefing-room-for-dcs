@@ -1,0 +1,37 @@
+[
+  {
+        "type": "ALBATROS",
+        "families": [
+            "ShipFrigate"
+        ],
+        "lowPolly": false,
+        "immovable": false,
+        "operators": {
+            "Russia": [1980, 2020],
+            "Ukraine": [2000, 2020],
+            "Georgia": [1980, 2020],
+            "USSR": [1980, 2020],
+            "Algeria": [1980, 2020],
+            "Cuba": [1980, 2020],
+            "UnitedNationsPeacekeepers": [1980, 2020]
+        }
+    },
+  {
+        "type": "CHAP_Project22160",
+        "families": ["ShipFrigate"],
+        "lowPolly": false,
+        "immovable": false,
+        "operators": {
+          "Russia": [2010, 2020]
+        }
+    },
+  {
+        "type": "CHAP_Project22160_TorM2KM",
+        "families": ["ShipFrigate"],
+        "lowPolly": false,
+        "immovable": false,
+        "operators": {
+          "Russia": [2010, 2020]
+        }
+    }
+]

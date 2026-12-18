@@ -1,0 +1,10 @@
+[
+  {
+        "type": "bhd_farp_large",
+        "families": [
+            "FOB"
+        ],
+        "lowPolly": false,
+        "immovable": false
+    }
+]

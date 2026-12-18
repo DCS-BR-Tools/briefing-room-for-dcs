@@ -1,0 +1,28 @@
+[
+  {
+    "type": "F4U-1D",
+    "families": ["PlaneAttack", "PlaneStrike", "PlaneSTOVL", "PlaneFighter"],
+    "lowPolly": false,
+    "playerControllable": true,
+    "operators": {
+      "USA": [1940, 1960],
+      "Argentina": [1940, 1960],
+      "France": [1940, 1960],
+      "Honduras": [1940, 1970],
+      "UK": [1940, 1950]
+    }
+  },
+  {
+    "type": "F4U-1D_CW",
+    "families": ["PlaneAttack", "PlaneStrike", "PlaneSTOVL", "PlaneFighter"],
+    "lowPolly": false,
+    "playerControllable": true,
+    "operators": {
+      "USA": [1940, 1960],
+      "Argentina": [1940, 1960],
+      "France": [1940, 1960],
+      "Honduras": [1940, 1970],
+      "UK": [1940, 1950]
+    }
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {
+        "type": "FARP_SINGLE_01",
+        "families": [
+            "FOB"
+        ],
+        "lowPolly": false,
+        "immovable": false
+    }
+]

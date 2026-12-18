@@ -1,0 +1,719 @@
+[
+  {
+    "type": "Allies_Director",
+    "families": ["VehicleStatic"],
+    "lowPolly": false,
+    "immovable": true,
+    "operators": {
+      "UK": [1940, 1940],
+      "UnitedNationsPeacekeepers": [1940, 1940]
+    }
+  },
+  {
+    "type": "CCKW_353",
+    "families": ["VehicleTransport", "VehicleSupply"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "USA": [1940, 1960],
+      "France": [1940, 1960],
+      "USAFAggressors": [1940, 1960],
+      "UnitedNationsPeacekeepers": [1940, 1960]
+    }
+  },
+  {
+    "type": "Centaur_IV",
+    "families": ["VehicleMBT"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "UK": [1940, 1940],
+      "Israel": [1940, 1950],
+      "Austria": [1940, 1950],
+      "Greece": [1940, 1950],
+      "NorthKorea": [1940, 1950],
+      "Poland": [1940, 1950],
+      "USSR": [1940, 1950],
+      "Portugal": [1940, 1950],
+      "UnitedNationsPeacekeepers": [1940, 1950],
+      "Russia": [1940, 1950]
+    }
+  },
+  {
+    "type": "Churchill_VII",
+    "families": ["VehicleMBT"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "UK": [1940, 1940]
+    }
+  },
+  {
+    "type": "Cromwell_IV",
+    "families": ["VehicleMBT"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "UK": [1940, 1940],
+      "Israel": [1940, 1950],
+      "Austria": [1940, 1950],
+      "Greece": [1940, 1950],
+      "NorthKorea": [1940, 1950],
+      "Poland": [1940, 1950],
+      "USSR": [1940, 1950],
+      "Portugal": [1940, 1950],
+      "UnitedNationsPeacekeepers": [1940, 1950],
+      "Russia": [1940, 1950]
+    }
+  },
+  {
+    "type": "DRG_Class_86",
+    "families": ["VehicleStatic"],
+    "lowPolly": false,
+    "immovable": true,
+    "operators": {
+      "Germany": [1940, 1940],
+      "Thirdreich": [1940, 1940],
+      "USAFAggressors": [1940, 1940],
+      "TheNetherlands": [1940, 1940],
+      "Austria": [1940, 1940],
+      "Poland": [1940, 1940],
+      "USSR": [1940, 1940],
+      "Russia": [1940, 1940],
+      "UnitedNationsPeacekeepers": [1940, 1940]
+    }
+  },
+  {
+    "type": "DR_50Ton_Flat_Wagon",
+    "families": ["VehicleStatic"],
+    "lowPolly": false,
+    "immovable": true,
+    "operators": {
+      "Germany": [1940, 1940],
+      "Thirdreich": [1940, 1940],
+      "USAFAggressors": [1940, 1940],
+      "TheNetherlands": [1940, 1940],
+      "Austria": [1940, 1940],
+      "Poland": [1940, 1940],
+      "USSR": [1940, 1940],
+      "Russia": [1940, 1940],
+      "UnitedNationsPeacekeepers": [1940, 1940]
+    }
+  },
+  {
+    "type": "Daimler_AC",
+    "families": ["VehicleTransport"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "UK": [1940, 1940],
+      "USAFAggressors": [1940, 1940],
+      "Canada": [1940, 1940],
+      "Belgium": [1940, 1940],
+      "Israel": [1940, 1940],
+      "Australia": [1940, 1940],
+      "India": [1940, 1940],
+      "Poland": [1940, 1940],
+      "Malaysia": [1940, 1940],
+      "Qatar": [1940, 1940],
+      "UnitedNationsPeacekeepers": [1940, 1940]
+    }
+  },
+  {
+    "type": "Elefant_SdKfz_184",
+    "families": ["VehicleMBT"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Germany": [1940, 1940],
+      "Thirdreich": [1940, 1940]
+    }
+  },
+  {
+    "type": "Flakscheinwerfer_37",
+    "families": ["VehicleAAAStatic"],
+    "lowPolly": false,
+    "immovable": true,
+    "operators": {
+      "Germany": [1940, 1940],
+      "Thirdreich": [1940, 1940]
+    }
+  },
+  {
+    "type": "FuMG-401",
+    "families": ["VehicleEWR"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Germany": [1940, 1940],
+      "Thirdreich": [1940, 1940]
+    }
+  },
+  {
+    "type": "FuSe-65",
+    "families": ["VehicleEWR"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Germany": [1940, 1940],
+      "Thirdreich": [1940, 1940]
+    }
+  },
+  {
+    "type": "German_covered_wagon_G10",
+    "families": ["VehicleStatic"],
+    "lowPolly": false,
+    "immovable": true,
+    "operators": {
+      "Germany": [1940, 1940],
+      "Thirdreich": [1940, 1940],
+      "TheNetherlands": [1940, 1940],
+      "Austria": [1940, 1940],
+      "Poland": [1940, 1940],
+      "Russia": [1940, 1940],
+      "USSR": [1940, 1940],
+      "UnitedNationsPeacekeepers": [1940, 1940]
+    }
+  },
+  {
+    "type": "German_tank_wagon",
+    "families": ["VehicleStatic"],
+    "lowPolly": false,
+    "immovable": true,
+    "operators": {
+      "Germany": [1940, 1940],
+      "Thirdreich": [1940, 1940],
+      "USAFAggressors": [1940, 1940],
+      "TheNetherlands": [1940, 1940],
+      "Austria": [1940, 1940],
+      "Poland": [1940, 1940],
+      "USSR": [1940, 1940],
+      "Russia": [1940, 1940],
+      "UnitedNationsPeacekeepers": [1940, 1940]
+    }
+  },
+  {
+    "type": "Horch_901_typ_40_kfz_21",
+    "families": ["VehicleTransport"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Germany": [1940, 1940],
+      "Thirdreich": [1940, 1940],
+      "USAFAggressors": [1940, 1940],
+      "UnitedNationsPeacekeepers": [1940, 1940]
+    }
+  },
+  {
+    "type": "JagdPz_IV",
+    "families": ["VehicleMBT"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Germany": [1940, 1940],
+      "Thirdreich": [1940, 1940]
+    }
+  },
+  {
+    "type": "Jagdpanther_G1",
+    "families": ["VehicleMBT"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Germany": [1940, 1940],
+      "Thirdreich": [1940, 1940]
+    }
+  },
+  {
+    "type": "KDO_Mod40",
+    "families": ["VehicleAAAStatic"],
+    "lowPolly": false,
+    "immovable": true,
+    "operators": {
+      "Germany": [1940, 1940],
+      "Thirdreich": [1940, 1940]
+    }
+  },
+  {
+    "type": "Kubelwagen_82",
+    "families": ["VehicleTransport"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Germany": [1940, 1940]
+    }
+  },
+  {
+    "type": "LeFH_18-40-105",
+    "families": ["VehicleArtillery"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Germany": [1940, 1940],
+      "Thirdreich": [1940, 1940]
+    }
+  },
+  {
+    "type": "M10_GMC",
+    "families": ["VehicleMBT"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "USA": [1940, 1940],
+      "UK": [1940, 1950],
+      "France": [1940, 1950],
+      "USAFAggressors": [1940, 1950],
+      "Israel": [1940, 1960],
+      "Egypt": [1940, 1950],
+      "USSR": [1940, 1950],
+      "UnitedNationsPeacekeepers": [1940, 1950],
+      "Russia": [1940, 1950]
+    }
+  },
+  {
+    "type": "M12_GMC",
+    "families": ["VehicleArtillery"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "USA": [1940, 1940],
+      "USAFAggressors": [1940, 1940],
+      "UnitedNationsPeacekeepers": [1940, 1940]
+    }
+  },
+  {
+    "type": "M1_37mm",
+    "families": ["VehicleAAAStatic"],
+    "lowPolly": false,
+    "immovable": true,
+    "operators": {
+      "USA": [1940, 1940],
+      "USAFAggressors": [1940, 1940],
+      "UnitedNationsPeacekeepers": [1940, 1940]
+    }
+  },
+  {
+    "type": "M2A1-105",
+    "families": ["VehicleArtillery"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Argentina": [1940, 2020],
+      "Australia": [1940, 2020],
+      "Austria": [1940, 2020],
+      "Bahrain": [1940, 2020],
+      "Belgium": [1940, 2020],
+      "Brazil": [1940, 2020],
+      "Canada": [1940, 2020],
+      "Chile": [1940, 2020],
+      "Croatia": [1940, 2020],
+      "Denmark": [1940, 2020],
+      "Ecuador": [1940, 2020],
+      "Ethiopia": [1940, 2020],
+      "France": [1940, 2020],
+      "Greece": [1940, 2020],
+      "Honduras": [1940, 2020],
+      "Indonesia": [1940, 2020],
+      "Iran": [1940, 2020],
+      "Iraq": [1940, 2020],
+      "Japan": [1940, 2020],
+      "Lebanon": [1940, 2020],
+      "Malaysia": [1940, 2020],
+      "Mexico": [1940, 2020],
+      "Morocco": [1940, 2020],
+      "TheNetherlands": [1940, 2020],
+      "Norway": [1940, 2020],
+      "Pakistan": [1940, 2020],
+      "Philippines": [1940, 2020],
+      "Peru": [1940, 2020],
+      "Portugal": [1940, 2020],
+      "SaudiArabia": [1940, 2020],
+      "SouthAfrica": [1940, 2020],
+      "Spain": [1940, 2020],
+      "Sudan": [1940, 2020],
+      "Switzerland": [1940, 2020],
+      "Thailand": [1940, 2020],
+      "Tunisia": [1940, 2020],
+      "Turkey": [1940, 2020],
+      "Ukraine": [2020, 2020],
+      "USA": [1940, 2020],
+      "Venezuela": [1940, 2020],
+      "Vietnam": [1940, 2020]
+    }
+  },
+  {
+    "type": "M30_CC",
+    "families": ["VehicleAPC"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "USA": [1940, 1940],
+      "USAFAggressors": [1940, 1940],
+      "UnitedNationsPeacekeepers": [1940, 1940]
+    }
+  },
+  {
+    "type": "M45_Quadmount",
+    "families": ["VehicleAAAStatic"],
+    "lowPolly": false,
+    "immovable": true,
+    "operators": {
+      "USA": [1940, 1940],
+      "UK": [1940, 1940],
+      "France": [1940, 1940],
+      "USAFAggressors": [1940, 1940],
+      "Canada": [1940, 1940],
+      "UnitedNationsPeacekeepers": [1940, 1940],
+      "Ecuador": [1940, 1940]
+    }
+  },
+  {
+    "type": "M4A4_Sherman_FF",
+    "families": ["VehicleMBT"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Argentina": [1940, 1960],
+      "Belgium": [1950, 1960],
+      "Canada": [1940, 1960],
+      "Italy": [1950, 1960],
+      "Lebanon": [1940, 2000],
+      "Poland": [1940, 1940],
+      "SouthAfrica": [1940, 1940],
+      "TheNetherlands": [1950, 1960],
+      "UK": [1940, 1950],
+      "USA": [1940, 1950]
+    }
+  },
+  {
+    "type": "M4_Tractor",
+    "families": ["VehicleTransport"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "USA": [1940, 1940],
+      "Turkey": [1940, 1940],
+      "UK": [1940, 1940],
+      "France": [1940, 1940],
+      "USAFAggressors": [1940, 1940],
+      "Canada": [1940, 1940],
+      "Spain": [1940, 1940],
+      "TheNetherlands": [1940, 1940],
+      "Belgium": [1940, 1940],
+      "Norway": [1940, 1940],
+      "Denmark": [1940, 1940],
+      "Italy": [1940, 1940],
+      "Austria": [1940, 1940],
+      "Croatia": [1940, 1940],
+      "Greece": [1940, 1940],
+      "SouthKorea": [1940, 1940],
+      "Portugal": [1940, 1940],
+      "UnitedNationsPeacekeepers": [1940, 1940]
+    }
+  },
+  {
+    "type": "M8_Greyhound",
+    "families": ["VehicleAPC"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "USA": [1940, 1960],
+      "USAFAggressors": [1940, 1980],
+      "Austria": [1950, 1970],
+      "Greece": [1950, 1970],
+      "UnitedNationsPeacekeepers": [1940, 1980],
+      "Peru": [1940, 1980],
+      "Belgium": [1960, 1970],
+      "Canada": [1940, 1970],
+      "France": [1940, 1960],
+      "UK": [1940, 1960]
+    }
+  },
+  {
+    "type": "Maschinensatz_33",
+    "families": ["VehicleAAAStatic"],
+    "lowPolly": false,
+    "immovable": true,
+    "operators": {
+      "Germany": [1940, 1940],
+      "Thirdreich": [1940, 1940]
+    }
+  },
+  {
+    "type": "Pak40",
+    "families": ["VehicleArtillery"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Germany": [1940, 1940],
+      "Thirdreich": [1940, 1940]
+    }
+  },
+  {
+    "type": "Pz_V_Panther_G",
+    "families": ["VehicleMBT"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Germany": [1940, 1940],
+      "Thirdreich": [1940, 1940]
+    }
+  },
+  {
+    "type": "QF_37_AA",
+    "families": ["VehicleAAAStatic"],
+    "lowPolly": false,
+    "immovable": true,
+    "operators": {
+      "UK": [1940, 1940],
+      "USAFAggressors": [1940, 1940],
+      "Canada": [1940, 1940],
+      "Belgium": [1940, 1940],
+      "Israel": [1940, 1940],
+      "Australia": [1940, 1940],
+      "India": [1940, 1940],
+      "Pakistan": [1940, 1940],
+      "Poland": [1940, 1940],
+      "UnitedNationsPeacekeepers": [1940, 1940]
+    }
+  },
+  {
+    "type": "SK_C_28_naval_gun",
+    "families": ["VehicleArtillery"],
+    "lowPolly": false,
+    "immovable": true,
+    "operators": {
+      "France": [1940, 1940],
+      "USAFAggressors": [1940, 1940],
+      "TheNetherlands": [1940, 1940],
+      "Belgium": [1940, 1940],
+      "Norway": [1940, 1940],
+      "Denmark": [1940, 1940],
+      "Finland": [1940, 1940],
+      "UnitedNationsPeacekeepers": [1940, 1940]
+    }
+  },
+  {
+    "type": "Sd_Kfz_2",
+    "families": ["VehicleTransport"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Germany": [1940, 1940],
+      "Thirdreich": [1940, 1940]
+    }
+  },
+  {
+    "type": "Sd_Kfz_234_2_Puma",
+    "families": ["VehicleAPC"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Germany": [1940, 1940],
+      "Thirdreich": [1940, 1940]
+    }
+  },
+  {
+    "type": "Sd_Kfz_7",
+    "families": ["VehicleTransport"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Germany": [1940, 1940],
+      "Thirdreich": [1940, 1940]
+    }
+  },
+  {
+    "type": "Stug_III",
+    "families": ["VehicleMBT"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "ItalianSocialRepublic": [1940, 1950],
+      "UnitedNationsPeacekeepers": [1940, 1950],
+      "Finland": [1940, 1940],
+      "Germany": [1940, 1940]
+    }
+  },
+  {
+    "type": "Stug_IV",
+    "families": ["VehicleMBT"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Germany": [1940, 1940],
+      "Thirdreich": [1940, 1940]
+    }
+  },
+  {
+    "type": "SturmPzIV",
+    "families": ["VehicleMBT"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Germany": [1940, 1940],
+      "Thirdreich": [1940, 1940]
+    }
+  },
+  {
+    "type": "Tetrarch",
+    "families": ["VehicleAPC"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "UK": [1940, 1960],
+      "USAFAggressors": [1940, 1960],
+      "Russia": [1940, 1960],
+      "USSR": [1940, 1960],
+      "UnitedNationsPeacekeepers": [1940, 1960]
+    }
+  },
+  {
+    "type": "Tiger_I",
+    "families": ["VehicleMBT"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Germany": [1940, 1940],
+      "Thirdreich": [1940, 1940]
+    }
+  },
+  {
+    "type": "Tiger_II_H",
+    "families": ["VehicleMBT"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Germany": [1940, 1940],
+      "Thirdreich": [1940, 1940]
+    }
+  },
+  {
+    "type": "Wespe124",
+    "families": ["VehicleArtillery"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Germany": [1940, 1940],
+      "Thirdreich": [1940, 1940]
+    }
+  },
+  {
+    "type": "Willys_MB",
+    "families": ["VehicleTransport"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "USA": [1940, 1940],
+      "UK": [1940, 1940],
+      "USAFAggressors": [1940, 1940],
+      "USSR": [1940, 1940],
+      "Russia": [1940, 1940],
+      "UnitedNationsPeacekeepers": [1940, 1940]
+    }
+  },
+  {
+    "type": "fire_control",
+    "families": ["VehicleStatic"],
+    "lowPolly": false,
+    "immovable": true,
+    "operators": {
+      "France": [1940, 1940],
+      "USAFAggressors": [1940, 1940],
+      "TheNetherlands": [1940, 1940],
+      "Belgium": [1940, 1940],
+      "Norway": [1940, 1940],
+      "Denmark": [1940, 1940],
+      "Finland": [1940, 1940],
+      "UnitedNationsPeacekeepers": [1940, 1940]
+    }
+  },
+  {
+    "type": "flak30",
+    "families": ["VehicleAAAStatic"],
+    "lowPolly": false,
+    "immovable": true,
+    "operators": {
+      "Germany": [1940, 1940],
+      "Thirdreich": [1940, 1940]
+    }
+  },
+  {
+    "type": "flak36",
+    "families": ["VehicleAAAStatic"],
+    "lowPolly": false,
+    "immovable": true,
+    "operators": {
+      "Germany": [1940, 1940],
+      "Thirdreich": [1940, 1940]
+    }
+  },
+  {
+    "type": "flak37",
+    "families": ["VehicleAAAStatic"],
+    "lowPolly": false,
+    "immovable": true,
+    "operators": {
+      "Germany": [1940, 1940],
+      "Thirdreich": [1940, 1940]
+    }
+  },
+  {
+    "type": "flak38",
+    "families": ["VehicleAAAStatic"],
+    "lowPolly": false,
+    "immovable": true,
+    "operators": {
+      "Germany": [1940, 1940],
+      "Thirdreich": [1940, 1940]
+    }
+  },
+  {
+    "type": "flak41",
+    "families": ["VehicleAAAStatic"],
+    "lowPolly": false,
+    "immovable": true,
+    "operators": {
+      "Germany": [1940, 1940],
+      "Thirdreich": [1940, 1940]
+    }
+  },
+  {
+    "type": "soldier_mauser98",
+    "families": ["Infantry"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Germany": [1940, 1940],
+      "Thirdreich": [1940, 1940]
+    }
+  },
+  {
+    "type": "soldier_wwii_br_01",
+    "families": ["Infantry"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "UK": [1940, 1940]
+    }
+  },
+  {
+    "type": "soldier_wwii_us",
+    "families": ["Infantry"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "USA": [1940, 1940]
+    }
+  },
+  {
+    "type": "v1_launcher",
+    "families": ["VehicleArtillery"],
+    "lowPolly": false,
+    "immovable": true,
+    "operators": {
+      "Germany": [1940, 1940],
+      "Thirdreich": [1940, 1940]
+    }
+  }
+]

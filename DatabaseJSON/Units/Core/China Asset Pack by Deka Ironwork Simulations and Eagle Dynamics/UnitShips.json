@@ -1,0 +1,105 @@
+[
+  {
+    "type": "Type_021_1",
+    "displayName": "Type 021-1 Missile Boat",
+    "categories": [
+      {
+        "name": "Armed Ship"
+      }
+    ],
+    "module": "China Asset Pack by Deka Ironwork Simulations and Eagle Dynamics",
+    "shape": "021",
+    "detectionRange": 30000,
+    "threatRange": 4000
+  },
+  {
+    "type": "Type_052B",
+    "displayName": "Type 052B Destroyer",
+    "categories": [
+      {
+        "name": "Armed Ship"
+      },
+      {
+        "name": "HelicopterCarrier"
+      }
+    ],
+    "module": "China Asset Pack by Deka Ironwork Simulations and Eagle Dynamics",
+    "shape": "052b",
+    "helicopterStorage": 1,
+    "planeStorage": 0,
+    "detectionRange": 100000,
+    "threatRange": 30000
+  },
+  {
+    "type": "Type_052C",
+    "displayName": "Type 052C Destroyer",
+    "categories": [
+      {
+        "name": "Armed Ship"
+      },
+      {
+        "name": "HelicopterCarrier"
+      }
+    ],
+    "module": "China Asset Pack by Deka Ironwork Simulations and Eagle Dynamics",
+    "shape": "052c",
+    "helicopterStorage": 1,
+    "planeStorage": 0,
+    "detectionRange": 260000,
+    "threatRange": 150000
+  },
+  {
+    "type": "Type_054A",
+    "displayName": "Type 054A Frigate",
+    "categories": [
+      {
+        "name": "Armed Ship"
+      },
+      {
+        "name": "HelicopterCarrier"
+      }
+    ],
+    "module": "China Asset Pack by Deka Ironwork Simulations and Eagle Dynamics",
+    "shape": "054a",
+    "helicopterStorage": 1,
+    "planeStorage": 0,
+    "detectionRange": 160000,
+    "threatRange": 45000
+  },
+  {
+    "type": "Type_071",
+    "displayName": "Type 071 Amphibious Transport Dock",
+    "categories": [
+      {
+        "name": "Armed Ship"
+      },
+      {
+        "name": "HelicopterCarrier"
+      },
+      {
+        "name": "AircraftCarrier"
+      },
+      {
+        "name": "AircraftCarrier With Tramplin"
+      }
+    ],
+    "module": "China Asset Pack by Deka Ironwork Simulations and Eagle Dynamics",
+    "shape": "071",
+    "helicopterStorage": 2,
+    "detectionRange": 300000,
+    "threatRange": 150000
+  },
+  {
+    "type": "Type_093",
+    "displayName": "Type 093 Attack Submarine",
+    "categories": [
+      {
+        "name": "Armed Ship"
+      }
+    ],
+    "module": "China Asset Pack by Deka Ironwork Simulations and Eagle Dynamics",
+    "shape": "093",
+    "detectionRange": 42000,
+    "threatRange": 42000
+  }
+]

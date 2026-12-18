@@ -1,0 +1,527 @@
+[
+  {
+    "type": ".Command Center",
+    "families": ["StaticStructureMilitary"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "Airshow_Cone",
+    "families": ["StaticDecorative"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "Airshow_Crowd",
+    "families": ["StaticStructureCivilian"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "Barracks 2",
+    "families": ["StaticStructureMilitary"],
+    "operational": [1940, 2020],
+    "lowPolly": true,
+    "immovable": false
+  },
+  {
+    "type": "Black_Tyre",
+    "families": ["StaticDecorative"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "Black_Tyre_RF",
+    "families": ["StaticDecorative"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "Black_Tyre_WF",
+    "families": ["StaticDecorative"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "Boiler-house A",
+    "families": ["StaticStructureProduction"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "Cafe",
+    "families": ["StaticStructureCivilian"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "Chemical tank A",
+    "families": ["StaticStructureProduction"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "Comms tower M",
+    "families": ["StaticStructureMilitary"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "Container brown",
+    "families": ["StaticStructureProduction"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "Container red 1",
+    "families": ["StaticStructureProduction"],
+    "operational": [1940, 2020],
+    "lowPolly": true,
+    "immovable": false
+  },
+  {
+    "type": "Container red 2",
+    "families": ["StaticStructureProduction"],
+    "operational": [1940, 2020],
+    "lowPolly": true,
+    "immovable": false
+  },
+  {
+    "type": "Container red 3",
+    "families": ["StaticStructureProduction"],
+    "operational": [1940, 2020],
+    "lowPolly": true,
+    "immovable": false
+  },
+  {
+    "type": "Container white",
+    "families": ["StaticStructureProduction"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "Electric power box",
+    "families": ["StaticStructureProduction"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "FARP Ammo Dump Coating",
+    "families": ["StaticStructureMilitary"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "FARP CP Blindage",
+    "families": ["StaticStructureMilitary"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "FARP Fuel Depot",
+    "families": ["StaticStructureMilitary"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "FARP Tent",
+    "families": ["StaticStructureMilitary"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "Farm A",
+    "families": ["StaticStructureCivilian"],
+    "operational": [1940, 2020],
+    "lowPolly": true,
+    "immovable": false
+  },
+  {
+    "type": "Farm B",
+    "families": ["StaticStructureCivilian"],
+    "operational": [1940, 2020],
+    "lowPolly": true,
+    "immovable": false
+  },
+  {
+    "type": "Fuel tank",
+    "families": ["StaticStructureProduction"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "Garage A",
+    "families": ["StaticStructureCivilian"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "Garage B",
+    "families": ["StaticStructureProduction"],
+    "operational": [1940, 2020],
+    "lowPolly": true,
+    "immovable": false
+  },
+  {
+    "type": "Garage small A",
+    "families": ["StaticStructureProduction"],
+    "operational": [1940, 2020],
+    "lowPolly": true,
+    "immovable": false
+  },
+  {
+    "type": "Garage small B",
+    "families": ["StaticStructureProduction"],
+    "operational": [1940, 2020],
+    "lowPolly": true,
+    "immovable": false
+  },
+  {
+    "type": "GeneratorF",
+    "families": ["StaticStructureMilitary"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "Hangar A",
+    "families": ["StaticStructureMilitary"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "Hangar B",
+    "families": ["StaticStructureMilitary"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "Landmine",
+    "families": ["StaticDecorative"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "Military staff",
+    "families": ["StaticStructureMilitary"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "Oil derrick",
+    "families": ["StaticStructureProduction"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "Oil platform",
+    "families": ["StaticStructureOffshore"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "Pump station",
+    "families": ["StaticStructureProduction"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "Railway crossing A",
+    "families": ["StaticDecorative"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "Railway crossing B",
+    "families": ["StaticDecorative"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "Railway station",
+    "families": ["StaticStructureProduction"],
+    "operational": [1940, 2020],
+    "lowPolly": true,
+    "immovable": false
+  },
+  {
+    "type": "Red_Flag",
+    "families": ["StaticDecorative"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "Repair workshop",
+    "families": ["StaticStructureProduction"],
+    "operational": [1940, 2020],
+    "lowPolly": true,
+    "immovable": false
+  },
+  {
+    "type": "Restaurant 1",
+    "families": ["StaticStructureCivilian"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "Shelter",
+    "families": ["StaticStructureMilitary"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "Shelter B",
+    "families": ["StaticStructureMilitary"],
+    "operational": [1940, 2020],
+    "lowPolly": true,
+    "immovable": false
+  },
+  {
+    "type": "Shop",
+    "families": ["StaticStructureCivilian"],
+    "operational": [1940, 2020],
+    "lowPolly": true,
+    "immovable": false
+  },
+  {
+    "type": "Small house 1A",
+    "families": ["StaticStructureCivilian"],
+    "operational": [1940, 2020],
+    "lowPolly": true,
+    "immovable": false
+  },
+  {
+    "type": "Small house 1A area",
+    "families": ["StaticStructureCivilian"],
+    "operational": [1940, 2020],
+    "lowPolly": true,
+    "immovable": false
+  },
+  {
+    "type": "Small house 1B",
+    "families": ["StaticStructureCivilian"],
+    "operational": [1940, 2020],
+    "lowPolly": true,
+    "immovable": false
+  },
+  {
+    "type": "Small house 1B area",
+    "families": ["StaticStructureCivilian"],
+    "operational": [1940, 2020],
+    "lowPolly": true,
+    "immovable": false
+  },
+  {
+    "type": "Small house 1C area",
+    "families": ["StaticStructureCivilian"],
+    "operational": [1940, 2020],
+    "lowPolly": true,
+    "immovable": false
+  },
+  {
+    "type": "Small house 2C",
+    "families": ["StaticStructureCivilian"],
+    "operational": [1940, 2020],
+    "lowPolly": true,
+    "immovable": false
+  },
+  {
+    "type": "Small werehouse 1",
+    "families": ["StaticStructureProduction"],
+    "operational": [1940, 2020],
+    "lowPolly": true,
+    "immovable": false
+  },
+  {
+    "type": "Small werehouse 2",
+    "families": ["StaticStructureProduction"],
+    "operational": [1940, 2020],
+    "lowPolly": true,
+    "immovable": false
+  },
+  {
+    "type": "Small werehouse 3",
+    "families": ["StaticStructureProduction"],
+    "operational": [1940, 2020],
+    "lowPolly": true,
+    "immovable": false
+  },
+  {
+    "type": "Small werehouse 4",
+    "families": ["StaticStructureProduction"],
+    "operational": [1940, 2020],
+    "lowPolly": true,
+    "immovable": false
+  },
+  {
+    "type": "Subsidiary structure 1",
+    "families": ["StaticStructureProduction"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "Subsidiary structure 2",
+    "families": ["StaticStructureProduction"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "Subsidiary structure 3",
+    "families": ["StaticStructureProduction"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "Subsidiary structure A",
+    "families": ["StaticStructureProduction"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "Subsidiary structure B",
+    "families": ["StaticStructureProduction"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "Subsidiary structure C",
+    "families": ["StaticStructureProduction"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "Subsidiary structure D",
+    "families": ["StaticStructureProduction"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "Subsidiary structure E",
+    "families": ["StaticStructureProduction"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "Subsidiary structure F",
+    "families": ["StaticStructureProduction"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "Subsidiary structure G",
+    "families": ["StaticStructureProduction"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "Supermarket A",
+    "families": ["StaticStructureCivilian"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "TV tower",
+    "families": ["StaticStructureMilitary"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "Tech combine",
+    "families": ["StaticStructureProduction"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "Tech hangar A",
+    "families": ["StaticStructureProduction"],
+    "operational": [1940, 2020],
+    "lowPolly": true,
+    "immovable": false
+  },
+  {
+    "type": "WC",
+    "families": ["StaticDecorative"],
+    "operational": [1940, 2020],
+    "lowPolly": true,
+    "immovable": false
+  },
+  {
+    "type": "Water tower A",
+    "families": ["StaticStructureCivilian"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "White_Flag",
+    "families": ["StaticDecorative"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "White_Tyre",
+    "families": ["StaticDecorative"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "Windsock",
+    "families": ["StaticDecorative"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "Workshop A",
+    "families": ["StaticStructureProduction"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  }
+]

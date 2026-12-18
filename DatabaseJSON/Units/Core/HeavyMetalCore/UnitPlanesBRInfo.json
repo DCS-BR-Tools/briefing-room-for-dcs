@@ -1,0 +1,52 @@
+[
+  {
+    "type": "B-1B",
+    "families": ["PlaneBomber"],
+    "lowPolly": false,
+    "playerControllable": false,
+    "operators": {
+      "USA": [1980, 2020],
+      "USAFAggressors": [1980, 2020],
+      "UnitedNationsPeacekeepers": [1980, 2020]
+    }
+  },
+  {
+    "type": "B-52H",
+    "families": ["PlaneBomber"],
+    "lowPolly": false,
+    "playerControllable": false,
+    "operators": {
+      "USA": [1950, 2020],
+      "USAFAggressors": [1950, 2020],
+      "UnitedNationsPeacekeepers": [1950, 2020]
+    }
+  },
+  {
+    "type": "S-3B",
+    "families": [
+      "PlaneCATOBAR",
+      "PlaneTransport",
+      "PlaneStrike",
+      "PlaneAttack",
+      "PlaneBomber"
+    ],
+    "lowPolly": false,
+    "playerControllable": false,
+    "operators": {
+      "USA": [1960, 2020],
+      "USAFAggressors": [1960, 2020],
+      "UnitedNationsPeacekeepers": [1960, 2020]
+    }
+  },
+  {
+    "type": "S-3B Tanker",
+    "families": ["PlaneTankerBasket", "PlaneCATOBAR"],
+    "lowPolly": false,
+    "playerControllable": false,
+    "operators": {
+      "USA": [1960, 2020],
+      "USAFAggressors": [1960, 2020],
+      "UnitedNationsPeacekeepers": [1960, 2020]
+    }
+  }
+]

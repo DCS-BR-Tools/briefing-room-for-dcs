@@ -231,7 +231,6 @@ Minimal CLI that calls `IBriefingRoom.GenerateMission` / `GenerateCampaign` and 
 | `Names.ini` | Unit/waypoint name pools |
 | `Wind.ini` | Wind speed tables |
 | `Coalitions/` | Per-coalition unit lists and defaults |
-| `Theaters/` | Theater metadata (spawn zones, airbases…) |
 | `ObjectiveTargets/` | Target type definitions |
 | `ObjectiveTasks/` | Task type definitions |
 | `MissionFeatures/` | Mission-wide feature scripts |
@@ -244,22 +243,13 @@ Minimal CLI that calls `IBriefingRoom.GenerateMission` / `GenerateCampaign` and 
 
 | File | Content |
 |------|---------|
-| `UnitPlanes.json` | Fixed-wing aircraft definitions |
-| `UnitHelicopters.json` | Rotary-wing definitions |
-| `UnitShips.json` | Naval unit definitions |
-| `UnitCars.json` | Ground vehicle definitions |
-| `UnitFortifications.json` | Static fortification definitions |
-| `UnitCargo.json` | Cargo unit definitions |
-| `UnitHeliports.json` | Heliport definitions |
-| `UnitWarehouses.json` | Warehouse definitions |
-| `TheatersAirbases.json` | Airbase coordinates per theater |
-| `TheaterSpawnPoints/` | Per-theater spawn point grids |
-| `TheaterTerrainBounds/` | Theater boundary polygons |
-| `TheaterTemplateLocations/` | Named strategic locations per theater |
+| `Units/Core/<module>/Unit*.json` | Core unit definitions, grouped by the existing DCS module value; `BaseGame` contains units without one |
+| `Units/Core/<module>/Unit*BRInfo.json` | Manually maintained BriefingRoom metadata for each core unit dataset |
+| `Units/Mods/<mod>/Unit*.json` | Community mod unit definitions and their accompanying `BRInfo` files |
+| `Theaters/<theater>/` | Theater metadata, airbases, terrain bounds, spawn points, optional template locations and situations |
 | `Templates.json` | Built-in mission templates |
 | `Layouts.json` | Mission layout presets |
 | `WeaponsByDate.json` | Weapon availability by decade |
-| `Situations/` | Pre-defined tactical situation data |
 
 ---
 

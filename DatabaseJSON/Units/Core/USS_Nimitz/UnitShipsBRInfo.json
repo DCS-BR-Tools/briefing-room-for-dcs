@@ -1,0 +1,85 @@
+[
+  {
+        "type": "CVN_71",
+        "families": [
+            "ShipCarrierCATOBAR",
+            "ShipCarrierSTOVL"
+        ],
+        "lowPolly": false,
+        "immovable": false,
+        "operators": {
+            "USA": [1980, 2020],
+            "USAFAggressors": [1980, 2020],
+            "UnitedNationsPeacekeepers": [1980, 2020]
+        }
+    },
+  {
+        "type": "CVN_72",
+        "families": [
+            "ShipCarrierCATOBAR",
+            "ShipCarrierSTOVL"
+        ],
+        "lowPolly": false,
+        "immovable": false,
+        "operators": {
+            "USA": [1990, 2020],
+            "USAFAggressors": [1990, 2020],
+            "UnitedNationsPeacekeepers": [1990, 2020]
+        }
+    },
+  {
+        "type": "CVN_73",
+        "families": [
+            "ShipCarrierCATOBAR",
+            "ShipCarrierSTOVL"
+        ],
+        "lowPolly": false,
+        "immovable": false,
+        "operators": {
+            "USA": [1990, 2020],
+            "USAFAggressors": [1990, 2020],
+            "UnitedNationsPeacekeepers": [1990, 2020]
+        }
+    },
+  {
+        "type": "CVN_75",
+        "families": [
+            "ShipCarrierCATOBAR",
+            "ShipCarrierSTOVL"
+        ],
+        "lowPolly": false,
+        "immovable": false,
+        "operators": {
+            "USA": [2000, 2020],
+            "USAFAggressors": [2000, 2020],
+            "UnitedNationsPeacekeepers": [2000, 2020]
+        }
+    },
+  {
+        "type": "Stennis",
+        "families": [
+            "ShipCarrierCATOBAR",
+            "ShipCarrierSTOVL"
+        ],
+        "lowPolly": false,
+        "immovable": false,
+        "operators": {
+            "USA": [1990, 2020],
+            "USAFAggressors": [1990, 2020],
+            "UnitedNationsPeacekeepers": [1990, 2020]
+        }
+    },
+  {
+        "type": "USS_Arleigh_Burke_IIa",
+        "families": [
+            "ShipCruiser",
+            "ShipCarrierSTOVL"
+        ],
+        "lowPolly": false,
+        "immovable": false,
+        "operators": {
+            "USA": [1980, 2020],
+            "UnitedNationsPeacekeepers": [1980, 2020]
+        }
+    }
+]

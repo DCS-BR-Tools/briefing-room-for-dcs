@@ -46,7 +46,7 @@ npm start Caucasus
 ```
 
 This will:
-1. Read spawn point data from `../../DatabaseJSON/TheaterSpawnPoints/Caucasus.json.gz`
+1. Read spawn point data from `../../DatabaseJSON/Theaters/Caucasus/SpawnPoints.json.gz`
 2. Process and cluster the spawn points
 3. Generate a mission file at `./out/mission.lua`
 
@@ -61,7 +61,7 @@ The application reads three template files:
 
 It also reads spawn point data from the theater-specific JSON file located at:
 ```
-../../DatabaseJSON/TheaterSpawnPoints/<theater-name>.json
+../../DatabaseJSON/Theaters/<theater-name>/SpawnPoints.json.gz
 ```
 
 ### 2. Spawn Point Classification
@@ -155,7 +155,7 @@ When you open the generated mission in DCS Mission Editor, you'll see:
 ## Troubleshooting
 
 **Error: Cannot find spawn point file**
-- Ensure the theater name is spelled correctly and matches a file in `DatabaseJSON/TheaterSpawnPoints/`
+- Ensure the theater name matches a folder in `DatabaseJSON/Theaters/`
 - Theater names are case-sensitive
 
 **Mission won't load in DCS**

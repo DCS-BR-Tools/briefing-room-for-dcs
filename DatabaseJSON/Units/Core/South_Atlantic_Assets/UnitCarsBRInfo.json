@@ -1,0 +1,47 @@
+[
+  {
+    "type": "L118_Unit",
+    "families": ["VehicleArtillery"],
+    "lowPolly": false,
+    "immovable": true,
+    "operators": {
+      "Bahrain": [1970, 2020],
+      "Oman": [1970, 2020],
+      "Portugal": [1970, 2020],
+      "Spain": [1970, 2020],
+      "Thailand": [1970, 2020],
+      "UK": [1970, 2020],
+      "UnitedArabEmirates": [1970, 2020],
+      "UnitedNationsPeacekeepers": [1970, 2020],
+      "Australia": [1970, 2020],
+      "TheNetherlands": [1970, 2020],
+      "SouthKorea": [1970, 2020],
+      "Brazil": [1970, 2020],
+      "Morocco": [1970, 2020],
+      "USA": [1970, 2020],
+      "Ukraine": [1970, 2020]
+    }
+  },
+  {
+    "type": "LARC-V",
+    "families": ["VehicleTransport"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Argentina": [1960, 2020],
+      "Australia": [1960, 2020],
+      "Germany": [1960, 2020],
+      "Portugal": [1960, 2020],
+      "USA": [1960, 2020]
+    }
+  },
+  {
+    "type": "tacr2a",
+    "families": ["VehicleTransport"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "UK": [1960, 2020]
+    }
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "type": "Su-25",
+    "families": ["PlaneAttack", "PlaneStrike"],
+    "lowPolly": false,
+    "operators": {
+      "Russia": [
+        1980,
+        2020
+      ],
+      "Ukraine": [
+        1980,
+        2020
+      ],
+      "USAFAggressors": [
+        1980,
+        2020
+      ],
+      "Georgia": [
+        1980,
+        2020
+      ],
+      "Abkhazia": [
+        1980,
+        2020
+      ],
+      "Belarus": [
+        1980,
+        2020
+      ],
+      "Bulgaria": [
+        1980,
+        2020
+      ],
+      "CzechRepublic": [
+        1990,
+        2000
+      ],
+      "Iran": [
+        1990,
+        2020
+      ],
+      "Iraq": [
+        1980,
+        2020
+      ],
+      "Kazakhstan": [
+        1980,
+        2020
+      ],
+      "NorthKorea": [
+        1980,
+        2020
+      ],
+      "Slovakia": [
+        1990,
+        2000
+      ],
+      "Sudan": [
+        2010,
+        2020
+      ],
+      "USSR": [
+        1980,
+        2020
+      ],
+      "Algeria": [
+        1980,
+        2020
+      ],
+      "UnitedNationsPeacekeepers": [
+        1980,
+        2020
+      ],
+      "Peru": [
+        1980,
+        2020
+      ],
+      "Ethiopia": [
+        1980,
+        2020
+      ]
+    },
+    "playerControllable": false
+  }
+]

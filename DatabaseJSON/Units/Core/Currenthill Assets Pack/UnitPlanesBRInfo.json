@@ -1,0 +1,14 @@
+[
+  {
+    "type": "Tu-95MS",
+    "families": ["PlaneBomber"],
+    "lowPolly": false,
+    "playerControllable": false,
+    "operators": {
+      "Russia": [1950, 2020],
+      "Ukraine": [1950, 2000],
+      "USSR": [1950, 2020],
+      "UnitedNationsPeacekeepers": [1950, 2020]
+    }
+  }
+]

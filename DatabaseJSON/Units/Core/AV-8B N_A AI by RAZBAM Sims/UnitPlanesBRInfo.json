@@ -1,0 +1,53 @@
+[
+  {
+    "type": "AV8BNA",
+    "families": ["PlaneAttack", "PlaneSTOVL", "PlaneFighter", "PlaneSEAD"],
+    "lowPolly": false,
+    "playerControllable": true,
+    "operators": {
+      "USA": [1980, 2020],
+      "UK": [1990, 2010],
+      "Spain": [1980, 2020],
+      "Italy": [1990, 2020],
+      "India": [1990, 2020]
+    }
+  },
+  {
+    "type": "KC130",
+    "families": ["PlaneTankerBasket"],
+    "lowPolly": false,
+    "playerControllable": false,
+    "operators": {
+      "USA": [1960, 2020],
+      "France": [2020, 2020],
+      "Canada": [1960, 2020],
+      "Spain": [1970, 2020],
+      "Israel": [1970, 2020],
+      "Italy": [2000, 2020],
+      "Japan": [2010, 2020],
+      "SaudiArabia": [1970, 2020],
+      "Sweden": [1970, 2020],
+      "Morocco": [1980, 2020],
+      "Malaysia": [1970, 2020],
+      "Libya": [1970, 2020],
+      "Indonesia": [1980, 2020],
+      "Brazil": [1980, 2020],
+      "Kuwait": [2010, 2020],
+      "Argentina": [1980, 2020],
+      "Peru": [1960, 2020],
+      "Chile": [2010, 2020]
+    }
+  },
+  {
+    "type": "KC135MPRS",
+    "families": ["PlaneTankerBasket"],
+    "lowPolly": false,
+    "playerControllable": false,
+    "operators": {
+      "USA": [1950, 2020],
+      "Turkey": [1990, 2020],
+      "France": [1960, 2020],
+      "Chile": [2010, 2020]
+    }
+  }
+]

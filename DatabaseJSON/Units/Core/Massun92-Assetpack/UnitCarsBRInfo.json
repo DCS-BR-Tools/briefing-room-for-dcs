@@ -1,0 +1,47 @@
+[
+  {
+    "type": "B600_drivable",
+    "families": ["VehicleAirfield"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "ALL": [1950, 2020]
+    }
+  },
+  {
+    "type": "MJ-1_drivable",
+    "families": ["VehicleAirfield"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "USA": [1950, 2020]
+    }
+  },
+  {
+    "type": "P20_drivable",
+    "families": ["VehicleAirfield"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "USA": [1980, 2020]
+    }
+  },
+  {
+    "type": "TugHarlan_drivable",
+    "families": ["VehicleAirfield"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "ALL": [1950, 2020]
+    }
+  },
+  {
+    "type": "r11_volvo_drivable",
+    "families": ["VehicleTransport"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "USA": [1990, 2020]
+    }
+  }
+]

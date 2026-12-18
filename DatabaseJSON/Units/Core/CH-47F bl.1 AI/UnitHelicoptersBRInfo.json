@@ -1,0 +1,34 @@
+[
+  {
+        "type": "CH-47Fbl1",
+        "families": [
+            "HelicopterTransport"
+        ],
+        "lowPolly": false,
+        "playerControllable": true,
+        "operators": {
+            "USA": [1980, 2020],
+            "Turkey": [2010, 2020],
+            "UK": [1980, 2020],
+            "USAFAggressors": [1980, 2020],
+            "Canada": [1980, 2020],
+            "Spain": [1980, 2020],
+            "TheNetherlands": [2000, 2020],
+            "Italy": [1980, 2020],
+            "Australia": [1990, 2020],
+            "Egypt": [1980, 2020],
+            "Greece": [1980, 2020],
+            "Iran": [1980, 2020],
+            "Japan": [1990, 2020],
+            "SaudiArabia": [2010, 2020],
+            "Thailand": [1990, 2020],
+            "Morocco": [1990, 2020],
+            "UnitedArabEmirates": [2000, 2020],
+            "UnitedNationsPeacekeepers": [1980, 2020],
+            "Argentina": [1980, 2000],
+            "Austria": [2010, 2020],
+            "India": [1980, 2020],
+            "SouthKorea": [1990, 2020]
+        }
+    }
+]

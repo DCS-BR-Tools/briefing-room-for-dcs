@@ -1,0 +1,27 @@
+[
+  {
+    "type": "Hawk",
+    "families": ["VehicleSAMMedium"],
+    "lowPolly": false,
+    "playerControllable": false,
+    "operators": {
+      "USA": [1960, 1990],
+      "UK": [1960, 1990],
+      "Canada": [1960, 1990],
+      "Australia": [1960, 1990],
+      "Switzerland": [1960, 1990],
+      "Finland": [1960, 1990],
+      "India": [1960, 1990],
+      "SaudiArabia": [1960, 1990],
+      "SouthKorea": [1960, 1990],
+      "Malaysia": [1960, 1990],
+      "Jordan": [1960, 1990],
+      "Indonesia": [1960, 1990],
+      "Bahrain": [1960, 1990],
+      "Kuwait": [1960, 1990],
+      "Oman": [1960, 1990],
+      "UnitedArabEmirates": [1960, 1990],
+      "SouthAfrica": [1960, 1990]
+    }
+  }
+]

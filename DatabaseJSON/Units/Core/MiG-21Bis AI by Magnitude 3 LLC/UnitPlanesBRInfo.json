@@ -1,0 +1,34 @@
+[
+  {
+    "type": "MiG-21Bis",
+    "families": ["PlaneFighter", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": true,
+    "operators": {
+      "Israel": [1980, 1990],
+      "Bulgaria": [1980, 2010],
+      "Croatia": [1990, 2020],
+      "Finland": [1970, 2000],
+      "Hungary": [1970, 2000],
+      "India": [1970, 2000],
+      "Iran": [1970, 1990],
+      "Iraq": [1980, 1990],
+      "NorthKorea": [2000, 2020],
+      "Poland": [1980, 2000],
+      "Serbia": [2000, 2020],
+      "Syria": [1980, 2020],
+      "Vietnam": [1980, 2020],
+      "Libya": [1980, 2020],
+      "Ethiopia": [1980, 2020],
+      "Yugoslavia": [1970, 1990],
+      "USSR": [1990, 2020],
+      "Algeria": [1980, 2000],
+      "Cuba": [1980, 2020],
+      "GDR": [1970, 1990],
+      "Egypt": [1990, 2020],
+      "Russia": [1970, 1990],
+      "Ukraine": [1990, 2000],
+      "Afghanistan": [1980, 2020]
+    }
+  }
+]

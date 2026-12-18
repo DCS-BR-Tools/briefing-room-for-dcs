@@ -1,0 +1,74 @@
+[
+  {
+    "type": "Type_3_80mm_AA",
+    "families": ["VehicleAAAStatic"],
+    "lowPolly": false,
+    "immovable": true,
+    "operators": {
+      "Japan": [1940, 1950]
+    }
+  },
+  {
+    "type": "Type_88_75mm_AA",
+    "families": ["VehicleAAAStatic"],
+    "lowPolly": false,
+    "immovable": true,
+    "operators": {
+      "Japan": [1940, 1950]
+    }
+  },
+  {
+    "type": "Type_89_I_Go",
+    "families": ["VehicleMBT"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Japan": [1940, 1950]
+    }
+  },
+  {
+    "type": "Type_94_25mm_AA_Truck",
+    "families": ["VehicleAAA"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Japan": [1940, 1950]
+    }
+  },
+  {
+    "type": "Type_94_Truck",
+    "families": ["VehicleTransport"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Japan": [1940, 1950]
+    }
+  },
+  {
+    "type": "Type_96_25mm_AA",
+    "families": ["VehicleAAAStatic"],
+    "lowPolly": false,
+    "immovable": true,
+    "operators": {
+      "Japan": [1940, 1950]
+    }
+  },
+  {
+    "type": "Type_98_Ke_Ni",
+    "families": ["VehicleMBT"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Japan": [1940, 1950]
+    }
+  },
+  {
+    "type": "Type_98_So_Da",
+    "families": ["VehicleAPC"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Japan": [1940, 1950]
+    }
+  }
+]

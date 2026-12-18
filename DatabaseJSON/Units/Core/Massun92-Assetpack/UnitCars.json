@@ -1,0 +1,5208 @@
+[
+  {
+    "type": "B600_drivable",
+    "category": "Unarmed",
+    "paintSchemes": {
+      "0": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "1": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "2": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "3": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "4": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "5": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "6": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "7": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "8": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "9": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "10": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "11": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "12": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "13": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "15": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "16": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "17": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "18": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "19": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "20": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "21": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "22": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "23": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "24": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "25": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "26": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "27": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "28": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "29": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "30": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "31": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "32": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "33": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "34": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "35": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "36": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "37": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "38": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "39": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "40": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "41": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "42": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "43": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "44": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "45": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "46": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "47": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "48": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "49": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "50": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "51": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "52": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "53": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "54": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "55": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "56": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "57": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "58": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "59": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "60": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "61": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "62": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "63": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "64": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "65": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "66": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "67": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "68": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "69": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "70": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "71": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "72": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "73": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "74": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "75": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "76": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "77": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "78": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "79": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "80": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "81": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "82": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "83": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "84": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "85": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "86": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "87": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "88": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "89": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "90": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "91": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ],
+      "92": [
+        [
+          "civil version",
+          "civil version"
+        ]
+      ]
+    },
+    "displayName": "M92 B600 drivable",
+    "module": "Massun92-Assetpack",
+    "shape": "M92_B600_drivable",
+    "detectionRange": 0,
+    "threatRange": 0
+  },
+  {
+    "type": "MJ-1_drivable",
+    "category": "Unarmed",
+    "paintSchemes": {
+      "0": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "1": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "2": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "3": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "4": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "5": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "6": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "7": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "8": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "9": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "10": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "11": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "12": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "13": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "15": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "16": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "17": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "18": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "19": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "20": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "21": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "22": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "23": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "24": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "25": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "26": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "27": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "28": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "29": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "30": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "31": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "32": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "33": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "34": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "35": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "36": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "37": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "38": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "39": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "40": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "41": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "42": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "43": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "44": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "45": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "46": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "47": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "48": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "49": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "50": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "51": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "52": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "53": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "54": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "55": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "56": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "57": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "58": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "59": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "60": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "61": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "62": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "63": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "64": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "65": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "66": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "67": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "68": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "69": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "70": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "71": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "72": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "73": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "74": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "75": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "76": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "77": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "78": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "79": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "80": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "81": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "82": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "83": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "84": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "85": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "86": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "87": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "88": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "89": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "90": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "91": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ],
+      "92": [
+        [
+          "option 2",
+          "option 2"
+        ],
+        [
+          "option 3",
+          "option 3"
+        ],
+        [
+          "option 4",
+          "option 4"
+        ],
+        [
+          "option 5",
+          "option 5"
+        ]
+      ]
+    },
+    "displayName": "M92 MJ-1 drivable",
+    "module": "Massun92-Assetpack",
+    "shape": "M92_MJ-1_drivable",
+    "detectionRange": 0,
+    "threatRange": 0
+  },
+  {
+    "type": "P20_drivable",
+    "category": "Unarmed",
+    "paintSchemes": {
+      "0": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "1": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "2": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "3": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "4": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "5": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "6": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "7": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "8": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "9": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "10": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "11": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "12": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "13": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "15": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "16": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "17": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "18": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "19": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "20": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "21": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "22": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "23": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "24": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "25": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "26": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "27": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "28": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "29": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "30": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "31": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "32": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "33": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "34": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "35": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "36": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "37": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "38": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "39": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "40": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "41": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "42": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "43": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "44": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "45": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "46": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "47": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "48": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "49": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "50": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "51": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "52": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "53": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "54": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "55": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "56": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "57": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "58": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "59": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "60": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "61": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "62": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "63": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "64": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "65": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "66": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "67": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "68": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "69": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "70": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "71": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "72": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "73": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "74": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "75": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "76": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "77": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "78": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "79": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "80": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "81": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "82": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "83": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "84": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "85": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "86": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "87": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "88": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "89": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "90": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "91": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ],
+      "92": [
+        [
+          "fire dept",
+          "fire dept"
+        ],
+        [
+          "police",
+          "police"
+        ],
+        [
+          "post service",
+          "post service"
+        ],
+        [
+          "swat",
+          "swat"
+        ],
+        [
+          "the mig killers",
+          "the mig killers"
+        ]
+      ]
+    },
+    "displayName": "M92 P20 drivable",
+    "module": "Massun92-Assetpack",
+    "shape": "M92_P20_drivable",
+    "detectionRange": 0,
+    "threatRange": 0
+  },
+  {
+    "type": "TugHarlan_drivable",
+    "category": "Unarmed",
+    "paintSchemes": {
+      "0": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "1": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "2": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "3": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "4": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "5": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "6": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "7": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "8": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "9": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "10": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "11": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "12": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "13": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "15": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "16": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "17": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "18": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "19": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "20": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "21": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "22": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "23": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "24": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "25": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "26": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "27": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "28": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "29": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "30": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "31": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "32": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "33": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "34": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "35": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "36": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "37": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "38": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "39": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "40": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "41": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "42": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "43": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "44": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "45": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "46": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "47": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "48": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "49": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "50": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "51": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "52": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "53": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "54": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "55": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "56": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "57": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "58": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "59": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "60": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "61": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "62": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "63": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "64": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "65": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "66": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "67": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "68": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "69": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "70": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "71": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "72": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "73": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "74": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "75": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "76": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "77": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "78": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "79": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "80": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "81": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "82": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "83": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "84": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "85": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "86": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "87": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "88": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "89": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "90": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "91": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ],
+      "92": [
+        [
+          "green",
+          "green"
+        ],
+        [
+          "white",
+          "white"
+        ]
+      ]
+    },
+    "displayName": "M92 Tug Harlan drivable",
+    "module": "Massun92-Assetpack",
+    "shape": "M92_TugHarlan_drivable",
+    "detectionRange": 0,
+    "threatRange": 0
+  },
+  {
+    "type": "r11_volvo_drivable",
+    "category": "Unarmed",
+    "paintSchemes": {},
+    "displayName": "M92 R11 Volvo drivable",
+    "module": "Massun92-Assetpack",
+    "shape": "M92_r11_volvo_drivable",
+    "detectionRange": 0,
+    "threatRange": 0
+  }
+]

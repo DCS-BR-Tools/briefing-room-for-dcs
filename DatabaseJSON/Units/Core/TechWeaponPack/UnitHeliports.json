@@ -1,0 +1,16 @@
+[
+  {
+    "type": "Gas platform",
+    "numParking": 1,
+    "displayName": "Gas platform",
+    "module": "TechWeaponPack",
+    "shapeName": "gas_platform"
+  },
+  {
+    "type": "Oil rig",
+    "numParking": 1,
+    "displayName": "Oil rig",
+    "module": "TechWeaponPack",
+    "shapeName": "oil_platform"
+  }
+]

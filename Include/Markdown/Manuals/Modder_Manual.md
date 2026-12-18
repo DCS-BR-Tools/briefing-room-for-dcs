@@ -22,7 +22,7 @@ If you only want to generate missions, please read the User's manual.
     1. [Database/ObjectiveTargetBehaviors directory](#databaseobjectivetargetbehaviors-directory)
     1. [Database/ObjectiveTasks directory](#databaseobjectivetasks-directory)
     1. [Database/ObjectivePresets directory](#databaseobjectivepresets-directory)
-    1. [Database/Theaters directory](#databasetheaters-directory)
+    1. [DatabaseJSON/Theaters directory](#databasejsontheaters-directory)
     1. [Database/WeatherPresets directory](#databaseweatherpresets-directory))
     1. [Database/DCSMods directory](#databasedcsmods-directory)
 1. [Include directory](#include-directory)
@@ -192,8 +192,9 @@ Pre Made Objectives for Quick Builder
 * TargetsBehaviors (Objective Target Behaviours)
 * Tasks (Objective Task)
 
-### Database/Theaters directory
-Map Configuration covers
+### DatabaseJSON/Theaters directory
+Each theater has a folder containing `Theater.ini`, airbases, terrain bounds,
+spawn points and situations. Map configuration covers
 * Map DCS config
 * Local Daylight
 * Temps

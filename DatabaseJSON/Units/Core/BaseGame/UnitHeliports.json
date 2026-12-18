@@ -1,0 +1,14 @@
+[
+  {
+    "type": "FARP",
+    "numParking": 4,
+    "displayName": "FARP",
+    "shapeName": "FARPS"
+  },
+  {
+    "type": "SINGLE_HELIPAD",
+    "numParking": 1,
+    "displayName": "Helipad Single",
+    "shapeName": "FARP"
+  }
+]

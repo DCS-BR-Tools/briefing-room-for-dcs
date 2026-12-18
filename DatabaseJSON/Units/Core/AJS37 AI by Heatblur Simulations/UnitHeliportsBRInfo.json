@@ -1,0 +1,10 @@
+[
+  {
+        "type": "Invisible FARP",
+        "families": [
+            "FOB"
+        ],
+        "lowPolly": true,
+        "immovable": false
+    }
+]

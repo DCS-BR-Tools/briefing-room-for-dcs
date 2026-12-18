@@ -1,0 +1,281 @@
+[
+  {
+    "type": "Mirage-F1AD",
+    "families": ["PlaneFighter", "PlaneAttack", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": false,
+    "operators": {
+      "Libya": [1980, 2020]
+    }
+  },
+  {
+    "type": "Mirage-F1AZ",
+    "families": ["PlaneFighter", "PlaneAttack", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": false,
+    "operators": {
+      "SouthAfrica": [1980, 2020]
+    }
+  },
+  {
+    "type": "Mirage-F1B",
+    "families": ["PlaneFighter", "PlaneAttack", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": false,
+    "operators": {
+      "USAFAggressors": [1980, 2020],
+      "UnitedNationsPeacekeepers": [1980, 2020],
+      "France": [1980, 2020]
+    }
+  },
+  {
+    "type": "Mirage-F1BD",
+    "families": ["PlaneFighter", "PlaneAttack", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": false,
+    "operators": {
+      "USAFAggressors": [1980, 2020],
+      "UnitedNationsPeacekeepers": [1980, 2020],
+      "Libya": [1980, 2020]
+    }
+  },
+  {
+    "type": "Mirage-F1BE",
+    "families": ["PlaneFighter", "PlaneAttack", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": true,
+    "operators": {
+      "USAFAggressors": [1980, 2020],
+      "UnitedNationsPeacekeepers": [1980, 2020],
+      "Spain": [1980, 2020]
+    }
+  },
+  {
+    "type": "Mirage-F1BQ",
+    "families": ["PlaneFighter", "PlaneAttack", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": false,
+    "operators": {
+      "USAFAggressors": [1980, 2020],
+      "UnitedNationsPeacekeepers": [1980, 2020],
+      "Iran": [1980, 2020],
+      "Iraq": [1980, 2020]
+    }
+  },
+  {
+    "type": "Mirage-F1C",
+    "families": ["PlaneFighter", "PlaneAttack", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": false,
+    "operators": {
+      "France": [1980, 2020],
+      "USAFAggressors": [1980, 2020],
+      "UnitedNationsPeacekeepers": [1980, 2020],
+      "Ecuador": [1980, 2020]
+    }
+  },
+  {
+    "type": "Mirage-F1C-200",
+    "families": ["PlaneFighter", "PlaneAttack", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": false,
+    "operators": {
+      "USAFAggressors": [1980, 2020],
+      "UnitedNationsPeacekeepers": [1980, 2020],
+      "France": [1980, 2020]
+    }
+  },
+  {
+    "type": "Mirage-F1CE",
+    "families": ["PlaneFighter", "PlaneAttack", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": true,
+    "operators": {
+      "Ecuador": [1980, 2020],
+      "France": [1980, 2020],
+      "Spain": [1980, 2020],
+      "Iran": [1980, 2020],
+      "Iraq": [1980, 2020],
+      "Jordan": [1980, 2020],
+      "Kuwait": [1980, 2020],
+      "Libya": [1980, 2020],
+      "USAFAggressors": [1980, 2020]
+    }
+  },
+  {
+    "type": "Mirage-F1CG",
+    "families": ["PlaneFighter", "PlaneAttack", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": false,
+    "operators": {
+      "USAFAggressors": [1980, 2020],
+      "UnitedNationsPeacekeepers": [1980, 2020],
+      "Argentina": [1980, 2020]
+    }
+  },
+  {
+    "type": "Mirage-F1CH",
+    "families": ["PlaneFighter", "PlaneAttack", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": false,
+    "operators": {
+      "USAFAggressors": [1980, 2020],
+      "UnitedNationsPeacekeepers": [1980, 2020],
+      "Morocco": [1980, 2020]
+    }
+  },
+  {
+    "type": "Mirage-F1CJ",
+    "families": ["PlaneFighter", "PlaneAttack", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": false,
+    "operators": {
+      "USAFAggressors": [1980, 2020],
+      "UnitedNationsPeacekeepers": [1980, 2020],
+      "Jordan": [1980, 2020]
+    }
+  },
+  {
+    "type": "Mirage-F1CK",
+    "families": ["PlaneFighter", "PlaneAttack", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": false,
+    "operators": {
+      "USAFAggressors": [1980, 2020],
+      "UnitedNationsPeacekeepers": [1980, 2020],
+      "Kuwait": [1980, 2020]
+    }
+  },
+  {
+    "type": "Mirage-F1CR",
+    "families": ["PlaneFighter", "PlaneAttack", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": false,
+    "operators": {
+      "USAFAggressors": [1980, 2020],
+      "UnitedNationsPeacekeepers": [1980, 2020],
+      "France": [1980, 2020]
+    }
+  },
+  {
+    "type": "Mirage-F1CT",
+    "families": ["PlaneFighter", "PlaneAttack", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": false,
+    "operators": {
+      "USAFAggressors": [1980, 2020],
+      "UnitedNationsPeacekeepers": [1980, 2020],
+      "France": [1980, 2020]
+    }
+  },
+  {
+    "type": "Mirage-F1CZ",
+    "families": ["PlaneFighter", "PlaneAttack", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": false,
+    "operators": {
+      "USAFAggressors": [1980, 2020],
+      "UnitedNationsPeacekeepers": [1980, 2020],
+      "SouthAfrica": [1980, 2020]
+    }
+  },
+  {
+    "type": "Mirage-F1DDA",
+    "families": ["PlaneFighter", "PlaneAttack", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": false,
+    "operators": {
+      "USAFAggressors": [1980, 2020],
+      "UnitedNationsPeacekeepers": [1980, 2020],
+      "Qatar": [1980, 2020],
+      "Jordan": [1980, 2020]
+    }
+  },
+  {
+    "type": "Mirage-F1ED",
+    "families": ["PlaneFighter", "PlaneAttack", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": false,
+    "operators": {
+      "USAFAggressors": [1980, 2020],
+      "UnitedNationsPeacekeepers": [1980, 2020],
+      "Libya": [1980, 2020]
+    }
+  },
+  {
+    "type": "Mirage-F1EDA",
+    "families": ["PlaneFighter", "PlaneAttack", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": false,
+    "operators": {
+      "USAFAggressors": [1980, 2020],
+      "UnitedNationsPeacekeepers": [1980, 2020],
+      "Qatar": [1980, 2020]
+    }
+  },
+  {
+    "type": "Mirage-F1EE",
+    "families": ["PlaneFighter", "PlaneAttack", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": true,
+    "operators": {
+      "Spain": [1980, 2020]
+    }
+  },
+  {
+    "type": "Mirage-F1EH",
+    "families": ["PlaneFighter", "PlaneAttack", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": false,
+    "operators": {
+      "USAFAggressors": [1980, 2020],
+      "UnitedNationsPeacekeepers": [1980, 2020],
+      "Morocco": [1980, 2020]
+    }
+  },
+  {
+    "type": "Mirage-F1EQ",
+    "families": ["PlaneFighter", "PlaneAttack", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": false,
+    "operators": {
+      "USAFAggressors": [1980, 2020],
+      "UnitedNationsPeacekeepers": [1980, 2020],
+      "Iraq": [1980, 2020],
+      "Iran": [1980, 2020]
+    }
+  },
+  {
+    "type": "Mirage-F1JA",
+    "families": ["PlaneFighter", "PlaneAttack", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": false,
+    "operators": {
+      "USAFAggressors": [1980, 2020],
+      "UnitedNationsPeacekeepers": [1980, 2020],
+      "France": [1980, 2020]
+    }
+  },
+  {
+    "type": "Mirage-F1M-CE",
+    "families": ["PlaneFighter", "PlaneAttack", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": false,
+    "operators": {
+      "USAFAggressors": [1980, 2020],
+      "UnitedNationsPeacekeepers": [1980, 2020],
+      "Spain": [1980, 2020]
+    }
+  },
+  {
+    "type": "Mirage-F1M-EE",
+    "families": ["PlaneFighter", "PlaneAttack", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": false,
+    "operators": {
+      "USAFAggressors": [1980, 2020],
+      "UnitedNationsPeacekeepers": [1980, 2020],
+      "Spain": [1980, 2020]
+    }
+  }
+]

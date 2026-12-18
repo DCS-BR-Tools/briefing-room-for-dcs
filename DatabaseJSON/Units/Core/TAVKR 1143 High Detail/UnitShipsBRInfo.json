@@ -1,0 +1,15 @@
+[
+  {
+        "type": "CV_1143_5",
+        "families": [
+            "ShipCarrierSTOBAR",
+            "ShipCarrierSTOVL"
+        ],
+        "lowPolly": false,
+        "immovable": false,
+        "operators": {
+            "USAFAggressors": [1990, 2020],
+            "UnitedNationsPeacekeepers": [1990, 2020]
+        }
+    }
+]

@@ -1,0 +1,9 @@
+[
+  {
+    "type": "FARP_SINGLE_01",
+    "numParking": 1,
+    "displayName": "PAD Single",
+    "module": "South_Atlantic_Assets",
+    "shapeName": "FARP_SINGLE_01"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "type": "Forrestal",
+    "displayName": "CV-59 Forrestal",
+    "categories": [
+      {
+        "name": "AircraftCarrier"
+      },
+      {
+        "name": "AircraftCarrier With Catapult"
+      },
+      {
+        "name": "Armed Ship"
+      },
+      {
+        "name": "AircraftCarrier With Arresting Gear"
+      }
+    ],
+    "module": "F-14B AI by Heatblur Simulations",
+    "shape": "CV-59-Forrestal_LOD0",
+    "helicopterStorage": 6,
+    "planeStorage": 72,
+    "detectionRange": 50000,
+    "threatRange": 25000
+  }
+]

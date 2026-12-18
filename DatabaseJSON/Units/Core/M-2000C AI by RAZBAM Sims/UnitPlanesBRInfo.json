@@ -1,0 +1,19 @@
+[
+  {
+    "type": "M-2000C",
+    "families": ["PlaneFighter", "PlaneAttack", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": true,
+    "operators": {
+      "France": [1980, 2020],
+      "Egypt": [1980, 2020],
+      "Greece": [1990, 2020],
+      "India": [1980, 2020],
+      "Brazil": [2000, 2010],
+      "Qatar": [1980, 2020],
+      "UnitedArabEmirates": [1990, 2020],
+      "Lebanon": [1980, 2020],
+      "Peru": [1980, 2020]
+    }
+  }
+]

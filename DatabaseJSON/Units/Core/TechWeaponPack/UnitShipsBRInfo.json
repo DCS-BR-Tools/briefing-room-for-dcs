@@ -1,0 +1,60 @@
+[
+  {
+        "type": "BDK-775",
+        "families": [
+            "ShipFrigate"
+        ],
+        "lowPolly": false,
+        "immovable": false,
+        "operators": {
+            "Russia": [1970, 2020],
+            "Ukraine": [1970, 2020],
+            "Yemen": [1970, 2020],
+            "USSR": [1970, 2020],
+            "UnitedNationsPeacekeepers": [1970, 2020]
+        }
+    },
+  {
+        "type": "HandyWind",
+        "families": [
+            "ShipTransport",
+            "ShipCarrierSTOVL"
+        ],
+        "lowPolly": false,
+        "immovable": false,
+        "operators": {
+            "ALL": [1970, 2020]
+        }
+    },
+  {
+        "type": "La_Combattante_II",
+        "families": [
+            "ShipFrigate"
+        ],
+        "lowPolly": false,
+        "immovable": false,
+        "operators": {
+            "Germany": [1970, 2020],
+            "Georgia": [1970, 2020],
+            "Greece": [1970, 2020],
+            "Iran": [1970, 2020],
+            "Malaysia": [1970, 2020],
+            "Indonesia": [1970, 2020],
+            "Chile": [1970, 2020],
+            "UnitedNationsPeacekeepers": [1970, 2020],
+            "Libya": [1970, 2020]
+        }
+    },
+  {
+        "type": "Seawise_Giant",
+        "families": [
+            "ShipTransport",
+            "ShipCarrierSTOVL"
+        ],
+        "lowPolly": false,
+        "immovable": false,
+        "operators": {
+            "ALL": [1980, 2020]
+        }
+    }
+]

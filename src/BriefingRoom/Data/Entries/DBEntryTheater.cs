@@ -53,6 +53,7 @@ namespace BriefingRoom4DCS.Data
        
         internal DBEntryTheaterTemplateLocation[] TemplateLocations { get; private set; }
         internal MinMaxI[] Temperature { get; private set; }
+        private string theaterDataDirectory;
 
 
         protected override bool OnLoad(string iniFilePath)
@@ -60,6 +61,12 @@ namespace BriefingRoom4DCS.Data
             int i;
 
             var ini = new INIFile(iniFilePath);
+            var iniDirectory = Path.GetDirectoryName(Path.GetFullPath(iniFilePath));
+            var theaterRoot = Path.GetFullPath(Path.Combine(BRPaths.DATABASEJSON, "Theaters"));
+            var pathComparison = OperatingSystem.IsWindows() ? StringComparison.OrdinalIgnoreCase : StringComparison.Ordinal;
+            theaterDataDirectory = string.Equals(Path.GetDirectoryName(iniDirectory), theaterRoot, pathComparison)
+                ? iniDirectory
+                : null;
 
             // [Theater] section
             DCSID = ini.GetValue<string>("Theater", "DCSID");
@@ -81,7 +88,9 @@ namespace BriefingRoom4DCS.Data
                 DayTime[i] = dayTimeValue ?? DEFAULT_DAYTIME;
             }
             // Water Coordinates
-            var boundsJsonFilePath = Path.Combine(BRPaths.DATABASEJSON, "TheaterTerrainBounds", $"{DCSID}.json");
+            var boundsJsonFilePath = theaterDataDirectory != null
+                ? Path.Combine(theaterDataDirectory, "TerrainBounds.json")
+                : Path.Combine(BRPaths.DATABASEJSON, "TheaterTerrainBounds", $"{DCSID}.json");
             if (!File.Exists(boundsJsonFilePath))
                 throw new BriefingRoomRawException($"{DCSID} Missing Terrain Data. File not found: {boundsJsonFilePath}");
 
@@ -89,7 +98,9 @@ namespace BriefingRoom4DCS.Data
             WaterCoordinates = terrainData.waters.Select(x => x.Select(y => new Coordinates(y)).ToList()).ToList();
             WaterExclusionCoordinates = terrainData.landMasses.Select(x => x.Select(y => new Coordinates(y)).ToList()).ToList();
 
-            var templateLocationFilePath = Path.Combine(BRPaths.DATABASEJSON, "TheaterTemplateLocations", $"{DCSID}.json");
+            var templateLocationFilePath = theaterDataDirectory != null
+                ? Path.Combine(theaterDataDirectory, "TemplateLocations.json")
+                : Path.Combine(BRPaths.DATABASEJSON, "TheaterTemplateLocations", $"{DCSID}.json");
             if (File.Exists(templateLocationFilePath))
             {
                 TemplateLocations = JsonConvert.DeserializeObject<List<TheaterTemplateLocation>>(File.ReadAllText(templateLocationFilePath)).Select(x =>
@@ -124,7 +135,9 @@ namespace BriefingRoom4DCS.Data
         {
 
             if (_SpawnPoints != null) return _SpawnPoints;
-            var spawnPointsJsonFilePath = Path.Combine(BRPaths.DATABASEJSON, "TheaterSpawnPoints", $"{DCSID}.json.gz");
+            var spawnPointsJsonFilePath = theaterDataDirectory != null
+                ? Path.Combine(theaterDataDirectory, "SpawnPoints.json.gz")
+                : Path.Combine(BRPaths.DATABASEJSON, "TheaterSpawnPoints", $"{DCSID}.json.gz");
             if (!File.Exists(spawnPointsJsonFilePath))
                 throw new BriefingRoomRawException($"{DCSID} Missing SpawnPoint JSON Data. File not found: {spawnPointsJsonFilePath}");
 
@@ -137,7 +150,9 @@ namespace BriefingRoom4DCS.Data
             ).ToArray();
             BriefingRoom.PrintToLog($"{DCSID} loaded {_SpawnPoints.Length} Generated spawn points");
 
-            var spawnPointsManualJsonFilePath = Path.Combine(BRPaths.DATABASEJSON, "TheaterSpawnPoints", $"{DCSID}_Manual.json.gz");
+            var spawnPointsManualJsonFilePath = theaterDataDirectory != null
+                ? Path.Combine(theaterDataDirectory, "SpawnPoints_Manual.json.gz")
+                : Path.Combine(BRPaths.DATABASEJSON, "TheaterSpawnPoints", $"{DCSID}_Manual.json.gz");
             if (File.Exists(spawnPointsManualJsonFilePath))
             {
                 var generatedSpawnPoints = ReadSpawnPointsFromFile(spawnPointsManualJsonFilePath).Select(x =>

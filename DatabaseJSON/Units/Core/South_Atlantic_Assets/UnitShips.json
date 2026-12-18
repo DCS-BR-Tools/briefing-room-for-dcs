@@ -1,0 +1,196 @@
+[
+  {
+    "type": "CastleClass_01",
+    "displayName": "Castle Class",
+    "categories": [
+      {
+        "name": "Armed Ship"
+      },
+      {
+        "name": "HelicopterCarrier"
+      }
+    ],
+    "module": "South_Atlantic_Assets",
+    "shape": "CastleClass_01",
+    "helicopterStorage": 2,
+    "planeStorage": 0,
+    "detectionRange": 25000,
+    "threatRange": 3000
+  },
+  {
+    "type": "HarborTug",
+    "displayName": "Harbor Tug",
+    "module": "South_Atlantic_Assets",
+    "shape": "HarborTug",
+    "detectionRange": 0,
+    "threatRange": 0
+  },
+  {
+    "type": "Ship_Tilde_Supply",
+    "displayName": "Supply Ship MV Tilde",
+    "categories": [
+      {
+        "name": "HelicopterCarrier"
+      }
+    ],
+    "module": "South_Atlantic_Assets",
+    "shape": "Ship_Tilde_Supply",
+    "helicopterStorage": 1,
+    "detectionRange": 0,
+    "threatRange": 0
+  },
+  {
+    "type": "ara_vdm",
+    "displayName": "ARA Veinticinco de Mayo",
+    "categories": [
+      {
+        "name": "AircraftCarrier"
+      },
+      {
+        "name": "AircraftCarrier With Catapult"
+      },
+      {
+        "name": "Armed Ship"
+      },
+      {
+        "name": "AircraftCarrier With Arresting Gear"
+      }
+    ],
+    "module": "South_Atlantic_Assets",
+    "shape": "ara_vdm",
+    "helicopterStorage": 6,
+    "planeStorage": 15,
+    "detectionRange": 18000,
+    "threatRange": 5000
+  },
+  {
+    "type": "atconveyor",
+    "displayName": "SS Atlantic Conveyor",
+    "categories": [
+      {
+        "name": "AircraftCarrier"
+      },
+      {
+        "name": "Armed Ship"
+      }
+    ],
+    "module": "South_Atlantic_Assets",
+    "shape": "atconveyor",
+    "helicopterStorage": 1,
+    "planeStorage": 6,
+    "detectionRange": 100000,
+    "threatRange": 74000
+  },
+  {
+    "type": "hms_invincible",
+    "displayName": "HMS Invincible (R05)",
+    "categories": [
+      {
+        "name": "AircraftCarrier"
+      },
+      {
+        "name": "AircraftCarrier With Tramplin"
+      },
+      {
+        "name": "Armed Ship"
+      }
+    ],
+    "module": "South_Atlantic_Assets",
+    "shape": "hms_invincible",
+    "helicopterStorage": 6,
+    "planeStorage": 7,
+    "detectionRange": 100000,
+    "threatRange": 74000
+  },
+  {
+    "type": "leander-gun-achilles",
+    "displayName": "HMS Achilles (F12)",
+    "categories": [
+      {
+        "name": "Armed Ship"
+      },
+      {
+        "name": "HelicopterCarrier"
+      }
+    ],
+    "module": "South_Atlantic_Assets",
+    "shape": "leander-gun-achilles",
+    "helicopterStorage": 1,
+    "detectionRange": 180000,
+    "threatRange": 8000
+  },
+  {
+    "type": "leander-gun-andromeda",
+    "displayName": "HMS Andromeda (F57)",
+    "categories": [
+      {
+        "name": "Armed Ship"
+      },
+      {
+        "name": "HelicopterCarrier"
+      }
+    ],
+    "module": "South_Atlantic_Assets",
+    "shape": "leander-gun-andromeda",
+    "helicopterStorage": 1,
+    "detectionRange": 180000,
+    "threatRange": 140000
+  },
+  {
+    "type": "leander-gun-ariadne",
+    "displayName": "HMS Ariadne (F72)",
+    "categories": [
+      {
+        "name": "Armed Ship"
+      },
+      {
+        "name": "HelicopterCarrier"
+      }
+    ],
+    "module": "South_Atlantic_Assets",
+    "shape": "leander-gun-ariadne",
+    "helicopterStorage": 1,
+    "detectionRange": 150000,
+    "threatRange": 100000
+  },
+  {
+    "type": "leander-gun-condell",
+    "displayName": "CNS Almirante Condell (PFG-06)",
+    "categories": [
+      {
+        "name": "Armed Ship"
+      },
+      {
+        "name": "HelicopterCarrier"
+      }
+    ],
+    "module": "South_Atlantic_Assets",
+    "shape": "leander-gun-condell",
+    "helicopterStorage": 1,
+    "detectionRange": 150000,
+    "threatRange": 100000
+  },
+  {
+    "type": "leander-gun-lynch",
+    "displayName": "CNS Almirante Lynch (PFG-07)",
+    "categories": [
+      {
+        "name": "Armed Ship"
+      },
+      {
+        "name": "HelicopterCarrier"
+      }
+    ],
+    "module": "South_Atlantic_Assets",
+    "shape": "leander-gun-lynch",
+    "helicopterStorage": 1,
+    "detectionRange": 180000,
+    "threatRange": 140000
+  },
+  {
+    "type": "santafe",
+    "displayName": "ARA Santa Fe S-21",
+    "module": "South_Atlantic_Assets",
+    "shape": "santafe"
+  }
+]

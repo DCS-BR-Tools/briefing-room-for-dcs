@@ -1,0 +1,67 @@
+[
+  {
+    "type": "Higgins_boat",
+    "displayName": "Boat LCVP Higgins",
+    "categories": [
+      {
+        "name": "Armed Ship"
+      }
+    ],
+    "module": "WWII Armour and Technics",
+    "shape": "Higgins_boat",
+    "detectionRange": 3000,
+    "threatRange": 1000
+  },
+  {
+    "type": "LST_Mk2",
+    "displayName": "LST Mk.II",
+    "categories": [
+      {
+        "name": "Armed Ship"
+      }
+    ],
+    "module": "WWII Armour and Technics",
+    "shape": "LST_Mk2",
+    "detectionRange": 0,
+    "threatRange": 4000
+  },
+  {
+    "type": "Schnellboot_type_S130",
+    "displayName": "Boat Schnellboot type S130",
+    "categories": [
+      {
+        "name": "Armed Ship"
+      }
+    ],
+    "module": "WWII Armour and Technics",
+    "shape": "Schnellboot_type_S130",
+    "detectionRange": 10000,
+    "threatRange": 4000
+  },
+  {
+    "type": "USS_Samuel_Chase",
+    "displayName": "LS Samuel Chase",
+    "categories": [
+      {
+        "name": "Armed Ship"
+      }
+    ],
+    "module": "WWII Armour and Technics",
+    "shape": "uss_samuel_chase",
+    "detectionRange": 0,
+    "threatRange": 15000
+  },
+  {
+    "type": "Uboat_VIIC",
+    "displayName": "U-boat VIIC U-flak",
+    "categories": [
+      {
+        "name": "Armed Ship"
+      }
+    ],
+    "module": "WWII Armour and Technics",
+    "shape": "Uboat_typeVIIC",
+    "detectionRange": 20000,
+    "threatRange": 4000
+  }
+]

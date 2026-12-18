@@ -82,7 +82,7 @@ namespace BriefingRoom4DCS.Data
             throw new NotImplementedException();
         }
 
-        internal static Dictionary<string, DBEntry> LoadJSON(IDatabase database, string filepath, DatabaseLanguage LangDB)
+        internal static Dictionary<string, DBEntry> LoadJSON(IDatabase database, string filepath, DatabaseLanguage LangDB, LocalAircraftFiles localFiles = null)
         {
             var itemMap = new Dictionary<string, DBEntry>(StringComparer.InvariantCulture);
             var data = new List<Aircraft>();
@@ -99,7 +99,7 @@ namespace BriefingRoom4DCS.Data
             var supportData = JsonConvert.DeserializeObject<List<BRInfo>>(File.ReadAllText(supportDataPath))
                 .ToDictionaryWithDuplicateWarnings(x => x.type, x => x, supportDataPath);
             Dictionary<string, Tuple<int, Decade>> missingCSLIDcount = new Dictionary<string, Tuple<int, Decade>>(StringComparer.InvariantCulture);
-            var localFiles = new LocalAircraftFiles(database.DCSSaveGamePath);
+            localFiles ??= new LocalAircraftFiles(database.DCSSaveGamePath);
             foreach (var aircraft in data)
             {
                 var id = aircraft.type;

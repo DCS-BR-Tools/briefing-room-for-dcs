@@ -1,0 +1,30 @@
+[
+  {
+        "type": "CHAP_TigerUHT",
+        "families": [
+            "HelicopterAttack"
+        ],
+        "lowPolly": false,
+        "playerControllable": false,
+        "operators": {
+            "Australia": [1990, 2020],
+            "France": [1990, 2020],
+            "Germany": [1990, 2020],
+            "Spain": [1990, 2020]
+        }
+    },
+  {
+        "type": "Mi-28N",
+        "families": [
+            "HelicopterAttack"
+        ],
+        "lowPolly": false,
+        "playerControllable": false,
+        "operators": {
+            "Russia": [2000, 2020],
+            "Iraq": [2010, 2020],
+            "Algeria": [2000, 2020],
+            "UnitedNationsPeacekeepers": [2000, 2020]
+        }
+    }
+]

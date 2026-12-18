@@ -1,0 +1,26 @@
+[
+  {
+    "type": "CV_1143_5",
+    "displayName": "CV 1143.5 Admiral Kuznetsov(2017)",
+    "categories": [
+      {
+        "name": "AircraftCarrier"
+      },
+      {
+        "name": "AircraftCarrier With Tramplin"
+      },
+      {
+        "name": "Armed Ship"
+      },
+      {
+        "name": "AircraftCarrier With Arresting Gear"
+      }
+    ],
+    "module": "TAVKR 1143 High Detail",
+    "shape": "CV_1143_5",
+    "helicopterStorage": 12,
+    "planeStorage": 24,
+    "detectionRange": 25000,
+    "threatRange": 12000
+  }
+]

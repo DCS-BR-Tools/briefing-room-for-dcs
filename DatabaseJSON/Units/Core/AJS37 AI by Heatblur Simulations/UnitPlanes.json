@@ -1,0 +1,7644 @@
+[
+  {
+    "type": "AJS37",
+    "callsigns": {
+      "0": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "2": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "3": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "4": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "5": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "6": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "7": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "8": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "9": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "10": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "11": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "12": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "13": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "15": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "16": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "20": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "21": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "22": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "23": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "25": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "26": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "28": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "29": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "30": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "31": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "32": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "33": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "34": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "35": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "36": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "37": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "38": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "39": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "40": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "41": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "42": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "43": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "44": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "45": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "46": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "47": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "48": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "49": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "50": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "51": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "52": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "53": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "54": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "55": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "56": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "57": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "58": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "59": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "60": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "61": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "62": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "63": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "64": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "65": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "66": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "69": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "70": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "71": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "72": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "73": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "74": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "75": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "76": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "77": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "78": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "79": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "80": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "81": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "82": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "83": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "84": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "85": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "86": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "87": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "88": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "89": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "90": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "91": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "92": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ]
+    },
+    "height": 5.81,
+    "length": 16.3,
+    "paintSchemes": {
+      "0": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "1": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "2": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "3": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "4": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "5": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "6": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "7": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "8": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "9": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "10": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "11": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "12": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "13": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "15": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "16": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "17": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "18": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "19": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "20": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "21": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "22": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "23": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "24": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "25": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "26": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "27": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "28": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "29": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "30": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "31": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "32": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "33": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "34": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "35": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "36": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "37": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "38": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "39": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "40": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "41": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "42": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "43": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "44": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "45": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "46": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "47": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "48": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "49": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "50": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "51": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "52": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "53": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "54": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "55": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "56": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "57": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "58": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "59": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "60": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "61": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "62": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "63": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "64": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "65": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "66": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "67": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "68": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "69": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "70": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "71": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "72": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "73": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "74": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "75": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "76": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "77": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "78": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "79": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "80": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "81": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "82": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "83": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "84": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "85": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "86": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "87": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "88": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "89": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "90": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "91": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ],
+      "92": [
+        [
+          "37",
+          "#1 Splinter F21 Norrbottens Flygflottilj"
+        ],
+        [
+          "baremetal",
+          "#2 Bare Metal F7 Skaraborgs Flygflottilj"
+        ],
+        [
+          "37402",
+          "#3 JA-37 F21 Akktu Stakki"
+        ],
+        [
+          "f7 skaraborg",
+          "#4 Splinter F7 Skaraborgs Flygflottilj 76"
+        ],
+        [
+          "se-dxnv4",
+          "SE-DXN by Mach3DS"
+        ],
+        [
+          "sf-37 akktu stakki - f21",
+          "SF-37 Akktu Stakki - F21"
+        ],
+        [
+          "the show must go on",
+          "SHOW MUST GO ON! by Bender & Mach3DS"
+        ]
+      ]
+    },
+    "panelRadio": [
+      {
+        "channels": [
+          {
+            "connect": true,
+            "default": 305,
+            "modulation": "AM",
+            "name": "Group 100"
+          },
+          {
+            "default": 264,
+            "modulation": "AM",
+            "name": "Group 101"
+          },
+          {
+            "default": 265,
+            "modulation": "AM",
+            "name": "Group 102"
+          },
+          {
+            "default": 256,
+            "modulation": "AM",
+            "name": "Group 103"
+          },
+          {
+            "default": 254,
+            "modulation": "AM",
+            "name": "Group 104"
+          },
+          {
+            "default": 250,
+            "modulation": "AM",
+            "name": "Group 105"
+          },
+          {
+            "default": 270,
+            "modulation": "AM",
+            "name": "Group 106"
+          },
+          {
+            "default": 257,
+            "modulation": "AM",
+            "name": "Group 107"
+          },
+          {
+            "default": 255,
+            "modulation": "AM",
+            "name": "Group 108"
+          },
+          {
+            "default": 262,
+            "modulation": "AM",
+            "name": "Group 109"
+          },
+          {
+            "default": 259,
+            "modulation": "AM",
+            "name": "Group 110"
+          },
+          {
+            "default": 268,
+            "modulation": "AM",
+            "name": "Group 111"
+          },
+          {
+            "default": 269,
+            "modulation": "AM",
+            "name": "Group 112"
+          },
+          {
+            "default": 260,
+            "modulation": "AM",
+            "name": "Group 113"
+          },
+          {
+            "default": 263,
+            "modulation": "AM",
+            "name": "Group 114"
+          },
+          {
+            "default": 261,
+            "modulation": "AM",
+            "name": "Group 115"
+          },
+          {
+            "default": 267,
+            "modulation": "AM",
+            "name": "Group 116"
+          },
+          {
+            "default": 251,
+            "modulation": "AM",
+            "name": "Group 117"
+          },
+          {
+            "default": 253,
+            "modulation": "AM",
+            "name": "Group 118"
+          },
+          {
+            "default": 266,
+            "modulation": "AM",
+            "name": "Group 119"
+          },
+          {
+            "default": 305,
+            "modulation": "AM",
+            "name": "Group 120"
+          },
+          {
+            "default": 264,
+            "modulation": "AM",
+            "name": "Group 121"
+          },
+          {
+            "default": 265,
+            "modulation": "AM",
+            "name": "Group 122"
+          },
+          {
+            "default": 256,
+            "modulation": "AM",
+            "name": "Group 123"
+          },
+          {
+            "default": 254,
+            "modulation": "AM",
+            "name": "Group 124"
+          },
+          {
+            "default": 250,
+            "modulation": "AM",
+            "name": "Group 125"
+          },
+          {
+            "default": 270,
+            "modulation": "AM",
+            "name": "Group 126"
+          },
+          {
+            "default": 257,
+            "modulation": "AM",
+            "name": "Group 127"
+          },
+          {
+            "default": 255,
+            "modulation": "AM",
+            "name": "Group 128"
+          },
+          {
+            "default": 262,
+            "modulation": "AM",
+            "name": "Group 139"
+          },
+          {
+            "default": 259,
+            "modulation": "AM",
+            "name": "Group 130"
+          },
+          {
+            "default": 268,
+            "modulation": "AM",
+            "name": "Group 131"
+          },
+          {
+            "default": 269,
+            "modulation": "AM",
+            "name": "Group 132"
+          },
+          {
+            "default": 260,
+            "modulation": "AM",
+            "name": "Group 133"
+          },
+          {
+            "default": 263,
+            "modulation": "AM",
+            "name": "Group 134"
+          },
+          {
+            "default": 261,
+            "modulation": "AM",
+            "name": "Group 135"
+          },
+          {
+            "default": 267,
+            "modulation": "AM",
+            "name": "Group 136"
+          },
+          {
+            "default": 251,
+            "modulation": "AM",
+            "name": "Group 137"
+          },
+          {
+            "default": 253,
+            "modulation": "AM",
+            "name": "Group 138"
+          },
+          {
+            "default": 266,
+            "modulation": "AM",
+            "name": "Group 139"
+          },
+          {
+            "default": 305,
+            "modulation": "AM",
+            "name": "Special 1"
+          },
+          {
+            "default": 264,
+            "modulation": "AM",
+            "name": "Special 2"
+          },
+          {
+            "default": 265,
+            "modulation": "AM",
+            "name": "Special 3"
+          },
+          {
+            "default": 125,
+            "modulation": "AM",
+            "name": "E"
+          },
+          {
+            "default": 121,
+            "modulation": "AM",
+            "name": "F"
+          },
+          {
+            "default": 141,
+            "modulation": "AM",
+            "name": "G"
+          },
+          {
+            "default": 121.5,
+            "modulation": "AM",
+            "name": "H (LARM/GUARD)"
+          }
+        ],
+        "name": "Radio frequencies",
+        "range": [
+          {
+            "max": 400,
+            "min": 103
+          }
+        ]
+      }
+    ],
+    "payloadPresets": [
+      {
+        "pylons": [
+          {
+            "CLSID": "{RB75}",
+            "num": 5
+          },
+          {
+            "CLSID": "{RB75}",
+            "num": 3
+          },
+          {
+            "CLSID": "{RB75}",
+            "num": 2
+          },
+          {
+            "CLSID": "{RB75}",
+            "num": 6
+          },
+          {
+            "CLSID": "{Robot24J}",
+            "num": 1
+          },
+          {
+            "CLSID": "{Robot24J}",
+            "num": 7
+          },
+          {
+            "CLSID": "{VIGGEN_X-TANK}",
+            "num": 4
+          }
+        ],
+        "tasks": [
+          32
+        ],
+        "displayName": "Battlefield Air Interdiction: RB-75*4, RB-24J*2, XT",
+        "name": "Battlefield Air Interdiction: RB-75*4, RB-24J*2, XT"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "{Rb04_HB}",
+            "num": 6
+          },
+          {
+            "CLSID": "{Rb04_HB}",
+            "num": 2
+          },
+          {
+            "CLSID": "{VIGGEN_X-TANK}",
+            "num": 4
+          },
+          {
+            "CLSID": "{Robot74}",
+            "num": 3
+          },
+          {
+            "CLSID": "{Robot74}",
+            "num": 5
+          }
+        ],
+        "tasks": [
+          30
+        ],
+        "displayName": "Anti-ship: RB-04E*2, RB-74*2, XT",
+        "name": "Anti-ship: RB-04E*2, RB-74*2, XT"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "{RB75T}",
+            "num": 5
+          },
+          {
+            "CLSID": "{RB75T}",
+            "num": 3
+          },
+          {
+            "CLSID": "{VIGGEN_X-TANK}",
+            "num": 4
+          },
+          {
+            "CLSID": "{RB75T}",
+            "num": 2
+          },
+          {
+            "CLSID": "{RB75T}",
+            "num": 6
+          }
+        ],
+        "tasks": [
+          30
+        ],
+        "displayName": "Anti-ship (Heavy Mav): RB-75T*4, XT",
+        "name": "Anti-ship (Heavy Mav): RB-75T*4, XT"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "{Robot05}",
+            "num": 5
+          },
+          {
+            "CLSID": "{VIGGEN_X-TANK}",
+            "num": 4
+          },
+          {
+            "CLSID": "{Robot05}",
+            "num": 3
+          },
+          {
+            "CLSID": "{U22}",
+            "num": 6
+          },
+          {
+            "CLSID": "{KB}",
+            "num": 2
+          },
+          {
+            "CLSID": "{Robot24J}",
+            "num": 7
+          },
+          {
+            "CLSID": "{Robot24J}",
+            "num": 1
+          }
+        ],
+        "tasks": [
+          32
+        ],
+        "displayName": "Hard Target (Countermeasures): RB-05, XT, KB, U22",
+        "name": "Hard Target (Countermeasures): RB-05, XT, KB, U22"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "{RB75T}",
+            "num": 5
+          },
+          {
+            "CLSID": "{RB75T}",
+            "num": 3
+          },
+          {
+            "CLSID": "{VIGGEN_X-TANK}",
+            "num": 4
+          },
+          {
+            "CLSID": "{Robot74}",
+            "num": 6
+          },
+          {
+            "CLSID": "{Robot74}",
+            "num": 2
+          }
+        ],
+        "tasks": [
+          32
+        ],
+        "displayName": "Hard Target (MAV): RB-75T*2, RB-74*2, XT",
+        "name": "Hard Target (MAV): RB-75T*2, RB-74*2, XT"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "{VIGGEN_X-TANK}",
+            "num": 4
+          }
+        ],
+        "tasks": [
+          32
+        ],
+        "displayName": "Ferry Flight: XT",
+        "name": "Ferry Flight: XT"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "{RB75}",
+            "num": 5
+          },
+          {
+            "CLSID": "{RB75}",
+            "num": 3
+          },
+          {
+            "CLSID": "{AKAN}",
+            "num": 6
+          },
+          {
+            "CLSID": "{AKAN}",
+            "num": 2
+          }
+        ],
+        "tasks": [
+          31
+        ],
+        "displayName": "CAS (75 GUN): RB-75*2, AKAN",
+        "name": "CAS (75 GUN): RB-75*2, AKAN"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "{Robot74}",
+            "num": 5
+          },
+          {
+            "CLSID": "{Robot74}",
+            "num": 3
+          },
+          {
+            "CLSID": "{Robot74}",
+            "num": 6
+          },
+          {
+            "CLSID": "{Robot74}",
+            "num": 2
+          },
+          {
+            "CLSID": "{VIGGEN_X-TANK}",
+            "num": 4
+          }
+        ],
+        "tasks": [
+          11
+        ],
+        "displayName": "CAP: RB-74*4, XT",
+        "name": "CAP: RB-74*4, XT"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "{U22A}",
+            "num": 6
+          },
+          {
+            "CLSID": "{KB}",
+            "num": 2
+          },
+          {
+            "CLSID": "{VIGGEN_X-TANK}",
+            "num": 4
+          },
+          {
+            "CLSID": "{Robot74}",
+            "num": 5
+          },
+          {
+            "CLSID": "{Robot74}",
+            "num": 3
+          }
+        ],
+        "tasks": [
+          32
+        ],
+        "displayName": "Countermeasures Escort: U/22A, KB",
+        "name": "Countermeasures Escort: U/22A, KB"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "{BK90MJ1}",
+            "num": 2
+          },
+          {
+            "CLSID": "{BK90MJ1}",
+            "num": 6
+          },
+          {
+            "CLSID": "{VIGGEN_X-TANK}",
+            "num": 4
+          },
+          {
+            "CLSID": "{Robot74}",
+            "num": 5
+          },
+          {
+            "CLSID": "{Robot74}",
+            "num": 3
+          }
+        ],
+        "tasks": [
+          32
+        ],
+        "displayName": "Strike: BK90 (MJ1)*2, RB-74*2, XT",
+        "name": "Strike: BK90 (MJ1)*2, RB-74*2, XT"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "{Robot05}",
+            "num": 5
+          },
+          {
+            "CLSID": "{Robot05}",
+            "num": 3
+          },
+          {
+            "CLSID": "{AKAN}",
+            "num": 2
+          },
+          {
+            "CLSID": "{AKAN}",
+            "num": 6
+          }
+        ],
+        "tasks": [
+          31
+        ],
+        "displayName": "CAS: AKAN, RB-05A",
+        "name": "CAS: AKAN, RB-05A"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "{Robot74}",
+            "num": 5
+          },
+          {
+            "CLSID": "{Robot74}",
+            "num": 3
+          },
+          {
+            "CLSID": "{Robot74}",
+            "num": 6
+          },
+          {
+            "CLSID": "{Robot74}",
+            "num": 2
+          },
+          {
+            "CLSID": "{VIGGEN_X-TANK}",
+            "num": 4
+          },
+          {
+            "CLSID": "{Robot24J}",
+            "num": 7
+          },
+          {
+            "CLSID": "{Robot24J}",
+            "num": 1
+          }
+        ],
+        "tasks": [
+          11
+        ],
+        "displayName": "CAP (6 AAM): RB-74*4, RB-24J*2, XT",
+        "name": "CAP (6 AAM): RB-74*4, RB-24J*2, XT"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "{ARAKM70BHE}",
+            "num": 3
+          },
+          {
+            "CLSID": "{ARAKM70BHE}",
+            "num": 5
+          },
+          {
+            "CLSID": "{VIGGEN_X-TANK}",
+            "num": 4
+          },
+          {
+            "CLSID": "{Robot74}",
+            "num": 2
+          },
+          {
+            "CLSID": "{Robot74}",
+            "num": 6
+          }
+        ],
+        "tasks": [
+          32
+        ],
+        "displayName": "Rocket Half Load HE: ARAK HE*2, RB-74*2, XT",
+        "name": "Rocket Half Load HE: ARAK HE*2, RB-74*2, XT"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "{Robot05}",
+            "num": 5
+          },
+          {
+            "CLSID": "{Robot05}",
+            "num": 3
+          },
+          {
+            "CLSID": "{Robot74}",
+            "num": 6
+          },
+          {
+            "CLSID": "{Robot74}",
+            "num": 2
+          },
+          {
+            "CLSID": "{VIGGEN_X-TANK}",
+            "num": 4
+          }
+        ],
+        "tasks": [
+          11
+        ],
+        "displayName": "CAP / Intecept: RB-05A*2, RB-74*2, XT",
+        "name": "CAP / Intecept: RB-05A*2, RB-74*2, XT"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "{M71BOMB}",
+            "num": 5
+          },
+          {
+            "CLSID": "{M71BOMB}",
+            "num": 6
+          },
+          {
+            "CLSID": "{M71BOMB}",
+            "num": 3
+          },
+          {
+            "CLSID": "{M71BOMB}",
+            "num": 2
+          },
+          {
+            "CLSID": "{VIGGEN_X-TANK}",
+            "num": 4
+          },
+          {
+            "CLSID": "{Robot24J}",
+            "num": 7
+          },
+          {
+            "CLSID": "{Robot24J}",
+            "num": 1
+          }
+        ],
+        "tasks": [
+          32
+        ],
+        "displayName": "Bombs Low-drag: SB71LD*16, RB-24J*2, XT",
+        "name": "Bombs Low-drag: SB71LD*16, RB-24J*2, XT"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "{RB75T}",
+            "num": 5
+          },
+          {
+            "CLSID": "{RB75T}",
+            "num": 3
+          },
+          {
+            "CLSID": "{KB}",
+            "num": 2
+          },
+          {
+            "CLSID": "{U22}",
+            "num": 6
+          },
+          {
+            "CLSID": "{VIGGEN_X-TANK}",
+            "num": 4
+          }
+        ],
+        "tasks": [
+          32
+        ],
+        "displayName": "SEAD: RB-75T*2, U22/A, KB, XT",
+        "name": "SEAD: RB-75T*2, U22/A, KB, XT"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "{Rb15_HB}",
+            "num": 6
+          },
+          {
+            "CLSID": "{Rb15_HB}",
+            "num": 2
+          },
+          {
+            "CLSID": "{Robot74}",
+            "num": 3
+          },
+          {
+            "CLSID": "{Robot74}",
+            "num": 5
+          },
+          {
+            "CLSID": "{VIGGEN_X-TANK}",
+            "num": 4
+          }
+        ],
+        "tasks": [
+          30
+        ],
+        "displayName": "Anti-Ship (Modern): RB-15F*2, RB-74*2, XT",
+        "name": "Anti-Ship (Modern): RB-15F*2, RB-74*2, XT"
+      },
+      {
+        "pylons": [],
+        "tasks": [],
+        "displayName": "New Payload",
+        "name": "New Payload"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "{Robot24J}",
+            "num": 5
+          },
+          {
+            "CLSID": "{Robot24J}",
+            "num": 3
+          },
+          {
+            "CLSID": "{Robot24J}",
+            "num": 6
+          },
+          {
+            "CLSID": "{Robot24J}",
+            "num": 2
+          },
+          {
+            "CLSID": "{VIGGEN_X-TANK}",
+            "num": 4
+          }
+        ],
+        "tasks": [
+          11
+        ],
+        "displayName": "CAP (AJ37): RB-24J*2",
+        "name": "CAP (AJ37): RB-24J*2"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "{KB}",
+            "num": 6
+          },
+          {
+            "CLSID": "{Rb04_HB}",
+            "num": 2
+          },
+          {
+            "CLSID": "{VIGGEN_X-TANK}",
+            "num": 4
+          },
+          {
+            "CLSID": "{Robot74}",
+            "num": 3
+          },
+          {
+            "CLSID": "{Robot74}",
+            "num": 5
+          }
+        ],
+        "tasks": [
+          30
+        ],
+        "displayName": "ECM Escort Anti-ship: RB-04E, KB, RB-74*2, XT",
+        "name": "ECM Escort Anti-ship: RB-04E, KB, RB-74*2, XT"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "{M71BOMBD}",
+            "num": 6
+          },
+          {
+            "CLSID": "{M71BOMBD}",
+            "num": 5
+          },
+          {
+            "CLSID": "{M71BOMBD}",
+            "num": 3
+          },
+          {
+            "CLSID": "{M71BOMBD}",
+            "num": 2
+          },
+          {
+            "CLSID": "{VIGGEN_X-TANK}",
+            "num": 4
+          },
+          {
+            "CLSID": "{Robot24J}",
+            "num": 7
+          },
+          {
+            "CLSID": "{Robot24J}",
+            "num": 1
+          }
+        ],
+        "tasks": [
+          32
+        ],
+        "displayName": "Bombs High-drag: SB71HD*16, XT, RB-24J",
+        "name": "Bombs High-drag: SB71HD*16, XT, RB-24J"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "{RB75}",
+            "num": 5
+          },
+          {
+            "CLSID": "{RB75}",
+            "num": 3
+          },
+          {
+            "CLSID": "{VIGGEN_X-TANK}",
+            "num": 4
+          },
+          {
+            "CLSID": "{RB75}",
+            "num": 2
+          },
+          {
+            "CLSID": "{RB75}",
+            "num": 6
+          }
+        ],
+        "tasks": [
+          30
+        ],
+        "displayName": "Anti-ship (Light Mav): RB-75*4, XT",
+        "name": "Anti-ship (Light Mav): RB-75*4, XT"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "{ARAKM70BHE}",
+            "num": 3
+          },
+          {
+            "CLSID": "{ARAKM70BHE}",
+            "num": 5
+          },
+          {
+            "CLSID": "{ARAKM70BHE}",
+            "num": 2
+          },
+          {
+            "CLSID": "{ARAKM70BHE}",
+            "num": 6
+          },
+          {
+            "CLSID": "{VIGGEN_X-TANK}",
+            "num": 4
+          },
+          {
+            "CLSID": "{Robot24J}",
+            "num": 7
+          },
+          {
+            "CLSID": "{Robot24J}",
+            "num": 1
+          }
+        ],
+        "tasks": [
+          32
+        ],
+        "displayName": "Rocket Full Load HE:  ARAK HE*4, RB-24J, XT",
+        "name": "Rocket Full Load HE:  ARAK HE*4, RB-24J, XT"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "{LYSBOMB_V7H}",
+            "num": 6
+          },
+          {
+            "CLSID": "{LYSBOMB_S7H}",
+            "num": 5
+          },
+          {
+            "CLSID": "{LYSBOMB_S7V}",
+            "num": 3
+          },
+          {
+            "CLSID": "{LYSBOMB_V7V}",
+            "num": 2
+          },
+          {
+            "CLSID": "{VIGGEN_X-TANK}",
+            "num": 4
+          }
+        ],
+        "tasks": [
+          32
+        ],
+        "displayName": "Illumination: LYSB*8, XT",
+        "name": "Illumination: LYSB*8, XT"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "{VIGGEN_X-TANK}",
+            "num": 4
+          },
+          {
+            "CLSID": "{Robot05}",
+            "num": 3
+          },
+          {
+            "CLSID": "{Robot05}",
+            "num": 5
+          },
+          {
+            "CLSID": "{Robot74}",
+            "num": 2
+          },
+          {
+            "CLSID": "{Robot74}",
+            "num": 6
+          }
+        ],
+        "tasks": [
+          30
+        ],
+        "displayName": "Anti-ship (RB05): RB-05A*2, RB-74*2, XT",
+        "name": "Anti-ship (RB05): RB-05A*2, RB-74*2, XT"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "{Robot74}",
+            "num": 5
+          },
+          {
+            "CLSID": "{Robot74}",
+            "num": 3
+          },
+          {
+            "CLSID": "{AKAN}",
+            "num": 6
+          },
+          {
+            "CLSID": "{AKAN}",
+            "num": 2
+          },
+          {
+            "CLSID": "{VIGGEN_X-TANK}",
+            "num": 4
+          }
+        ],
+        "tasks": [
+          11
+        ],
+        "displayName": "CAP (Gun): AKAN*2, RB-74*2, XT",
+        "name": "CAP (Gun): AKAN*2, RB-74*2, XT"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "{Robot05}",
+            "num": 5
+          },
+          {
+            "CLSID": "{Robot05}",
+            "num": 3
+          },
+          {
+            "CLSID": "{VIGGEN_X-TANK}",
+            "num": 4
+          },
+          {
+            "CLSID": "{Robot74}",
+            "num": 2
+          },
+          {
+            "CLSID": "{Robot74}",
+            "num": 6
+          }
+        ],
+        "tasks": [
+          32
+        ],
+        "displayName": "Hard Target: RB-05A*2, RB-74*2, XT",
+        "name": "Hard Target: RB-05A*2, RB-74*2, XT"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "{VIGGEN_X-TANK}",
+            "num": 4
+          },
+          {
+            "CLSID": "{Robot05}",
+            "num": 3
+          },
+          {
+            "CLSID": "{Robot05}",
+            "num": 5
+          }
+        ],
+        "tasks": [
+          32
+        ],
+        "displayName": "RB-05*2, XT",
+        "name": "RB-05*2, XT"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "{ARAKM70BHE}",
+            "num": 3
+          },
+          {
+            "CLSID": "{ARAKM70BHE}",
+            "num": 2
+          },
+          {
+            "CLSID": "{VIGGEN_X-TANK}",
+            "num": 4
+          },
+          {
+            "CLSID": "{ARAKM70BHE}",
+            "num": 5
+          },
+          {
+            "CLSID": "{ARAKM70BHE}",
+            "num": 6
+          }
+        ],
+        "tasks": [
+          31
+        ],
+        "displayName": "CAS: ARAK M70 HE*4, XT",
+        "name": "CAS: ARAK M70 HE*4, XT"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "{VIGGEN_X-TANK}",
+            "num": 4
+          },
+          {
+            "CLSID": "{M71BOMBD}",
+            "num": 3
+          },
+          {
+            "CLSID": "{M71BOMBD}",
+            "num": 5
+          },
+          {
+            "CLSID": "{M71BOMBD}",
+            "num": 2
+          },
+          {
+            "CLSID": "{M71BOMBD}",
+            "num": 6
+          },
+          {
+            "CLSID": "{Robot24J}",
+            "num": 1
+          },
+          {
+            "CLSID": "{Robot24J}",
+            "num": 7
+          }
+        ],
+        "tasks": [
+          34
+        ],
+        "displayName": "Runway Strike: SB71HD*16, RB-24J, XT",
+        "name": "Runway Strike: SB71HD*16, RB-24J, XT"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "{U22A}",
+            "num": 6
+          },
+          {
+            "CLSID": "{LYSBOMB_S7H}",
+            "num": 5
+          },
+          {
+            "CLSID": "{LYSBOMB_S7V}",
+            "num": 3
+          },
+          {
+            "CLSID": "{KB}",
+            "num": 2
+          },
+          {
+            "CLSID": "{VIGGEN_X-TANK}",
+            "num": 4
+          }
+        ],
+        "tasks": [
+          32
+        ],
+        "displayName": "Illumination: LYSB*4, U22A, KB, XT",
+        "name": "Illumination: LYSB*4, U22A, KB, XT"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "{U22A}",
+            "num": 6
+          },
+          {
+            "CLSID": "{LYSBOMB_S7H}",
+            "num": 5
+          },
+          {
+            "CLSID": "{Robot24J}",
+            "num": 3
+          },
+          {
+            "CLSID": "{KB}",
+            "num": 2
+          },
+          {
+            "CLSID": "{VIGGEN_X-TANK}",
+            "num": 4
+          }
+        ],
+        "tasks": [
+          32
+        ],
+        "displayName": "Illumination: LYSB*2, Rb24J, U22A, KB, XT",
+        "name": "Illumination: LYSB*2, Rb24J, U22A, KB, XT"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "{VIGGEN_X-TANK}",
+            "num": 4
+          },
+          {
+            "CLSID": "{Rb04}",
+            "num": 6
+          },
+          {
+            "CLSID": "{Rb04}",
+            "num": 2
+          },
+          {
+            "CLSID": "{Robot74}",
+            "num": 3
+          },
+          {
+            "CLSID": "{Robot74}",
+            "num": 5
+          },
+          {
+            "CLSID": "{Robot24J}",
+            "num": 7
+          },
+          {
+            "CLSID": "{Robot24J}",
+            "num": 1
+          }
+        ],
+        "tasks": [
+          32
+        ],
+        "name": "Anti-Ship"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "{Robot24J}",
+            "num": 7
+          },
+          {
+            "CLSID": "{Robot74}",
+            "num": 5
+          },
+          {
+            "CLSID": "{Robot24}",
+            "num": 6
+          },
+          {
+            "CLSID": "{Robot74}",
+            "num": 3
+          },
+          {
+            "CLSID": "{Robot24J}",
+            "num": 2
+          },
+          {
+            "CLSID": "{Robot24J}",
+            "num": 1
+          }
+        ],
+        "tasks": [
+          32
+        ],
+        "name": "Intercept"
+      }
+    ],
+    "displayName": "AJS37",
+    "categories": [
+      "{78EFB7A2-FD52-4b57-A6A6-3BF0E1D6555F}",
+      "Interceptor"
+    ],
+    "module": "AJS37 AI by Heatblur Simulations",
+    "tasks": [
+      {
+        "Name": "Ground Attack",
+        "OldID": "Ground Attack",
+        "WorldID": 32
+      },
+      {
+        "Name": "Runway Attack",
+        "OldID": "Runway Attack",
+        "WorldID": 34
+      },
+      {
+        "Name": "Pinpoint Strike",
+        "OldID": "Pinpoint Strike",
+        "WorldID": 33
+      },
+      {
+        "Name": "CAS",
+        "OldID": "CAS",
+        "WorldID": 31
+      },
+      {
+        "Name": "AFAC",
+        "OldID": "AFAC",
+        "WorldID": 16
+      },
+      {
+        "Name": "CAP",
+        "OldID": "CAP",
+        "WorldID": 11
+      },
+      {
+        "Name": "Escort",
+        "OldID": "Escort",
+        "WorldID": 18
+      },
+      {
+        "Name": "SEAD",
+        "OldID": "SEAD",
+        "WorldID": 29
+      },
+      {
+        "Name": "Fighter Sweep",
+        "OldID": "Fighter Sweep",
+        "WorldID": 19
+      },
+      {
+        "Name": "Intercept",
+        "OldID": "Intercept",
+        "WorldID": 10
+      },
+      {
+        "Name": "Anti-ship Strike",
+        "OldID": "Antiship Strike",
+        "WorldID": 30
+      },
+      {
+        "Name": "Reconnaissance",
+        "OldID": "Reconnaissance",
+        "WorldID": 17
+      }
+    ],
+    "fuel": 4476,
+    "flares": 72,
+    "chaff": 1080,
+    "extraProps": [
+      {
+        "defValue": 3,
+        "id": "Rb04GroupTarget"
+      },
+      {
+        "defValue": 0,
+        "id": "Rb04VinkelHopp"
+      },
+      {
+        "defValue": 1,
+        "id": "WeapSafeHeight"
+      },
+      {
+        "defValue": 0,
+        "id": "MissionGeneratorSetting"
+      }
+    ],
+    "radio": {
+      "frequency": 305,
+      "modulation": 0
+    },
+    "maxAlt": 21000,
+    "cruiseSpeed": 152,
+    "shape": "AJS37",
+    "width": 10.6
+  }
+]

@@ -35,6 +35,7 @@ namespace BriefingRoom4DCS.Data
 
         private readonly Dictionary<Type, Dictionary<string, DBEntry>> DBEntries;
         private readonly Dictionary<Type, Tuple<string, string>[]> UnloadedEntries = new();
+        private LocalAircraftFiles localAircraftFiles;
 
         private bool Initialized = false;
         private bool LoadingInProgress = false;
@@ -68,6 +69,12 @@ namespace BriefingRoom4DCS.Data
             LoadingInProgress = true;
             Language.Load();
             Common.Load(Language);
+            localAircraftFiles = new LocalAircraftFiles(DCSSaveGamePath);
+
+            string unitsPath = Path.Combine(BRPaths.DATABASEJSON, "Units");
+            string corePath = Path.Combine(unitsPath, "Core");
+            string legacyModsPath = Path.Combine(BRPaths.DATABASEJSON, "Mods");
+            var (coreFiles, modFiles) = DiscoverUnitFiles(unitsPath, legacyModsPath);
 
             // Load entries into the database
             DBEntries.Clear();
@@ -79,27 +86,22 @@ namespace BriefingRoom4DCS.Data
             LoadEntries<DBEntryObjectiveTask>("ObjectiveTasks");
             LoadEntries<DBEntryObjectiveTargetBehavior>("ObjectiveTargetsBehaviors");
             LoadEntries<DBEntryObjectivePreset>("ObjectivePresets"); // Must be loaded after other DBEntryObjective*, as it depends on them
-            PrepLoadEntries<DBEntryTheater>("LoadEntries", "Theaters");
-            PrepLoadEntries<DBEntryAirbase>("LoadJSONEntries", "TheatersAirbases");
-            PrepLoadEntries<DBEntrySituation>("LoadJSONFolderEntries", "Situations");
+            PrepLoadEntries<DBEntryTheater>("LoadTheaterEntries", "Theaters");
+            PrepLoadEntries<DBEntryAirbase>("LoadTheaterAirbases", "TheatersAirbases");
+            PrepLoadEntries<DBEntrySituation>("LoadTheaterSituations", "Situations");
             PrepLoadEntries<DBEntryDCSMod>("LoadEntries", "DCSMods");
             LoadJSONEntries<DBEntryWeaponByDecade>("WeaponsByDate");
             LoadJSONEntries<DBEntryWeaponByDecade>("WeaponsByDate_custom");
-            LoadJSONModEntries<DBEntryWeaponByDecade>("WeaponsByDate", false);
+            LoadJSONGroupedEntries<DBEntryWeaponByDecade>(modFiles, "WeaponsByDate", false);
             LoadJSONEntries<DBEntryDynamicCargo>("DynamicCargo");
-            LoadJSONEntries<DBEntryCar>("UnitCars", true);
-            LoadJSONModEntries<DBEntryCar>("UnitCars", true);
-            LoadJSONEntries<DBEntryAircraft>("UnitPlanes", true);
-            LoadJSONModEntries<DBEntryAircraft>("UnitPlanes", true);
-            LoadJSONEntries<DBEntryAircraft>("UnitHelicopters", true);
-            LoadJSONModEntries<DBEntryAircraft>("UnitHelicopters", true);
-            LoadJSONEntries<DBEntryShip>("UnitShips", true);
-            LoadJSONModEntries<DBEntryShip>("UnitShips", true);
-            LoadJSONEntries<DBEntryStatic>("UnitWarehouses", true);
-            LoadJSONEntries<DBEntryStatic>("UnitFortifications", true);
-            LoadJSONEntries<DBEntryStatic>("UnitCargo", true);
-            LoadJSONModEntries<DBEntryStatic>("UnitCargo", true);
-            LoadJSONEntries<DBEntryStatic>("UnitHeliports", true);
+            LoadJSONUnitEntries<DBEntryCar>("UnitCars", corePath, coreFiles, modFiles);
+            LoadJSONUnitEntries<DBEntryAircraft>("UnitPlanes", corePath, coreFiles, modFiles);
+            LoadJSONUnitEntries<DBEntryAircraft>("UnitHelicopters", corePath, coreFiles, modFiles);
+            LoadJSONUnitEntries<DBEntryShip>("UnitShips", corePath, coreFiles, modFiles);
+            LoadJSONUnitEntries<DBEntryStatic>("UnitWarehouses", corePath, coreFiles);
+            LoadJSONUnitEntries<DBEntryStatic>("UnitFortifications", corePath, coreFiles);
+            LoadJSONUnitEntries<DBEntryStatic>("UnitCargo", corePath, coreFiles, modFiles);
+            LoadJSONUnitEntries<DBEntryStatic>("UnitHeliports", corePath, coreFiles);
             PrepLoadEntries<DBEntryTemplate>("LoadJSONEntries", "Templates");
             PrepLoadEntries<DBEntryTemplate>("LoadJSONEntries", "TemplatesCustom");
             PrepLoadEntries<DBEntryLayout>("LoadJSONEntries", "Layouts");
@@ -153,6 +155,15 @@ namespace BriefingRoom4DCS.Data
                     case "LoadJSONFolderEntries":
                         LoadJSONFolderEntries<T>(subDirectory);
                         break;
+                    case "LoadTheaterEntries":
+                        LoadTheaterEntries<T>();
+                        break;
+                    case "LoadTheaterAirbases":
+                        LoadTheaterAirbases<T>();
+                        break;
+                    case "LoadTheaterSituations":
+                        LoadTheaterSituations<T>();
+                        break;
                     case "LoadCustomUnitEntries":
                         LoadCustomUnitEntries<T>(subDirectory);
                         break;
@@ -162,7 +173,7 @@ namespace BriefingRoom4DCS.Data
             }
         }
 
-        private void LoadEntries<T>(string subDirectory) where T : DBEntry, new()
+        private void LoadEntries<T>(string subDirectory, string pattern = "*.ini", bool idFromDirectory = false, bool append = false) where T : DBEntry, new()
         {
             BriefingRoom.PrintToLog($"Loading {subDirectory.ToLower()}...");
 
@@ -176,11 +187,13 @@ namespace BriefingRoom4DCS.Data
             if (!DBEntries.ContainsKey(dbType))
                 DBEntries.TryAdd(dbType, new Dictionary<string, DBEntry>(StringComparer.InvariantCultureIgnoreCase));
 
-            DBEntries[dbType].Clear();
+            if (!append)
+                DBEntries[dbType].Clear();
 
-            foreach (string filePath in Directory.EnumerateFiles(directory, "*.ini", SearchOption.AllDirectories))
+            foreach (string filePath in Directory.EnumerateFiles(directory, pattern, SearchOption.AllDirectories))
             {
-                string id = Path.GetFileNameWithoutExtension(filePath).Replace(",", "").Trim(); // No commas in file names, so we don't break comma-separated arrays
+                string id = (idFromDirectory ? Path.GetFileName(Path.GetDirectoryName(filePath)) : Path.GetFileNameWithoutExtension(filePath))
+                    .Replace(",", "").Trim(); // No commas in file names, so we don't break comma-separated arrays
 
                 if (DBEntries[dbType].ContainsKey(id)) continue;
                 T entry = new();
@@ -200,7 +213,7 @@ namespace BriefingRoom4DCS.Data
                 throw new BriefingRoomRawException($"No valid database entries found in the \"{subDirectory}\" directory");
         }
 
-        private void LoadJSONEntries<T>(string subDirectory, bool unitType = false) where T : DBEntry, new()
+        private void LoadJSONEntries<T>(string subDirectory, bool unitType = false, bool ignoreExisting = false) where T : DBEntry, new()
         {
             BriefingRoom.PrintToLog($"Loading {subDirectory.Replace(BRPaths.DATABASEJSON, "").ToLower()}...");
 
@@ -220,7 +233,7 @@ namespace BriefingRoom4DCS.Data
             {
                 DBEntryAirbase a => DBEntryAirbase.LoadJSON(filePath, Language),
                 DBEntryCar a => DBEntryCar.LoadJSON(filePath, Language),
-                DBEntryAircraft a => DBEntryAircraft.LoadJSON(this, filePath, Language),
+                DBEntryAircraft a => DBEntryAircraft.LoadJSON(this, filePath, Language, localAircraftFiles),
                 DBEntryShip a => DBEntryShip.LoadJSON(filePath, Language),
                 DBEntryStatic a => DBEntryStatic.LoadJSON(filePath, Language),
                 DBEntryCargo a => DBEntryCargo.LoadJSON(filePath, Language),
@@ -233,6 +246,8 @@ namespace BriefingRoom4DCS.Data
             };
             foreach (var entry in loadedEntries)
             {
+                if (ignoreExisting && DBEntries[dbType].ContainsKey(entry.Key))
+                    continue;
                 DBEntries[dbType].TryAddWithDuplicateWarning(entry.Key, entry.Value, filePath);
             }
             BriefingRoom.PrintToLog($"Found {DBEntries[dbType].Count} database entries of type \"{typeof(T).Name}\"");
@@ -262,23 +277,146 @@ namespace BriefingRoom4DCS.Data
             }
         }
 
-        private void LoadJSONModEntries<T>(string subDirectory, bool unitType) where T : DBEntry, new()
+        private void LoadTheaterEntries<T>() where T : DBEntry, new()
         {
-            BriefingRoom.PrintToLog($"Loading {subDirectory.ToLower()} Mods...");
-
-            string modFolderPath = Path.Combine(BRPaths.DATABASEJSON, "Mods");
-            if (!Directory.Exists(modFolderPath))
-                throw new Exception($"Folder {modFolderPath} not found.");
-
-            foreach (var folderPath in Directory.GetDirectories(modFolderPath))
+            string theaterPath = Path.Combine(BRPaths.DATABASEJSON, "Theaters");
+            string legacyPath = Path.Combine(BRPaths.DATABASE, "Theaters");
+            if (!Directory.Exists(theaterPath))
             {
-                var filePath = Path.Combine(folderPath, subDirectory);
-                var searchPath = $"{filePath}.json";
-                if (!File.Exists(searchPath))
+                LoadEntries<T>("Theaters");
+                return;
+            }
+
+            LoadEntries<T>(theaterPath, "Theater.ini", idFromDirectory: true);
+            if (Directory.Exists(legacyPath))
+            {
+                BriefingRoom.PrintToLog($"Loading additional legacy theater definitions from {legacyPath}; grouped definitions take precedence.", LogMessageErrorLevel.Warning);
+                LoadEntries<T>(legacyPath, append: true);
+            }
+        }
+
+        private void LoadTheaterAirbases<T>() where T : DBEntry, new()
+        {
+            string theaterPath = Path.Combine(BRPaths.DATABASEJSON, "Theaters");
+            string legacyPath = Path.Combine(BRPaths.DATABASEJSON, "TheatersAirbases.json");
+            if (!Directory.Exists(theaterPath))
+            {
+                LoadJSONEntries<T>("TheatersAirbases");
+                return;
+            }
+
+            var folders = Directory.GetDirectories(theaterPath).OrderBy(x => x, StringComparer.OrdinalIgnoreCase).ToArray();
+            if (folders.Length == 0)
+                throw new BriefingRoomRawException($"No theater folders found in {theaterPath}.");
+            foreach (var folder in folders)
+                LoadJSONEntries<T>(Path.Combine(folder, "Airbases.json"));
+
+            if (File.Exists(legacyPath))
+            {
+                BriefingRoom.PrintToLog($"Loading additional legacy airbases from {legacyPath}; grouped entries take precedence.", LogMessageErrorLevel.Warning);
+                LoadJSONEntries<T>(legacyPath, ignoreExisting: true);
+            }
+        }
+
+        private void LoadTheaterSituations<T>() where T : DBEntry, new()
+        {
+            string theaterPath = Path.Combine(BRPaths.DATABASEJSON, "Theaters");
+            string legacyPath = Path.Combine(BRPaths.DATABASEJSON, "Situations");
+            if (!Directory.Exists(theaterPath))
+            {
+                LoadJSONFolderEntries<T>("Situations");
+                return;
+            }
+
+            var groupedFiles = Directory.GetDirectories(theaterPath)
+                .Select(folder => Path.Combine(folder, "Situations"))
+                .Where(Directory.Exists)
+                .SelectMany(folder => Directory.GetFiles(folder, "*.json"));
+            var legacyFiles = Directory.Exists(legacyPath)
+                ? Directory.GetFiles(legacyPath, "*.json")
+                : Array.Empty<string>();
+            if (legacyFiles.Length > 0)
+                BriefingRoom.PrintToLog($"Loading additional legacy situations from {legacyPath}; grouped entries take precedence.", LogMessageErrorLevel.Warning);
+
+            var files = groupedFiles.Select(path => (path, legacy: false))
+                .Concat(legacyFiles.Select(path => (path, legacy: true)))
+                .OrderBy(file => Path.GetFileName(file.path), StringComparer.OrdinalIgnoreCase)
+                .ThenBy(file => file.legacy)
+                .ToArray();
+            if (files.Length == 0)
+                throw new BriefingRoomRawException($"No situations found in {theaterPath} or {legacyPath}.");
+            foreach (var file in files)
+                LoadJSONEntries<T>(file.path, ignoreExisting: file.legacy);
+        }
+
+        internal static (string[] coreFiles, string[] modFiles) DiscoverUnitFiles(string unitsPath, string legacyModsPath)
+        {
+            string corePath = Path.Combine(unitsPath, "Core");
+            string modsPath = Path.Combine(unitsPath, "Mods");
+            if (!Directory.Exists(modsPath) && !Directory.Exists(legacyModsPath))
+                throw new BriefingRoomRawException($"No mod data folder found at {modsPath} or {legacyModsPath}.");
+
+            var files = Directory.Exists(unitsPath)
+                ? Directory.GetFiles(unitsPath, "*.json", SearchOption.AllDirectories)
+                : Array.Empty<string>();
+            var comparison = OperatingSystem.IsWindows() ? StringComparison.OrdinalIgnoreCase : StringComparison.Ordinal;
+            var coreFiles = Directory.Exists(corePath)
+                ? files.Where(path => path.StartsWith(corePath + Path.DirectorySeparatorChar, comparison))
+                    .OrderBy(path => path, StringComparer.Ordinal).ToArray()
+                : null;
+            var modFiles = files.Where(path => path.StartsWith(modsPath + Path.DirectorySeparatorChar, comparison))
+                .Concat(Directory.Exists(legacyModsPath)
+                    ? Directory.GetFiles(legacyModsPath, "*.json", SearchOption.AllDirectories)
+                    : Array.Empty<string>())
+                .ToArray();
+            if (Directory.Exists(modsPath) && Directory.Exists(legacyModsPath))
+                BriefingRoom.PrintToLog($"Loading legacy mod data from {legacyModsPath} after {modsPath}.", LogMessageErrorLevel.Warning);
+            return (coreFiles, modFiles);
+        }
+
+        private void LoadJSONUnitEntries<T>(string dataset, string corePath, string[] coreFiles, string[] modFiles = null) where T : DBEntry, new()
+        {
+            if (coreFiles == null)
+            {
+                LoadJSONEntries<T>(dataset, true);
+            }
+            else
+            {
+                if (File.Exists(Path.Combine(BRPaths.DATABASEJSON, dataset + ".json")))
+                    BriefingRoom.PrintToLog($"Ignoring legacy {dataset}.json because core module data is present.", LogMessageErrorLevel.Warning);
+
+                Type dbType = typeof(DBEntryJSONUnit);
+                var existingIds = DBEntries.TryGetValue(dbType, out var existing)
+                    ? existing.Keys.ToArray()
+                    : Array.Empty<string>();
+                if (LoadJSONGroupedEntries<T>(coreFiles, dataset, true) == 0)
+                    throw new BriefingRoomRawException($"No core unit files found for {dataset} in {corePath}.");
+
+                var loaded = DBEntries[dbType];
+                var reordered = new Dictionary<string, DBEntry>(loaded.Comparer);
+                foreach (var id in existingIds.Concat(loaded.Keys.OrderBy(id => id, StringComparer.Ordinal)))
+                    if (loaded.TryGetValue(id, out var entry))
+                        reordered.TryAdd(id, entry);
+                DBEntries[dbType] = reordered;
+            }
+
+            if (modFiles != null)
+                LoadJSONGroupedEntries<T>(modFiles, dataset, true);
+        }
+
+        private int LoadJSONGroupedEntries<T>(string[] files, string dataset, bool unitType) where T : DBEntry, new()
+        {
+            int count = 0;
+            var comparison = OperatingSystem.IsWindows() ? StringComparison.OrdinalIgnoreCase : StringComparison.Ordinal;
+            foreach (var filePath in files)
+            {
+                if (!string.Equals(Path.GetFileName(filePath), dataset + ".json", comparison))
                     continue;
 
                 LoadJSONEntries<T>(filePath, unitType);
+                count++;
             }
+            return count;
         }
 
         private void LoadCustomUnitEntries<T>(string subDirectory) where T : DBEntry, new()
