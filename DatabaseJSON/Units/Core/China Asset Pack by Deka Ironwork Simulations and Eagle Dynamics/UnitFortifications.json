@@ -1,0 +1,14 @@
+[
+  {
+    "type": "warning_board_a",
+    "displayName": "Warning Board: Spy Cannot Escape!",
+    "module": "China Asset Pack by Deka Ironwork Simulations and Eagle Dynamics",
+    "shapeName": "biaoyu"
+  },
+  {
+    "type": "warning_board_b",
+    "displayName": "Warning Board: Catch Spy!",
+    "module": "China Asset Pack by Deka Ironwork Simulations and Eagle Dynamics",
+    "shapeName": "biaoyu-2"
+  }
+]

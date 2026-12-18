@@ -1,0 +1,92 @@
+[
+  {
+    "type": "345 Excavator",
+    "displayName": "Excavator",
+    "module": "South_Atlantic_Assets",
+    "shapeName": "cat_345L"
+  },
+  {
+    "type": "FarpHide_Dmed",
+    "displayName": "FARP Hide Double Med",
+    "module": "South_Atlantic_Assets",
+    "shapeName": "FarpHide_Dmed"
+  },
+  {
+    "type": "FarpHide_Dsmall",
+    "displayName": "FARP Hide Double Small",
+    "module": "South_Atlantic_Assets",
+    "shapeName": "FarpHide_Dsmall"
+  },
+  {
+    "type": "FarpHide_Med",
+    "displayName": "FARP Hide Single Med",
+    "module": "South_Atlantic_Assets",
+    "shapeName": "FarpHide_Med"
+  },
+  {
+    "type": "FarpHide_small",
+    "displayName": "FARP Hide Single Small",
+    "module": "South_Atlantic_Assets",
+    "shapeName": "FarpHide_small"
+  },
+  {
+    "type": "Nodding_Donkey_Pump",
+    "displayName": "Nodding Donkey Pump",
+    "module": "South_Atlantic_Assets",
+    "shapeName": "Nodding_Donkey"
+  },
+  {
+    "type": "Orca",
+    "displayName": "Orca Whale",
+    "module": "South_Atlantic_Assets",
+    "shapeName": "Orca"
+  },
+  {
+    "type": "Small_LightHouse",
+    "displayName": "Small_LightHouse",
+    "module": "South_Atlantic_Assets",
+    "shapeName": "Small_LightHouse"
+  },
+  {
+    "type": "Stanley_LightHouse",
+    "displayName": "Stanley LightHouse",
+    "module": "South_Atlantic_Assets",
+    "shapeName": "ST_LightHouse"
+  },
+  {
+    "type": "Tower Crane",
+    "displayName": "TowerCrane",
+    "module": "South_Atlantic_Assets",
+    "shapeName": "TowerCrane_01"
+  },
+  {
+    "type": "WindTurbine",
+    "displayName": "Wind Turbine",
+    "module": "South_Atlantic_Assets",
+    "shapeName": "WindTurbine_10"
+  },
+  {
+    "type": "WindTurbine_11",
+    "displayName": "Wind Turbine 2",
+    "module": "South_Atlantic_Assets",
+    "shapeName": "WindTurbine_11"
+  },
+  {
+    "type": "billboard_motorized",
+    "displayName": "Billboard Motorized",
+    "module": "South_Atlantic_Assets",
+    "shapeName": "billboard_motorized"
+  },
+  {
+    "type": "offshore WindTurbine",
+    "displayName": "Offshore Wind Turbine",
+    "module": "South_Atlantic_Assets",
+    "shapeName": "offshore_windturbine"
+  },
+  {
+    "type": "offshore WindTurbine2",
+    "displayName": "Offshore Wind Turbine 2",
+    "module": "South_Atlantic_Assets",
+    "shapeName": "offshore_windturbine2"
+  }
+]

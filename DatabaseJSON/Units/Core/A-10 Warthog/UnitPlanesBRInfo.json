@@ -1,0 +1,31 @@
+[
+  {
+    "type": "A-10A",
+    "families": ["PlaneAttack"],
+    "lowPolly": false,
+    "playerControllable": true,
+    "operators": {
+      "USA": [1970, 2000]
+    }
+  },
+  {
+    "type": "A-10C",
+    "families": ["PlaneAttack"],
+    "lowPolly": false,
+    "playerControllable": true,
+    "operators": {
+      "USA": [2000, 2020],
+      "USAFAggressors": [2000, 2020],
+      "Afghanistan": [2020, 2020]
+    }
+  },
+  {
+    "type": "A-10C_2",
+    "families": ["PlaneAttack"],
+    "lowPolly": false,
+    "playerControllable": true,
+    "operators": {
+      "USA": [2000, 2020]
+    }
+  }
+]

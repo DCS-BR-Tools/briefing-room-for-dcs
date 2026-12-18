@@ -1,0 +1,26 @@
+[
+  {
+    "type": "C-101CC",
+    "families": ["PlaneAttack"],
+    "lowPolly": false,
+    "playerControllable": true,
+    "operators": {
+      "Spain": [1980, 2020],
+      "Jordan": [1980, 2020],
+      "Honduras": [1980, 2020],
+      "Chile": [1980, 2020]
+    }
+  },
+  {
+    "type": "C-101EB",
+    "families": ["PlaneTransport"],
+    "lowPolly": false,
+    "playerControllable": false,
+    "operators": {
+      "Spain": [1980, 2020],
+      "Jordan": [1980, 2020],
+      "Honduras": [1980, 2020],
+      "Chile": [1980, 2020]
+    }
+  }
+]

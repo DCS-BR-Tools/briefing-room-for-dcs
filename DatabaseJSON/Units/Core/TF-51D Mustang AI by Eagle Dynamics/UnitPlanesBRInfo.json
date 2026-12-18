@@ -1,0 +1,32 @@
+[
+  {
+    "type": "TF-51D",
+    "families": ["PlaneTransport"],
+    "lowPolly": false,
+    "playerControllable": false,
+    "operators": {
+      "USA": [1940, 1940],
+      "UK": [1940, 1940],
+      "USAFAggressors": [1940, 1940],
+      "Canada": [1940, 1940],
+      "TheNetherlands": [1940, 1940],
+      "Israel": [1940, 1940],
+      "Abkhazia": [1940, 1940],
+      "Italy": [1940, 1940],
+      "Australia": [1940, 1940],
+      "Switzerland": [1940, 1940],
+      "China": [1940, 1940],
+      "Poland": [1940, 1940],
+      "SouthKorea": [1940, 1940],
+      "Sweden": [1940, 1940],
+      "Philippines": [1940, 1940],
+      "Indonesia": [1940, 1940],
+      "USSR": [1940, 1940],
+      "Russia": [1940, 1940],
+      "SouthAfrica": [1940, 1940],
+      "Cuba": [1940, 1940],
+      "UnitedNationsPeacekeepers": [1940, 1940],
+      "Bolivia": [1940, 1940]
+    }
+  }
+]

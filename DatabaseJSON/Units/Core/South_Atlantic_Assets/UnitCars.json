@@ -1,0 +1,585 @@
+[
+  {
+    "type": "L118_Unit",
+    "category": "Artillery",
+    "paintSchemes": {
+      "0": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "1": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "2": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "3": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "4": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "5": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "6": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "7": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "8": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "9": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "10": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "11": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "12": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "13": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "15": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "16": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "17": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "18": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "19": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "20": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "21": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "22": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "23": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "24": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "25": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "26": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "27": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "28": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "29": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "30": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "31": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "32": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "33": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "34": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "35": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "36": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "37": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "38": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "39": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "40": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "41": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "42": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "43": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "44": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "45": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "46": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "47": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "48": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "49": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "50": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "51": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "52": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "53": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "54": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "55": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "56": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "57": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "58": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "59": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "60": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "61": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "62": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "63": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "64": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "65": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "66": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "67": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "68": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "69": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "70": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "71": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "72": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "73": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "74": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "75": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "76": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "77": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "78": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "79": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "80": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "81": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "82": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "83": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "84": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "85": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "86": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "87": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "88": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "89": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "90": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "91": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "92": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ]
+    },
+    "displayName": "L118 Light Artillery Gun",
+    "module": "South_Atlantic_Assets",
+    "shape": "L118_Unit",
+    "detectionRange": 17500,
+    "threatRange": 17200
+  },
+  {
+    "type": "LARC-V",
+    "category": "Unarmed",
+    "paintSchemes": {},
+    "displayName": "Truck LARC-V",
+    "module": "South_Atlantic_Assets",
+    "shape": "LARC-V",
+    "detectionRange": 500,
+    "threatRange": 0
+  },
+  {
+    "type": "tacr2a",
+    "category": "Unarmed",
+    "paintSchemes": {},
+    "displayName": "Firefighter RAF Rescue",
+    "module": "South_Atlantic_Assets",
+    "shape": "tacr2a",
+    "detectionRange": 0,
+    "threatRange": 0
+  }
+]

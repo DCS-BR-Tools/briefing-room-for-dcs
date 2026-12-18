@@ -1,0 +1,82 @@
+[
+  {
+    "type": "Coach a passenger",
+    "category": "Carriage",
+    "paintSchemes": {},
+    "displayName": "Rwy. Passenger Car",
+    "module": "RailwayObjectsPack",
+    "shape": "wagon-pass",
+    "detectionRange": 0,
+    "threatRange": 0
+  },
+  {
+    "type": "Coach a platform",
+    "category": "Carriage",
+    "paintSchemes": {},
+    "displayName": "Rwy. Coach Platform",
+    "module": "RailwayObjectsPack",
+    "shape": "wagon-platforma",
+    "detectionRange": 0,
+    "threatRange": 0
+  },
+  {
+    "type": "Coach a tank blue",
+    "category": "Carriage",
+    "paintSchemes": {},
+    "displayName": "Rwy. Tank Car blue",
+    "module": "RailwayObjectsPack",
+    "shape": "wagon-cisterna_blue",
+    "detectionRange": 0,
+    "threatRange": 0
+  },
+  {
+    "type": "Coach a tank yellow",
+    "category": "Carriage",
+    "paintSchemes": {},
+    "displayName": "Rwy. Tank Car yellow",
+    "module": "RailwayObjectsPack",
+    "shape": "wagon-cisterna_yellow",
+    "detectionRange": 0,
+    "threatRange": 0
+  },
+  {
+    "type": "Coach cargo",
+    "category": "Carriage",
+    "paintSchemes": {},
+    "displayName": "Rwy. Freight Van",
+    "module": "RailwayObjectsPack",
+    "shape": "wagon-gruz",
+    "detectionRange": 0,
+    "threatRange": 0
+  },
+  {
+    "type": "Coach cargo open",
+    "category": "Carriage",
+    "paintSchemes": {},
+    "displayName": "Rwy. Open Wagon",
+    "module": "RailwayObjectsPack",
+    "shape": "wagon-gruz-otkr",
+    "detectionRange": 0,
+    "threatRange": 0
+  },
+  {
+    "type": "Electric locomotive",
+    "category": "Locomotive",
+    "paintSchemes": {},
+    "displayName": "Rwy. Loco VL80 Electric",
+    "module": "RailwayObjectsPack",
+    "shape": "elektrowoz",
+    "detectionRange": 0,
+    "threatRange": 0
+  },
+  {
+    "type": "Locomotive",
+    "category": "Locomotive",
+    "paintSchemes": {},
+    "displayName": "Rwy. Loco CHME3T",
+    "module": "RailwayObjectsPack",
+    "shape": "teplowoz",
+    "detectionRange": 0,
+    "threatRange": 0
+  }
+]

@@ -1,0 +1,213 @@
+[
+  {
+    "type": "Dry-cargo ship-1",
+    "displayName": "Bulker Yakushev",
+    "shape": "barge-2",
+    "detectionRange": 0,
+    "threatRange": 0
+  },
+  {
+    "type": "Dry-cargo ship-2",
+    "displayName": "Cargo Ivanov",
+    "shape": "barge-1",
+    "detectionRange": 0,
+    "threatRange": 0
+  },
+  {
+    "type": "ELNYA",
+    "displayName": "Tanker Elnya 160",
+    "shape": "elnya",
+    "detectionRange": 0,
+    "threatRange": 0
+  },
+  {
+    "type": "IMPROVED_KILO",
+    "displayName": "SSK 636 Improved Kilo",
+    "shape": "kilo_636",
+    "detectionRange": 0,
+    "threatRange": 0
+  },
+  {
+    "type": "KILO",
+    "displayName": "SSK 877V Kilo",
+    "shape": "kilo",
+    "detectionRange": 0,
+    "threatRange": 0
+  },
+  {
+    "type": "KUZNECOW",
+    "displayName": "CV 1143.5 Admiral Kuznetsov",
+    "categories": [
+      {
+        "name": "AircraftCarrier"
+      },
+      {
+        "name": "AircraftCarrier With Tramplin"
+      },
+      {
+        "name": "Armed Ship"
+      },
+      {
+        "name": "AircraftCarrier With Arresting Gear"
+      }
+    ],
+    "shape": "kuznecow",
+    "helicopterStorage": 12,
+    "planeStorage": 24,
+    "detectionRange": 25000,
+    "threatRange": 12000
+  },
+  {
+    "type": "MOLNIYA",
+    "displayName": "Corvette 1241.1 Molniya",
+    "categories": [
+      {
+        "name": "Armed Ship"
+      }
+    ],
+    "shape": "molniya",
+    "detectionRange": 21000,
+    "threatRange": 2000
+  },
+  {
+    "type": "MOSCOW",
+    "displayName": "Cruiser 1164 Moskva",
+    "categories": [
+      {
+        "name": "Armed Ship"
+      },
+      {
+        "name": "HelicopterCarrier"
+      }
+    ],
+    "shape": "moscow",
+    "helicopterStorage": 1,
+    "detectionRange": 160000,
+    "threatRange": 75000
+  },
+  {
+    "type": "NEUSTRASH",
+    "displayName": "Frigate 11540 Neustrashimy",
+    "categories": [
+      {
+        "name": "Armed Ship"
+      },
+      {
+        "name": "HelicopterCarrier"
+      }
+    ],
+    "shape": "neustrash",
+    "helicopterStorage": 1,
+    "detectionRange": 27000,
+    "threatRange": 12000
+  },
+  {
+    "type": "PERRY",
+    "displayName": "FFG Oliver Hazard Perry",
+    "categories": [
+      {
+        "name": "Armed Ship"
+      },
+      {
+        "name": "HelicopterCarrier"
+      }
+    ],
+    "shape": "perry",
+    "helicopterStorage": 2,
+    "detectionRange": 150000,
+    "threatRange": 100000
+  },
+  {
+    "type": "PIOTR",
+    "displayName": "Battlecruiser 1144.2 Pyotr Velikiy",
+    "categories": [
+      {
+        "name": "Armed Ship"
+      },
+      {
+        "name": "HelicopterCarrier"
+      }
+    ],
+    "shape": "Piotr_Velikiy",
+    "helicopterStorage": 1,
+    "detectionRange": 250000,
+    "threatRange": 190000
+  },
+  {
+    "type": "REZKY",
+    "displayName": "Frigate 1135M Rezky",
+    "categories": [
+      {
+        "name": "Armed Ship"
+      }
+    ],
+    "shape": "rezky",
+    "detectionRange": 30000,
+    "threatRange": 16000
+  },
+  {
+    "type": "SOM",
+    "displayName": "SSK 641B Tango",
+    "shape": "som",
+    "detectionRange": 0,
+    "threatRange": 0
+  },
+  {
+    "type": "TICONDEROG",
+    "displayName": "CG Ticonderoga",
+    "categories": [
+      {
+        "name": "Armed Ship"
+      },
+      {
+        "name": "HelicopterCarrier"
+      }
+    ],
+    "shape": "ticonderoga",
+    "helicopterStorage": 2,
+    "detectionRange": 150000,
+    "threatRange": 100000
+  },
+  {
+    "type": "VINSON",
+    "displayName": "CVN-70 Carl Vinson",
+    "categories": [
+      {
+        "name": "AircraftCarrier"
+      },
+      {
+        "name": "AircraftCarrier With Catapult"
+      },
+      {
+        "name": "Armed Ship"
+      },
+      {
+        "name": "AircraftCarrier With Arresting Gear"
+      }
+    ],
+    "shape": "vinson",
+    "helicopterStorage": 6,
+    "planeStorage": 72,
+    "detectionRange": 30000,
+    "threatRange": 15000
+  },
+  {
+    "type": "ZWEZDNY",
+    "displayName": "Boat Zvezdny type",
+    "shape": "zwezdny",
+    "detectionRange": 0,
+    "threatRange": 0
+  },
+  {
+    "type": "speedboat",
+    "displayName": "Boat Armed Hi-speed",
+    "categories": [
+      {
+        "name": "Armed Ship"
+      }
+    ],
+    "shape": "Patrol_Boat",
+    "detectionRange": 5000,
+    "threatRange": 1000
+  }
+]

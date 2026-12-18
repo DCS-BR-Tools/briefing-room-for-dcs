@@ -1,0 +1,139 @@
+[
+  {
+    "type": "CVN_71",
+    "displayName": "CVN-71 Theodore Roosevelt",
+    "categories": [
+      {
+        "name": "AircraftCarrier"
+      },
+      {
+        "name": "AircraftCarrier With Catapult"
+      },
+      {
+        "name": "Armed Ship"
+      },
+      {
+        "name": "AircraftCarrier With Arresting Gear"
+      }
+    ],
+    "module": "USS_Nimitz",
+    "shape": "Nimitz_CVN_71",
+    "helicopterStorage": 6,
+    "planeStorage": 72,
+    "detectionRange": 50000,
+    "threatRange": 25000
+  },
+  {
+    "type": "CVN_72",
+    "displayName": "CVN-72 Abraham Lincoln",
+    "categories": [
+      {
+        "name": "AircraftCarrier"
+      },
+      {
+        "name": "AircraftCarrier With Catapult"
+      },
+      {
+        "name": "Armed Ship"
+      },
+      {
+        "name": "AircraftCarrier With Arresting Gear"
+      }
+    ],
+    "module": "USS_Nimitz",
+    "shape": "Nimitz_CVN_72",
+    "helicopterStorage": 6,
+    "planeStorage": 72,
+    "detectionRange": 50000,
+    "threatRange": 25000
+  },
+  {
+    "type": "CVN_73",
+    "displayName": "CVN-73 George Washington",
+    "categories": [
+      {
+        "name": "AircraftCarrier"
+      },
+      {
+        "name": "AircraftCarrier With Catapult"
+      },
+      {
+        "name": "Armed Ship"
+      },
+      {
+        "name": "AircraftCarrier With Arresting Gear"
+      }
+    ],
+    "module": "USS_Nimitz",
+    "shape": "Nimitz_CVN_73",
+    "helicopterStorage": 6,
+    "planeStorage": 72,
+    "detectionRange": 50000,
+    "threatRange": 25000
+  },
+  {
+    "type": "CVN_75",
+    "displayName": "CVN-75 Harry S. Truman",
+    "categories": [
+      {
+        "name": "AircraftCarrier"
+      },
+      {
+        "name": "AircraftCarrier With Catapult"
+      },
+      {
+        "name": "Armed Ship"
+      },
+      {
+        "name": "AircraftCarrier With Arresting Gear"
+      }
+    ],
+    "module": "USS_Nimitz",
+    "shape": "Nimitz_CVN_75",
+    "helicopterStorage": 6,
+    "planeStorage": 72,
+    "detectionRange": 50000,
+    "threatRange": 25000
+  },
+  {
+    "type": "Stennis",
+    "displayName": "CVN-74 John C. Stennis",
+    "categories": [
+      {
+        "name": "AircraftCarrier"
+      },
+      {
+        "name": "AircraftCarrier With Catapult"
+      },
+      {
+        "name": "Armed Ship"
+      },
+      {
+        "name": "AircraftCarrier With Arresting Gear"
+      }
+    ],
+    "module": "USS_Nimitz",
+    "shape": "nimitz_cvn_74",
+    "helicopterStorage": 6,
+    "planeStorage": 72,
+    "detectionRange": 50000,
+    "threatRange": 25000
+  },
+  {
+    "type": "USS_Arleigh_Burke_IIa",
+    "displayName": "DDG Arleigh Burke IIa",
+    "categories": [
+      {
+        "name": "Armed Ship"
+      },
+      {
+        "name": "HelicopterCarrier"
+      }
+    ],
+    "module": "USS_Nimitz",
+    "shape": "Arleigh_Burke_IIa",
+    "helicopterStorage": 2,
+    "detectionRange": 150000,
+    "threatRange": 100000
+  }
+]

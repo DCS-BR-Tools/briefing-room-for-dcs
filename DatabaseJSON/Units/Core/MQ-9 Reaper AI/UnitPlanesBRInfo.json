@@ -1,0 +1,20 @@
+[
+  {
+    "type": "MQ-9 Reaper",
+    "families": ["PlaneDrone", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": false,
+    "operators": {
+      "USA": [2000, 2020],
+      "UK": [2000, 2020],
+      "France": [2000, 2020],
+      "USAFAggressors": [2000, 2020],
+      "Spain": [2000, 2020],
+      "TheNetherlands": [2000, 2020],
+      "Italy": [2000, 2020],
+      "Australia": [2000, 2020],
+      "India": [2000, 2020],
+      "UnitedNationsPeacekeepers": [2000, 2020]
+    }
+  }
+]

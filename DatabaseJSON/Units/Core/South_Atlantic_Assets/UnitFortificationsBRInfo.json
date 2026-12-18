@@ -1,0 +1,107 @@
+[
+  {
+    "type": "345 Excavator",
+    "families": ["StaticStructureCivilian"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "FarpHide_Dmed",
+    "families": ["StaticStructureMilitary"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": true
+  },
+  {
+    "type": "FarpHide_Dsmall",
+    "families": ["StaticStructureMilitary"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": true
+  },
+  {
+    "type": "FarpHide_Med",
+    "families": ["StaticStructureMilitary"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": true
+  },
+  {
+    "type": "FarpHide_small",
+    "families": ["StaticStructureMilitary"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": true
+  },
+  {
+    "type": "Nodding_Donkey_Pump",
+    "families": ["StaticStructureProduction"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "Orca",
+    "families": ["StaticStructureCivilian"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "Small_LightHouse",
+    "families": ["StaticStructureCivilian"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "Stanley_LightHouse",
+    "families": ["StaticStructureCivilian"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "Tower Crane",
+    "families": ["StaticStructureCivilian"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "WindTurbine",
+    "families": ["StaticStructureProduction"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "WindTurbine_11",
+    "families": ["StaticStructureProduction"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "billboard_motorized",
+    "families": ["StaticStructureCivilian"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "offshore WindTurbine",
+    "families": ["StaticStructureOffshore"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "offshore WindTurbine2",
+    "families": ["StaticStructureOffshore"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+        "type": "FARP",
+        "families": [
+            "FOB"
+        ],
+        "lowPolly": false,
+        "immovable": false
+    },
+  {
+        "type": "SINGLE_HELIPAD",
+        "families": [
+            "FOB"
+        ],
+        "lowPolly": true,
+        "immovable": false
+    }
+]

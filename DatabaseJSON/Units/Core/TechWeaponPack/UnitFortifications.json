@@ -1,0 +1,20 @@
+[
+  {
+    "type": "FlagPole",
+    "displayName": "Flag Pole",
+    "module": "TechWeaponPack",
+    "shapeName": "FlagPoleStatic"
+  },
+  {
+    "type": "container_20ft",
+    "displayName": "Container 20ft",
+    "module": "TechWeaponPack",
+    "shapeName": "container_20ft"
+  },
+  {
+    "type": "container_40ft",
+    "displayName": "Container 40ft",
+    "module": "TechWeaponPack",
+    "shapeName": "container_40ft"
+  }
+]

@@ -1,0 +1,9 @@
+[
+  {
+    "type": "Beer Bomb",
+    "families": ["StaticDecorative"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  }
+]

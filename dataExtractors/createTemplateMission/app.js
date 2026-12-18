@@ -5,7 +5,7 @@ const unit = fs.readFileSync('./unit.lua', 'utf8')
 const groupLua = fs.readFileSync('./group.lua', 'utf8')
 
 const map = process.argv[2];
-const templateLocations = JSON.parse(fs.readFileSync(`../../DatabaseJSON/TheaterTemplateLocations/${map}.json`, 'utf8'))
+const templateLocations = JSON.parse(fs.readFileSync(`../../DatabaseJSON/Theaters/${map}/TemplateLocations.json`, 'utf8'))
 
 
 

@@ -1,0 +1,23 @@
+[
+  {
+    "type": "LHA_Tarawa",
+    "displayName": "LHA-1 Tarawa",
+    "categories": [
+      {
+        "name": "AircraftCarrier"
+      },
+      {
+        "name": "AircraftCarrier With Tramplin"
+      },
+      {
+        "name": "Armed Ship"
+      }
+    ],
+    "module": "AV-8B N/A AI by RAZBAM Sims",
+    "shape": "LHA_Tarawa",
+    "helicopterStorage": 36,
+    "planeStorage": 40,
+    "detectionRange": 150000,
+    "threatRange": 20000
+  }
+]

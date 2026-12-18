@@ -1,0 +1,46 @@
+[
+  {
+    "type": "MiG-15bis",
+    "families": ["PlaneFighter", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": true,
+    "operators": {
+      "Bulgaria": [1950, 1970],
+      "China": [1950, 1980],
+      "Egypt": [1950, 1980],
+      "Hungary": [1950, 1970],
+      "Poland": [1950, 1990],
+      "Romania": [1950, 1990],
+      "Syria": [1950, 1970],
+      "USSR": [1950, 1970],
+      "Algeria": [1960, 1990],
+      "Cuba": [1960, 1980],
+      "GDR": [1950, 1970],
+      "Morocco": [1950, 1970],
+      "NorthKorea": [1950, 2020],
+      "Russia": [1950, 1970]
+    }
+  },
+  {
+    "type": "MiG-15bis_FC",
+    "families": ["PlaneFighter", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": true,
+    "operators": {
+      "Bulgaria": [1950, 1970],
+      "China": [1950, 1980],
+      "Egypt": [1950, 1980],
+      "Hungary": [1950, 1970],
+      "Poland": [1950, 1990],
+      "Romania": [1950, 1990],
+      "Syria": [1950, 1970],
+      "USSR": [1950, 1970],
+      "Algeria": [1960, 1990],
+      "Cuba": [1960, 1980],
+      "GDR": [1950, 1970],
+      "Morocco": [1950, 1970],
+      "NorthKorea": [1950, 2020],
+      "Russia": [1950, 1970]
+    }
+  }
+]

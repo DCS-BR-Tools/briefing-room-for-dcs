@@ -1,0 +1,549 @@
+[
+  {
+    "type": "BMP-3",
+    "families": ["VehicleAPC"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Russia": [1980, 2020],
+      "Ukraine": [1980, 2020],
+      "Belarus": [1980, 2020],
+      "Iraq": [2020, 2020],
+      "Kazakhstan": [1980, 2020],
+      "SouthKorea": [1990, 2020],
+      "Venezuela": [2010, 2020],
+      "Indonesia": [2010, 2020],
+      "USSR": [1980, 2020],
+      "Kuwait": [1990, 2020],
+      "UnitedArabEmirates": [1990, 2020],
+      "UnitedNationsPeacekeepers": [1980, 2020],
+      "Cyprus": [1990, 2020]
+    }
+  },
+  {
+    "type": "CHAP_9K720_Cluster",
+    "families": ["VehicleMissile"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Russia": [2000, 2020],
+      "Algeria": [2010, 2020],
+      "Belarus": [2020, 2020]
+    }
+  },
+  {
+    "type": "CHAP_9K720_HE",
+    "families": ["VehicleMissile"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Russia": [2000, 2020],
+      "Algeria": [2010, 2020],
+      "Belarus": [2020, 2020]
+    }
+  },
+  {
+    "type": "CHAP_Atlet",
+    "families": ["VehicleTransport"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Russia": [2020, 2020]
+    }
+  },
+  {
+    "type": "CHAP_BMD2",
+    "families": ["VehicleAPC"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "USSR": [1980, 2020],
+      "Ukraine": [1990, 2020],
+      "Russia": [1980, 2020]
+    }
+  },
+  {
+    "type": "CHAP_BMP3_ERA",
+    "families": ["VehicleAPC"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Russia": [2020, 2020],
+      "UnitedArabEmirates": [2020, 2020]
+    }
+  },
+  {
+    "type": "CHAP_BMPT",
+    "families": ["VehicleMBT"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Algeria": [2010, 2020],
+      "Kazakhstan": [2010, 2020],
+      "Russia": [2010, 2020]
+    }
+  },
+  {
+    "type": "CHAP_FV101",
+    "families": ["VehicleAPC"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "UK": [1970, 1990],
+      "Belgium": [1970, 1990],
+      "Ukraine": [2020, 2020],
+      "Jordan": [1970, 2020],
+      "Nigeria": [1990, 2020],
+      "Honduras": [1990, 2020],
+      "UnitedNationsPeacekeepers": [2000, 2020],
+      "Iran": [1970, 2020],
+      "Chile": [1970, 2020],
+      "Indonesia": [1970, 2020],
+      "Oman": [1970, 2020],
+      "Philippines": [1970, 2020],
+      "Thailand": [1990, 2020],
+      "UnitedArabEmirates": [1970, 2020],
+      "Venezuela": [1970, 2020],
+      "Kuwait": [1970, 2010],
+      "Spain": [1970, 2000]
+    }
+  },
+  {
+    "type": "CHAP_FV107",
+    "families": ["VehicleAPC"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "UK": [1970, 2020],
+      "Belgium": [1970, 2000],
+      "Ukraine": [2020, 2020],
+      "Jordan": [1970, 2020],
+      "Nigeria": [1990, 2020],
+      "Honduras": [1990, 2020],
+      "UnitedNationsPeacekeepers": [2000, 2020]
+    }
+  },
+  {
+    "type": "CHAP_HX77",
+    "families": ["VehicleTransport"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Austria": [2000, 2020],
+      "Australia": [2000, 2020],
+      "Canada": [2000, 2020],
+      "Denmark": [2000, 2020],
+      "Egypt": [2000, 2020],
+      "Germany": [2000, 2020],
+      "Finland": [2000, 2020],
+      "Hungary": [2000, 2020],
+      "Japan": [2000, 2020],
+      "Norway": [2000, 2020],
+      "SaudiArabia": [2000, 2020],
+      "Slovakia": [2000, 2020],
+      "Slovenia": [2000, 2020],
+      "Thailand": [2000, 2020],
+      "Turkey": [2000, 2020],
+      "UnitedArabEmirates": [2000, 2020],
+      "UnitedNationsPeacekeepers": [2000, 2020],
+      "Ukraine": [2010, 2020],
+      "UK": [2000, 2020]
+    }
+  },
+  {
+    "type": "CHAP_HX81_Tractor",
+    "families": ["VehicleTransport"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Austria": [2000, 2020],
+      "Australia": [2000, 2020],
+      "Canada": [2000, 2020],
+      "Denmark": [2000, 2020],
+      "Egypt": [2000, 2020],
+      "Germany": [2000, 2020],
+      "Finland": [2000, 2020],
+      "Hungary": [2000, 2020],
+      "Japan": [2000, 2020],
+      "Norway": [2000, 2020],
+      "SaudiArabia": [2000, 2020],
+      "Slovakia": [2000, 2020],
+      "Slovenia": [2000, 2020],
+      "Thailand": [2000, 2020],
+      "Turkey": [2000, 2020],
+      "UnitedArabEmirates": [2000, 2020],
+      "UnitedNationsPeacekeepers": [2000, 2020],
+      "Ukraine": [2010, 2020],
+      "UK": [2000, 2020]
+    }
+  },
+  {
+    "type": "CHAP_IRISTSLM_CP",
+    "families": ["VehicleSAMMedium", "VehicleSAMCmd"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Egypt": [2000, 2020],
+      "Sweden": [2000, 2020],
+      "Ukraine": [2020, 2020],
+      "Germany": [2000, 2020],
+      "Norway": [2000, 2020]
+    }
+  },
+  {
+    "type": "CHAP_IRISTSLM_LN",
+    "families": ["VehicleSAMMedium", "VehicleStatic", "VehicleSAMLauncher"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Egypt": [2000, 2020],
+      "Sweden": [2000, 2020],
+      "Ukraine": [2020, 2020],
+      "Germany": [2000, 2020],
+      "Norway": [2000, 2020]
+    }
+  },
+  {
+    "type": "CHAP_IRISTSLM_STR",
+    "families": [
+      "VehicleSAMMedium",
+      "VehicleStatic",
+      "VehicleSAMsr",
+      "VehicleSAMtr"
+    ],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Egypt": [2000, 2020],
+      "Sweden": [2000, 2020],
+      "Ukraine": [2020, 2020],
+      "Germany": [2000, 2020],
+      "Norway": [2000, 2020]
+    }
+  },
+  {
+    "type": "CHAP_M1083",
+    "families": ["VehicleTransport"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Afghanistan": [2000, 2020],
+      "Argentina": [1970, 2020],
+      "Canada": [1970, 2020],
+      "Greece": [1970, 2020],
+      "Iraq": [2010, 2020],
+      "Israel": [2010, 2020],
+      "Jordan": [2000, 2020],
+      "Kuwait": [1960, 2020],
+      "Lebanon": [2020, 2020],
+      "Poland": [1970, 2020],
+      "Romania": [1970, 2020],
+      "SaudiArabia": [1970, 2020],
+      "SouthKorea": [1970, 2020],
+      "Thailand": [1990, 2020],
+      "Tunisia": [1970, 2020],
+      "UnitedArabEmirates": [1970, 2020],
+      "USA": [1960, 2020],
+      "USAFAggressors": [2000, 2020],
+      "UnitedNationsPeacekeepers": [2000, 2020],
+      "Ukraine": [2020, 2020]
+    }
+  },
+  {
+    "type": "CHAP_M1130",
+    "families": ["VehicleAPC"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "USA": [2000, 2020],
+      "USAFAggressors": [2000, 2020],
+      "UnitedNationsPeacekeepers": [2000, 2020]
+    }
+  },
+  {
+    "type": "CHAP_M1296",
+    "families": ["VehicleAPC"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "USA": [2010, 2020]
+    }
+  },
+  {
+    "type": "CHAP_M142_ATACMS_M39A1",
+    "families": ["VehicleArtillery", "VehicleMissile"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "USA": [2010, 2020],
+      "Ukraine": [2020, 2020]
+    }
+  },
+  {
+    "type": "CHAP_M142_ATACMS_M48",
+    "families": ["VehicleArtillery", "VehicleMissile"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "USA": [2010, 2020],
+      "Ukraine": [2020, 2020]
+    }
+  },
+  {
+    "type": "CHAP_M142_GMLRS_M30",
+    "families": ["VehicleArtillery"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "USA": [2000, 2020],
+      "Ukraine": [2020, 2020]
+    }
+  },
+  {
+    "type": "CHAP_M142_GMLRS_M31",
+    "families": ["VehicleArtillery"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "USA": [2000, 2020],
+      "Ukraine": [2020, 2020]
+    }
+  },
+  {
+    "type": "CHAP_MATV",
+    "families": ["VehicleTransport"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "USA": [2000, 2020],
+      "Ukraine": [2020, 2020]
+    }
+  },
+  {
+    "type": "CHAP_PGZ09",
+    "families": ["VehicleAAA"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "China": [2000, 2020]
+    }
+  },
+  {
+    "type": "CHAP_PantsirS1",
+    "families": ["VehicleSAMShort"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Russia": [2010, 2020]
+    }
+  },
+  {
+    "type": "CHAP_SLT50_Tractor",
+    "families": ["VehicleTransport"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Germany": [1970, 2020],
+      "Poland": [2000, 2020],
+      "Iraq": [2000, 2020],
+      "Sudan": [2000, 2020]
+    }
+  },
+  {
+    "type": "CHAP_SLT50_Trailer",
+    "families": ["VehicleStatic"],
+    "lowPolly": false,
+    "immovable": true,
+    "operators": {
+      "Germany": [1970, 2020],
+      "Poland": [2000, 2020],
+      "Iraq": [2000, 2020],
+      "Sudan": [2000, 2020]
+    }
+  },
+  {
+    "type": "CHAP_T64BV",
+    "families": ["VehicleMBT"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Ukraine": [2010, 2020]
+    }
+  },
+  {
+    "type": "CHAP_T84OplotM",
+    "families": ["VehicleMBT"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Ukraine": [2010, 2020]
+    }
+  },
+  {
+    "type": "CHAP_T90M",
+    "families": ["VehicleMBT"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Russia": [2010, 2020]
+    }
+  },
+  {
+    "type": "CHAP_TOS1A",
+    "families": ["VehicleArtillery"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Algeria": [2010, 2020],
+      "Iraq": [2010, 2020],
+      "Kazakhstan": [2010, 2020],
+      "Russia": [1980, 2020],
+      "USSR": [1980, 2020],
+      "SaudiArabia": [2010, 2020],
+      "Ukraine": [2010, 2020]
+    }
+  },
+  {
+    "type": "CHAP_Titan",
+    "families": ["VehicleTransport"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Russia": [2020, 2020]
+    }
+  },
+  {
+    "type": "CHAP_TorM2",
+    "families": ["VehicleSAMShort"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Russia": [2000, 2020]
+    }
+  },
+  {
+    "type": "CHAP_Ural4320_ZU232",
+    "families": ["VehicleAAA"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Russia": [1960, 2020],
+      "Ukraine": [1960, 2020],
+      "Georgia": [1960, 2020],
+      "Abkhazia": [1960, 2020],
+      "SouthOssetia": [2010, 2020],
+      "Belarus": [1960, 2020],
+      "China": [1960, 2020],
+      "Egypt": [1960, 2020],
+      "Finland": [1960, 2020],
+      "Hungary": [1960, 2020],
+      "India": [1960, 2020],
+      "Kazakhstan": [1960, 2020],
+      "Pakistan": [1960, 2020],
+      "Poland": [1960, 2020],
+      "Serbia": [1960, 2020],
+      "Syria": [1960, 2020],
+      "Yemen": [1960, 2020],
+      "Vietnam": [1960, 2020],
+      "Venezuela": [1960, 2020],
+      "Libya": [1960, 2020],
+      "Indonesia": [1960, 2020],
+      "Ethiopia": [1960, 2020],
+      "USSR": [1960, 2020],
+      "Algeria": [1960, 2020],
+      "Cuba": [1960, 2020],
+      "GDR": [1960, 2020],
+      "Lebanon": [1960, 2020],
+      "UnitedNationsPeacekeepers": [1960, 2020],
+      "Cyprus": [1960, 2020],
+      "Iran": [1960, 2020],
+      "Iraq": [1960, 2020],
+      "Morocco": [1960, 2020],
+      "SouthAfrica": [1960, 2020]
+    }
+  },
+  {
+    "type": "CHAP_UralTyphoon",
+    "families": ["VehicleTransport"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Russia": [2010, 2020]
+    }
+  },
+  {
+    "type": "CHAP_ZIL131",
+    "families": ["VehicleTransport"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Russia": [1970, 1990],
+      "Ukraine": [1970, 2020],
+      "USAFAggressors": [1960, 2020],
+      "Georgia": [1970, 2020],
+      "Insurgents": [1960, 2020],
+      "Abkhazia": [1960, 2020],
+      "SouthOssetia": [1960, 2020],
+      "Belarus": [1980, 2020],
+      "Kazakhstan": [1970, 2020],
+      "Serbia": [2000, 2020],
+      "Syria": [1970, 2020],
+      "USSR": [1960, 2020],
+      "Algeria": [1980, 2020],
+      "Cuba": [1970, 2020],
+      "GDR": [1970, 1990],
+      "UnitedNationsPeacekeepers": [1960, 2020],
+      "Bolivia": [1960, 2020]
+    }
+  },
+  {
+    "type": "CHAP_ZIL131_Kung",
+    "families": ["VehicleTransport"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "Russia": [1960, 2020],
+      "Ukraine": [1960, 2020],
+      "USAFAggressors": [1960, 2020],
+      "Georgia": [1960, 2020],
+      "Insurgents": [1960, 2020],
+      "Abkhazia": [1960, 2020],
+      "SouthOssetia": [1960, 2020],
+      "Belarus": [1960, 2020],
+      "Kazakhstan": [1960, 2020],
+      "Serbia": [1960, 2020],
+      "USSR": [1960, 2020],
+      "Algeria": [1960, 2020],
+      "Cuba": [1960, 2020],
+      "GDR": [1960, 2020],
+      "UnitedNationsPeacekeepers": [1960, 2020],
+      "Bolivia": [1960, 2020],
+      "Afghanistan": [1970, 2020]
+    }
+  },
+  {
+    "type": "CHAP_ZTQ15",
+    "families": ["VehicleMBT"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "China": [2010, 2020]
+    }
+  },
+  {
+    "type": "T-90",
+    "families": ["VehicleMBT"],
+    "lowPolly": false,
+    "immovable": false,
+    "operators": {
+      "USSR": [1990, 2020],
+      "Russia": [1990, 2020],
+      "India": [2000, 2020],
+      "Iraq": [2020, 2020],
+      "Syria": [2010, 2020],
+      "Vietnam": [2010, 2020],
+      "Algeria": [2000, 2020],
+      "UnitedNationsPeacekeepers": [1990, 2020]
+    }
+  }
+]

@@ -1,0 +1,177 @@
+[
+  {
+    "type": "Belgian gate",
+    "families": ["StaticDecorative"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": true
+  },
+  {
+    "type": "Concertina wire",
+    "families": ["StaticDecorative"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": true
+  },
+  {
+    "type": "Czech hedgehogs 1",
+    "families": ["StaticDecorative"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": true
+  },
+  {
+    "type": "Czech hedgehogs 2",
+    "families": ["StaticDecorative"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": true
+  },
+  {
+    "type": "Dragonteeth 1",
+    "families": ["StaticDecorative"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": true
+  },
+  {
+    "type": "Dragonteeth 2",
+    "families": ["StaticDecorative"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": true
+  },
+  {
+    "type": "Dragonteeth 3",
+    "families": ["StaticDecorative"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": true
+  },
+  {
+    "type": "Dragonteeth 4",
+    "families": ["StaticDecorative"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": true
+  },
+  {
+    "type": "Dragonteeth 5",
+    "families": ["StaticDecorative"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": true
+  },
+  {
+    "type": "Fire Control Bunker",
+    "families": ["StaticStructureMilitary"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": true
+  },
+  {
+    "type": "Freya_Shelter_Brick",
+    "families": ["StaticStructureMilitary"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": true
+  },
+  {
+    "type": "Freya_Shelter_Concrete",
+    "families": ["StaticStructureMilitary"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": true
+  },
+  {
+    "type": "Haystack 1",
+    "families": ["StaticDecorative"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": true
+  },
+  {
+    "type": "Haystack 2",
+    "families": ["StaticDecorative"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": true
+  },
+  {
+    "type": "Haystack 3",
+    "families": ["StaticDecorative"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": true
+  },
+  {
+    "type": "Haystack 4",
+    "families": ["StaticDecorative"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": true
+  },
+  {
+    "type": "Hemmkurvenhindernis",
+    "families": ["StaticStructureMilitary"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": true
+  },
+  {
+    "type": "Log posts 1",
+    "families": ["StaticDecorative"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": true
+  },
+  {
+    "type": "Log posts 2",
+    "families": ["StaticDecorative"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": true
+  },
+  {
+    "type": "Log posts 3",
+    "families": ["StaticDecorative"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": true
+  },
+  {
+    "type": "Log ramps 1",
+    "families": ["StaticDecorative"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": true
+  },
+  {
+    "type": "Log ramps 2",
+    "families": ["StaticDecorative"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": true
+  },
+  {
+    "type": "Log ramps 3",
+    "families": ["StaticDecorative"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": true
+  },
+  {
+    "type": "Siegfried Line",
+    "families": ["StaticStructureMilitary"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": true
+  },
+  {
+    "type": "Tetrahydra",
+    "families": ["StaticStructureMilitary"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": true
+  }
+]

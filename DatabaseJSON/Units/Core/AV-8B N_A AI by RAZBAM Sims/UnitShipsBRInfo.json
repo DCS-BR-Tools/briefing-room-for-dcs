@@ -1,0 +1,14 @@
+[
+  {
+        "type": "LHA_Tarawa",
+        "families": [
+            "ShipCarrierSTOVL"
+        ],
+        "lowPolly": false,
+        "immovable": false,
+        "operators": {
+            "USA": [1970, 2020],
+            "UnitedNationsPeacekeepers": [1970, 2020]
+        }
+    }
+]

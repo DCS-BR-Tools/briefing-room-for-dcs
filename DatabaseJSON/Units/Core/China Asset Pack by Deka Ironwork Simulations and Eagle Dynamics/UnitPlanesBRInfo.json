@@ -1,0 +1,71 @@
+[
+  {
+    "type": "Falcon_Gyrocopter",
+    "families": ["PlaneAttack"],
+    "lowPolly": false,
+    "playerControllable": false,
+    "operators": {
+      "China": [2010, 2020]
+    }
+  },
+  {
+    "type": "H-6J",
+    "families": ["PlaneBomber"],
+    "lowPolly": false,
+    "playerControllable": false,
+    "operators": {
+      "UnitedNationsPeacekeepers": [1980, 1990],
+      "China": [1980, 2020],
+      "Egypt": [1980, 2000],
+      "Iran": [1980, 1990]
+    }
+  },
+  {
+    "type": "J-11A",
+    "families": ["PlaneFighter", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": true,
+    "operators": {
+      "China": [2000, 2020],
+      "UnitedNationsPeacekeepers": [2000, 2020]
+    }
+  },
+  {
+    "type": "JF-17",
+    "families": ["PlaneFighter", "PlaneSEAD", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": true,
+    "operators": {
+      "Pakistan": [2000, 2020],
+      "Nigeria": [2000, 2020],
+      "China": [2000, 2020]
+    }
+  },
+  {
+    "type": "KJ-2000",
+    "families": ["PlaneAWACS"],
+    "lowPolly": false,
+    "playerControllable": false,
+    "operators": {
+      "China": [2010, 2020],
+      "UnitedNationsPeacekeepers": [2010, 2020]
+    }
+  },
+  {
+    "type": "WingLoong-I",
+    "families": ["PlaneDrone"],
+    "lowPolly": false,
+    "playerControllable": false,
+    "operators": {
+      "Egypt": [2010, 2020],
+      "Kazakhstan": [2010, 2020],
+      "Pakistan": [2020, 2020],
+      "SaudiArabia": [2010, 2020],
+      "Algeria": [2020, 2020],
+      "UnitedArabEmirates": [2010, 2020],
+      "UnitedNationsPeacekeepers": [2010, 2020],
+      "China": [2010, 2020],
+      "Morocco": [2020, 2020]
+    }
+  }
+]

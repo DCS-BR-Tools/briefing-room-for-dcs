@@ -1469,10 +1469,48 @@ string CompletionCondition
 
 ### Adding New Units
 
-1. Add unit to `DatabaseJSON/UnitXXX.json`
-2. Specify unit families, decade, module
-3. For aircraft, add payloads
-4. Test in various scenarios
+1. For core content, add the extracted unit to the appropriate
+   `DatabaseJSON/Units/Core/<module>/UnitXXX.json` file. Use `BaseGame` when its
+   existing `module` value is empty; otherwise use the folder for that exact
+   value. Folder names replace characters invalid in Windows paths with `_`;
+   they do not change the unit's `module` value.
+2. Add or update the matching entry, keyed by `type`, in the neighboring
+   `UnitXXXBRInfo.json`. Keep this manually maintained file when replacing
+   extracted data; it contains unit families, operational data and other
+   BriefingRoom-specific settings. Review entries removed or added by an
+   extraction before updating the files.
+   The core F-104G uses decade-level service periods for its operators,
+   including Canada as a CF-104 operator. The Su-25 AI entry is AI-only.
+3. For aircraft, check payloads. Community mod data remains in
+   `DatabaseJSON/Units/Mods/<mod>/`.
+4. Test in various scenarios.
+
+Core units are ordered by ID within each unit type. Unit data is discovered
+recursively under `Units`; each data file and its `BRInfo` companion must be in the same
+folder. The loader uses the legacy root-level
+unit files when the new `Core` folder is absent; when it exists, the core folders
+take precedence and any old root-level unit files are ignored with a warning.
+Legacy `DatabaseJSON/Mods/` folders are also loaded after `Units/Mods/`;
+if an ID appears in both, the new location takes precedence and a warning is logged.
+
+### Adding or Updating a Theater
+
+Each `DatabaseJSON/Theaters/<theater-ID>/` folder contains:
+
+- `Theater.ini`: metadata, including the DCS theater ID.
+- `Airbases.json` and `TerrainBounds.json`: airbases and terrain geometry.
+- `SpawnPoints.json.gz` and optional `SpawnPoints_Manual.json.gz`: generated
+  and manually maintained spawn points, respectively.
+- Optional `TemplateLocations.json` and `Situations/*.json`.
+
+The folder name is the BriefingRoom theater ID; the INI's `DCSID` and each
+situation's `Theater` value identify the DCS theater. Keep situation filenames
+unchanged because templates and related situations reference their IDs.
+Keep manual spawn points when replacing generated data.
+
+The legacy theater layout is used when the grouped folder is absent. If both
+layouts exist, grouped entries take precedence and additional legacy theater,
+airbase, and situation entries are still loaded.
 
 ### Adding New Objectives
 

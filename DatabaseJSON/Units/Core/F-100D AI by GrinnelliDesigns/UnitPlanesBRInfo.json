@@ -1,0 +1,15 @@
+[
+  {
+    "type": "F-100D",
+    "families": ["PlaneFighter", "PlaneAttack", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": true,
+    "operators": {
+      "Denmark": [1950, 1980],
+      "France": [1950, 1980],
+      "China": [1950, 1980],
+      "Turkey": [1950, 1980],
+      "USA": [1950, 1980]
+    }
+  }
+]

@@ -1,0 +1,25 @@
+[
+  {
+        "type": "AH-64D_BLK_II",
+        "families": [
+            "HelicopterAttack"
+        ],
+        "lowPolly": false,
+        "playerControllable": true,
+        "operators": {
+            "USA": [1990, 2020],
+            "UK": [2000, 2020],
+            "TheNetherlands": [2000, 2020],
+            "Israel": [2000, 2020],
+            "Egypt": [2010, 2020],
+            "Greece": [2000, 2020],
+            "Japan": [2000, 2020],
+            "SaudiArabia": [2010, 2020],
+            "Indonesia": [1990, 2020],
+            "Kuwait": [2000, 2020],
+            "UnitedArabEmirates": [2010, 2020],
+            "Qatar": [2010, 2020],
+            "SouthKorea": [2010, 2020]
+        }
+    }
+]

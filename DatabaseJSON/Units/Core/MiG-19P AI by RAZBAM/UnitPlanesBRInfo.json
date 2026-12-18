@@ -1,0 +1,25 @@
+[
+  {
+    "type": "MiG-19P",
+    "families": ["PlaneFighter", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": true,
+    "operators": {
+      "Bulgaria": [1960, 1970],
+      "China": [1960, 1970],
+      "Poland": [1960, 1960],
+      "Romania": [1960, 1970],
+      "USSR": [1960, 1970],
+      "Cuba": [1960, 1960],
+      "CzechRepublic": [1960, 1970],
+      "Egypt": [1960, 1970],
+      "GDR": [1960, 1970],
+      "Hungary": [1960, 1970],
+      "Indonesia": [1960, 1970],
+      "Iraq": [1960, 1970],
+      "Pakistan": [1960, 1970],
+      "Russia": [1950, 1970],
+      "Syria": [1960, 1970]
+    }
+  }
+]

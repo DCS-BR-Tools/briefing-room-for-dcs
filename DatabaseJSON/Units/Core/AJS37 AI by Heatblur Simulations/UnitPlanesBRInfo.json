@@ -1,0 +1,11 @@
+[
+  {
+    "type": "AJS37",
+    "families": ["PlaneStrike", "PlaneAttack", "PlaneFighter"],
+    "lowPolly": false,
+    "playerControllable": true,
+    "operators": {
+      "Sweden": [1970, 2000]
+    }
+  }
+]

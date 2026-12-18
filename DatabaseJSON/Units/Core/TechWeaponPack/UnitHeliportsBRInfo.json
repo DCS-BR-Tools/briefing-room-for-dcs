@@ -1,0 +1,18 @@
+[
+  {
+        "type": "Gas platform",
+        "families": [
+            "StaticStructureOffshore"
+        ],
+        "lowPolly": false,
+        "immovable": false
+    },
+  {
+        "type": "Oil rig",
+        "families": [
+            "StaticStructureOffshore"
+        ],
+        "lowPolly": false,
+        "immovable": false
+    }
+]

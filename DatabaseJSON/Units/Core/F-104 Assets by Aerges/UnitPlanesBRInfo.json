@@ -1,0 +1,20 @@
+[
+  {
+    "type": "F-104G",
+    "families": ["PlaneFighter", "PlaneInterceptor", "PlaneAttack", "PlaneStrike"],
+    "lowPolly": false,
+    "operators": {
+      "Belgium": [1960, 1980],
+      "Canada": [1960, 1980],
+      "Denmark": [1960, 1980],
+      "Germany": [1960, 1980],
+      "Greece": [1960, 1990],
+      "Italy": [1960, 1990],
+      "Norway": [1960, 1980],
+      "Spain": [1960, 1970],
+      "TheNetherlands": [1960, 1980],
+      "Turkey": [1960, 1990]
+    },
+    "playerControllable": true
+  }
+]

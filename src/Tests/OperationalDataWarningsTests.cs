@@ -2,6 +2,7 @@ using BriefingRoom4DCS.Data;
 using BriefingRoom4DCS.Data.JSON;
 using BriefingRoom4DCS.Generator;
 using BriefingRoom4DCS.Template;
+using System.Text.Json;
 
 namespace BriefingRoom4DCS.Tests;
 
@@ -13,6 +14,150 @@ public class OperationalDataWarningsTests
     public OperationalDataWarningsTests(DatabaseFixture fixture)
     {
         this.fixture = fixture;
+    }
+
+    [Theory]
+    [InlineData("F-16C_50", "F-16C bl.50 AI", false)]
+    [InlineData("F-104G", "F-104 Assets by Aerges", false)]
+    [InlineData("F-16A", null, false)]
+    [InlineData("Su-25", "Su-25 AI", false)]
+    [InlineData("AH-64D_BLK_II", "AH-64D BLK.II AI", false)]
+    [InlineData("AA8", "TechWeaponPack", false)]
+    [InlineData("ALBATROS", "Currenthill Assets Pack", false)]
+    [InlineData("345 Excavator", "South_Atlantic_Assets", false)]
+    [InlineData("463_Pallet", "C-130-Assets", false)]
+    [InlineData("FARP_SINGLE_01", "South_Atlantic_Assets", false)]
+    [InlineData(".Ammunition depot", null, false)]
+    [InlineData("A-4E-C", "A-4E-C", true)]
+    public void ExistingUnitsRetainModuleClassification(string id, string? module, bool isMod)
+    {
+        var unit = fixture.Db.GetEntry<DBEntryJSONUnit>(id);
+
+        Assert.NotNull(unit);
+        Assert.Equal(module, unit.Module);
+        Assert.Equal(isMod, unit.IsMod);
+        Assert.NotEmpty(unit.Families);
+    }
+
+    [Theory]
+    [InlineData("F-104G", true)]
+    [InlineData("Su-25", false)]
+    public void NewCoreAircraftHaveExpectedPlayerAvailability(string id, bool playerControllable)
+    {
+        var aircraft = Assert.IsAssignableFrom<DBEntryAircraft>(fixture.Db.GetEntry<DBEntryJSONUnit>(id));
+        Assert.Equal(playerControllable, aircraft.PlayerControllable);
+        Assert.NotEmpty(aircraft.Operators);
+    }
+
+    [Theory]
+    [InlineData("UnitCars")]
+    [InlineData("UnitPlanes")]
+    [InlineData("UnitHelicopters")]
+    [InlineData("UnitShips")]
+    [InlineData("UnitWarehouses")]
+    [InlineData("UnitFortifications")]
+    [InlineData("UnitCargo")]
+    [InlineData("UnitHeliports")]
+    public void CoreUnitsAreOrderedByIdAcrossModules(string dataset)
+    {
+        var corePath = Path.Combine(BriefingRoom.GetBriefingRoomRootPath(), "DatabaseJSON", "Units", "Core");
+        var unitIds = new HashSet<string>(StringComparer.InvariantCulture);
+        foreach (var file in Directory.EnumerateFiles(corePath, dataset + ".json", SearchOption.AllDirectories))
+        {
+            using var units = JsonDocument.Parse(File.ReadAllText(file));
+            foreach (var unit in units.RootElement.EnumerateArray())
+                unitIds.Add(unit.GetProperty("type").GetString()!);
+        }
+
+        Assert.NotEmpty(unitIds);
+        var loadedIds = fixture.Db.GetAllEntriesIDs<DBEntryJSONUnit>().Where(unitIds.Contains);
+        Assert.Equal(unitIds.OrderBy(id => id, StringComparer.Ordinal), loadedIds);
+    }
+
+    [Fact]
+    public void CommunityModWeaponsAreStillLoaded()
+    {
+        var weapon = fixture.Db.GetEntry<DBEntryWeaponByDecade>("{DFT-400gal}");
+
+        Assert.NotNull(weapon);
+        Assert.Equal(Decade.Decade1980, weapon.StartDecade);
+    }
+
+    [Fact]
+    public void UnitFileDiscoveryIncludesNestedAndLegacyModules()
+    {
+        var root = Path.Combine(Path.GetTempPath(), $"br-unit-discovery-{Guid.NewGuid():N}");
+        var unitsPath = Path.Combine(root, "Units");
+        var core = Path.Combine(unitsPath, "Core", "module", "nested");
+        var mod = Path.Combine(unitsPath, "Mods", "module", "nested");
+        var legacy = Path.Combine(root, "LegacyMods", "module");
+        Directory.CreateDirectory(core);
+        Directory.CreateDirectory(mod);
+        Directory.CreateDirectory(legacy);
+        var coreFile = Path.Combine(core, "UnitCars.json");
+        var modFile = Path.Combine(mod, "UnitCars.json");
+        var legacyFile = Path.Combine(legacy, "UnitCars.json");
+        try
+        {
+            File.WriteAllText(coreFile, "[]");
+            File.WriteAllText(modFile, "[]");
+            File.WriteAllText(legacyFile, "[]");
+
+            var (coreFiles, modFiles) = Database.DiscoverUnitFiles(unitsPath, Path.Combine(root, "LegacyMods"));
+
+            Assert.Equal(new[] { coreFile }, coreFiles);
+            Assert.Equal(new[] { modFile, legacyFile }, modFiles);
+        }
+        finally
+        {
+            File.Delete(coreFile);
+            File.Delete(modFile);
+            File.Delete(legacyFile);
+            Directory.Delete(core);
+            Directory.Delete(Path.GetDirectoryName(core)!);
+            Directory.Delete(Path.Combine(unitsPath, "Core"));
+            Directory.Delete(mod);
+            Directory.Delete(Path.GetDirectoryName(mod)!);
+            Directory.Delete(Path.Combine(unitsPath, "Mods"));
+            Directory.Delete(unitsPath);
+            Directory.Delete(legacy);
+            Directory.Delete(Path.Combine(root, "LegacyMods"));
+            Directory.Delete(root);
+        }
+    }
+
+    [Fact]
+    public void CoreModuleFilesKeepUnitDataAndMetadataTogether()
+    {
+        var corePath = Path.Combine(BriefingRoom.GetBriefingRoomRootPath(), "DatabaseJSON", "Units", "Core");
+        var seenIds = new HashSet<string>(StringComparer.InvariantCulture);
+
+        foreach (var folder in Directory.EnumerateDirectories(corePath))
+        foreach (var file in Directory.EnumerateFiles(folder, "Unit*.json")
+                     .Where(path => !path.EndsWith("BRInfo.json", StringComparison.Ordinal)))
+        {
+            using var units = JsonDocument.Parse(File.ReadAllText(file));
+            using var info = JsonDocument.Parse(File.ReadAllText(file.Replace(".json", "BRInfo.json")));
+            var unitIds = new HashSet<string>(StringComparer.InvariantCulture);
+            foreach (var unit in units.RootElement.EnumerateArray())
+            {
+                var id = unit.GetProperty("type").GetString()!;
+                Assert.True(unitIds.Add(id), $"Duplicate unit {id} in {file}");
+                Assert.True(seenIds.Add(id), $"Duplicate core unit {id}");
+                var module = unit.TryGetProperty("module", out var value) && value.ValueKind != JsonValueKind.Null
+                    ? value.GetString()
+                    : null;
+                var expectedFolder = string.IsNullOrEmpty(module)
+                    ? "BaseGame"
+                    : string.Concat(module.Select(c => "<>:\"/\\|?*".Contains(c) ? '_' : c)).TrimEnd('.', ' ');
+                Assert.Equal(expectedFolder, Path.GetFileName(folder));
+            }
+
+            var infoIds = info.RootElement.EnumerateArray()
+                .Select(entry => entry.GetProperty("type").GetString()!).ToArray();
+            Assert.Equal(infoIds.Length, infoIds.Distinct(StringComparer.InvariantCulture).Count());
+            Assert.True(unitIds.SetEquals(infoIds), $"Unit metadata does not match {file}");
+        }
     }
 
     [Fact]

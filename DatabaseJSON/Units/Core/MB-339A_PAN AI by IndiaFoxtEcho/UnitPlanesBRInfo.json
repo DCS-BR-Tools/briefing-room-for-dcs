@@ -1,0 +1,32 @@
+[
+  {
+    "type": "MB-339A",
+    "families": ["PlaneAttack"],
+    "lowPolly": false,
+    "playerControllable": true,
+    "operators": {
+      "Italy": [1970, 2020],
+      "Malaysia": [1970, 2020],
+      "UnitedArabEmirates": [1970, 2020],
+      "Argentina": [1970, 2000],
+      "Ghana": [1970, 2020],
+      "Nigeria": [1970, 2020],
+      "Peru": [1970, 2020],
+      "USA": [1970, 2020]
+    }
+  },
+  {
+    "type": "MB-339APAN",
+    "families": ["PlaneTransport"],
+    "lowPolly": false,
+    "playerControllable": false,
+    "operators": {
+      "Italy": [1970, 2020],
+      "UnitedArabEmirates": [1970, 2020],
+      "USA": [1970, 2020],
+      "Argentina": [1970, 1990],
+      "Ghana": [1970, 1990],
+      "Peru": [1970, 1990]
+    }
+  }
+]

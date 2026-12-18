@@ -4,7 +4,8 @@
 -- Paste Code into window
 -- Change targetModule to the one you want
 -- Send command
--- Copy returned data and paste objects into DatabaseJSON\UnitPlanesMod.json (Remove Starting [ and trailing ] and remember , is needed between each object)
+-- Copy returned data into the relevant DatabaseJSON\Units\Core\<module>\UnitPlanes.json or DatabaseJSON\Units\Mods\<mod>\UnitPlanes.json.
+-- Update the neighboring UnitPlanesBRInfo.json manually for added or removed unit types.
 -- WARNING: LUA => JSON parsing isn't ideal some fields will show as {} but need to be []  (known ones are categories, extraProps, specificCallnames, payloadPresets (tasks and pylons))
 -- WARNING: Be careful of any Custom Liveries you have added they will show up here too
 

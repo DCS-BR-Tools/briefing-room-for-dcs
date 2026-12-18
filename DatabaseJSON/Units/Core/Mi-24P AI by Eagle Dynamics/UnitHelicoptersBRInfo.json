@@ -1,0 +1,45 @@
+[
+  {
+        "type": "Mi-24P",
+        "families": [
+            "HelicopterAttack",
+            "HelicopterTransport"
+        ],
+        "lowPolly": false,
+        "playerControllable": true,
+        "operators": {
+            "Russia": [1970, 2020],
+            "Ukraine": [1970, 2020],
+            "Georgia": [1990, 2020],
+            "Abkhazia": [2000, 2020],
+            "Belarus": [1970, 2020],
+            "Hungary": [1980, 2020],
+            "Kazakhstan": [1970, 2020],
+            "Sudan": [1990, 2020],
+            "Indonesia": [2000, 2020],
+            "Ethiopia": [1990, 2020],
+            "USSR": [1970, 2020],
+            "GDR": [1970, 2020],
+            "Cyprus": [2000, 2020],
+            "Nigeria": [1970, 2020],
+            "Peru": [1970, 2020],
+            "Algeria": [2000, 2000],
+            "Bulgaria": [1980, 2020],
+            "Croatia": [1990, 2010],
+            "Cuba": [1980, 2020],
+            "CzechRepublic": [1970, 1990],
+            "Egypt": [1990, 2020],
+            "India": [1990, 2020],
+            "Iraq": [1990, 2020],
+            "Libya": [1990, 2020],
+            "NorthKorea": [1990, 2020],
+            "Pakistan": [1990, 2020],
+            "Poland": [1990, 2020],
+            "Serbia": [1990, 2010],
+            "Slovakia": [1990, 2010],
+            "Syria": [1990, 2020],
+            "Yemen": [2000, 2020],
+            "Yugoslavia": [1970, 2020]
+        }
+    }
+]

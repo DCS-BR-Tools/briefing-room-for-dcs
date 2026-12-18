@@ -1,0 +1,11 @@
+[
+  {
+    "type": "A6E",
+    "families": ["PlaneAttack", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": false,
+    "operators": {
+      "USA": [1960, 2000]
+    }
+  }
+]

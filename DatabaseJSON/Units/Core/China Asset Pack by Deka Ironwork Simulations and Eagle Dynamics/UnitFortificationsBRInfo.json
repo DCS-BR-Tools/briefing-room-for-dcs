@@ -1,0 +1,16 @@
+[
+  {
+    "type": "warning_board_a",
+    "families": ["StaticDecorative"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "warning_board_b",
+    "families": ["StaticDecorative"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  }
+]

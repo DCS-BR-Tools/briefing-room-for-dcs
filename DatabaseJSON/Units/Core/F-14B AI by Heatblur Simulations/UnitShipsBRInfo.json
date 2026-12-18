@@ -1,0 +1,15 @@
+[
+  {
+        "type": "Forrestal",
+        "families": [
+            "ShipCarrierCATOBAR",
+            "ShipCarrierSTOVL"
+        ],
+        "lowPolly": false,
+        "immovable": false,
+        "operators": {
+            "USAFAggressors": [1990, 2020],
+            "UnitedNationsPeacekeepers": [1990, 2020]
+        }
+    }
+]

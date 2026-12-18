@@ -40,7 +40,7 @@ These are pre-built content definitions that templates reference. Database files
 - What aircraft, units, and weapons are available
 - Objective presets, weather patterns, mission features
 
-**Example:** `Database/Theaters/Caucasus.ini` defines the Caucasus map properties  
+**Example:** `DatabaseJSON/Theaters/Caucasus/Theater.ini` defines the Caucasus map properties<br>
 **Example:** `Database/Coalitions/USA.ini` defines American units and briefing text  
 **Example:** `Database/ObjectivePresets/AirbaseStrike.ini` defines how airbase strikes work
 
@@ -51,7 +51,7 @@ Template files reference database files using IDs:
 ```
 Template File (.brt)              Database Files (.ini)
 ──────────────────────           ───────────────────────────
-theater=Caucasus           ──→   Database/Theaters/Caucasus.ini
+theater=Caucasus           ──→   DatabaseJSON/Theaters/Caucasus/Theater.ini
 coalitionblue=USA          ──→   Database/Coalitions/USA.ini
 weatherpreset=Clear        ──→   Database/WeatherPresets/Clear.ini
 objective000.preset=       ──→   Database/ObjectivePresets/
@@ -62,7 +62,7 @@ objective000.target=       ──→   Database/ObjectiveTargets/
   VehicleAny                       VehicleAny.ini
 missionfeatures=           ──→   Database/MissionFeatures/
   FriendlyAWACS                    FriendlyAWACS.ini
-aircrafttype=F-16C_50      ──→   DatabaseJSON/UnitPlanes.json
+aircrafttype=F-16C_50      ──→   DatabaseJSON/Units/Core/<module>/UnitPlanes.json
 ```
 
 **Think of it this way:**
@@ -74,7 +74,7 @@ aircrafttype=F-16C_50      ──→   DatabaseJSON/UnitPlanes.json
 | Database Folder | Contains | Referenced By |
 |----------------|----------|---------------|
 | `Database/Coalitions/` | Countries and factions | `[Context] coalitionblue/red` |
-| `Database/Theaters/` | Maps and terrain data | `[Context] theater` |
+| `DatabaseJSON/Theaters/<theater>/` | Maps and terrain data | `[Context] theater` |
 | `Database/WeatherPresets/` | Weather conditions | `[Environment] weatherpreset` |
 | `Database/ObjectivePresets/` | Pre-configured objectives | `[Objectives] objective###.preset` |
 | `Database/ObjectiveTasks/` | Task types (destroy, recon) | `[Objectives] objective###.task` |
@@ -82,9 +82,9 @@ aircrafttype=F-16C_50      ──→   DatabaseJSON/UnitPlanes.json
 | `Database/ObjectiveTargetsBehaviors/` | Target behaviors | `[Objectives] objective###.targetbehavior` |
 | `Database/MissionFeatures/` | Features (AWACS, tankers) | `[MissionFeatures] missionfeatures` |
 | `Database/DCSMods/` | Required DCS mods | `[Mods] mods` |
-| `DatabaseJSON/UnitPlanes.json` | Aircraft definitions | `playerflightgroup###.aircrafttype` |
-| `DatabaseJSON/TheatersAirbases.json` | Airbase locations | `[FlightPlan] theaterstartingairbase` |
-| `DatabaseJSON/Situations/*.json` | Geopolitical scenarios | `[Context] situation` |
+| `DatabaseJSON/Units/Core/<module>/UnitPlanes.json` | Core aircraft definitions | `playerflightgroup###.aircrafttype` |
+| `DatabaseJSON/Theaters/<theater>/Airbases.json` | Airbase locations | `[FlightPlan] theaterstartingairbase` |
+| `DatabaseJSON/Theaters/<theater>/Situations/*.json` | Geopolitical scenarios | `[Context] situation` |
 
 **This documentation covers template files only.** To see what values are available for each field, browse the corresponding Database folders.
 
@@ -882,13 +882,13 @@ staticsituation=False
 ### Database Locations
 
 - **Coalitions**: `Database/Coalitions/*.ini`
-- **Theaters**: `Database/Theaters/*.ini`
-- **Situations**: `DatabaseJSON/Situations/*.json`
+- **Theaters**: `DatabaseJSON/Theaters/<theater>/Theater.ini`
+- **Situations**: `DatabaseJSON/Theaters/<theater>/Situations/*.json`
 - **Weather Presets**: `Database/WeatherPresets/*.ini`
 - **Objective Presets**: `Database/ObjectivePresets/*.ini`
 - **Mission Features**: `Database/MissionFeatures/*.ini`
-- **Aircraft**: `DatabaseJSON/UnitPlanes.json`
-- **Airbases**: `DatabaseJSON/TheatersAirbases.json`
+- **Aircraft**: `DatabaseJSON/Units/Core/<module>/UnitPlanes.json` and `DatabaseJSON/Units/Mods/<mod>/UnitPlanes.json`
+- **Airbases**: `DatabaseJSON/Theaters/<theater>/Airbases.json`
 - **Mods**: `Database/DCSMods/*.ini`
 
 ### GUI Tools

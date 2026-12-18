@@ -1,0 +1,37 @@
+[
+  {
+    "type": "Drop Zone Marker A",
+    "families": ["StaticDecorative"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": true
+  },
+  {
+    "type": "Drop Zone Marker B",
+    "families": ["StaticDecorative"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": true
+  },
+  {
+    "type": "Drop Zone Marker C",
+    "families": ["StaticDecorative"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": true
+  },
+  {
+    "type": "Drop Zone Marker D",
+    "families": ["StaticDecorative"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": true
+  },
+  {
+    "type": "Drop Zone Marker E",
+    "families": ["StaticDecorative"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": true
+  }
+]

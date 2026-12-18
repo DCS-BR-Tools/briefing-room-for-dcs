@@ -226,7 +226,10 @@ Once done hit generate situation file. It will then allow you to edit the JSON d
 
 If you are attempting to create a campaign you can control where missions may progress to by adding the filenames (-.json) into the RelatedSituations array. Missions can go forward backward or branch off. eg SituationResolve3 could go backwards to SituationResolve2 or forwards to SituationResolve4 or branch into an alternate path SituationResolve4B.
 
-To make it available in your BR tool then you need to save it using this pattern "<BR INSTALL>\DatabaseJSON\SituationZones\<TheaterID><FileName>.json". If you want to contribute it to the wider project then please feel free to contribute via github.
+To make it available in your BR tool, save it in
+`<BR INSTALL>\bin\DatabaseJSON\Theaters\<TheaterID>\Situations\<FileName>.json`.
+Keep the situation's `Theater` field set to the DCS theater ID. If you want
+to contribute it to the wider project then please feel free to contribute via github.
 
 
 

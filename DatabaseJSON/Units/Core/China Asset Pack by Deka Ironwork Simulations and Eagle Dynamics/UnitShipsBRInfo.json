@@ -1,0 +1,87 @@
+[
+  {
+        "type": "Type_021_1",
+        "families": [
+            "ShipFrigate"
+        ],
+        "lowPolly": false,
+        "immovable": false,
+        "operators": {
+            "China": [1960, 2020],
+            "Cuba": [1960, 2020],
+            "Egypt": [1960, 2020],
+            "GDR": [1960, 2020],
+            "India": [1960, 2020],
+            "Iraq": [1960, 2020],
+            "Iran": [1960, 2020],
+            "NorthKorea": [1960, 2020],
+            "Poland": [1960, 2020],
+            "Romania": [1960, 2020],
+            "Syria": [1960, 2020],
+            "USSR": [1960, 2020],
+            "Yugoslavia": [1960, 2020]
+        }
+    },
+  {
+        "type": "Type_052B",
+        "families": [
+            "ShipFrigate",
+            "ShipCarrierSTOVL"
+        ],
+        "lowPolly": false,
+        "immovable": false,
+        "operators": {
+            "China": [2000, 2020],
+            "UnitedNationsPeacekeepers": [2000, 2020]
+        }
+    },
+  {
+        "type": "Type_052C",
+        "families": [
+            "ShipFrigate"
+        ],
+        "lowPolly": false,
+        "immovable": false,
+        "operators": {
+            "China": [2000, 2020],
+            "UnitedNationsPeacekeepers": [2000, 2020]
+        }
+    },
+  {
+        "type": "Type_054A",
+        "families": [
+            "ShipFrigate",
+            "ShipCarrierSTOVL"
+        ],
+        "lowPolly": false,
+        "immovable": false,
+        "operators": {
+            "China": [2010, 2020],
+            "UnitedNationsPeacekeepers": [2010, 2020]
+        }
+    },
+  {
+        "type": "Type_071",
+        "families": [
+            "ShipCarrierSTOVL"
+        ],
+        "lowPolly": false,
+        "immovable": false,
+        "operators": {
+            "China": [2000, 2020],
+            "UnitedNationsPeacekeepers": [2000, 2020]
+        }
+    },
+  {
+        "type": "Type_093",
+        "families": [
+            "ShipSubmarine"
+        ],
+        "lowPolly": false,
+        "immovable": false,
+        "operators": {
+            "China": [2000, 2020],
+            "UnitedNationsPeacekeepers": [2000, 2020]
+        }
+    }
+]

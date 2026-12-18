@@ -1,0 +1,21 @@
+[
+  {
+    "type": "Yak-52",
+    "families": ["PlaneTransport"],
+    "lowPolly": false,
+    "playerControllable": true,
+    "operators": {
+      "Russia": [1970, 2020],
+      "Ukraine": [1970, 2020],
+      "Georgia": [1970, 2020],
+      "Abkhazia": [1970, 2020],
+      "Belarus": [1970, 2020],
+      "Bulgaria": [1970, 2020],
+      "Hungary": [1970, 2020],
+      "Romania": [1970, 2020],
+      "Vietnam": [1970, 2020],
+      "USSR": [1970, 2020],
+      "GDR": [1970, 2020]
+    }
+  }
+]

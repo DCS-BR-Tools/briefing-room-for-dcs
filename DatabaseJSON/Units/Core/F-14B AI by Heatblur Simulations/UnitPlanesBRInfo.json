@@ -1,0 +1,80 @@
+[
+  {
+    "type": "F-14A-135-GR",
+    "families": [
+      "PlaneFighter",
+      "PlaneInterceptor",
+      "PlaneStrike",
+      "PlaneCATOBAR"
+    ],
+    "lowPolly": false,
+    "playerControllable": true,
+    "operators": {
+      "USA": [1970, 1970],
+      "USAFAggressors": [1970, 2020],
+      "UnitedNationsPeacekeepers": [1970, 2020]
+    }
+  },
+  {
+    "type": "F-14A-135-GR-Early",
+    "families": [
+      "PlaneFighter",
+      "PlaneInterceptor",
+      "PlaneStrike",
+      "PlaneCATOBAR"
+    ],
+    "lowPolly": false,
+    "playerControllable": true,
+    "operators": {
+      "USA": [1970, 1970],
+      "USAFAggressors": [1970, 2020],
+      "UnitedNationsPeacekeepers": [1970, 2020]
+    }
+  },
+  {
+    "type": "F-14A-95-GR",
+    "families": [
+      "PlaneFighter",
+      "PlaneInterceptor",
+      "PlaneStrike",
+      "PlaneCATOBAR"
+    ],
+    "lowPolly": false,
+    "playerControllable": true,
+    "operators": {
+      "Iran": [1970, 2020]
+    }
+  },
+  {
+    "type": "F-14B",
+    "families": [
+      "PlaneFighter",
+      "PlaneInterceptor",
+      "PlaneStrike",
+      "PlaneCATOBAR"
+    ],
+    "lowPolly": false,
+    "playerControllable": true,
+    "operators": {
+      "USA": [1980, 2000],
+      "USAFAggressors": [1980, 2000],
+      "UnitedNationsPeacekeepers": [1980, 2000]
+    }
+  },
+  {
+    "type": "F-14BU",
+    "families": [
+      "PlaneFighter",
+      "PlaneInterceptor",
+      "PlaneStrike",
+      "PlaneCATOBAR"
+    ],
+    "lowPolly": false,
+    "playerControllable": true,
+    "operators": {
+      "USA": [2000, 2010],
+      "USAFAggressors": [2000, 2010],
+      "UnitedNationsPeacekeepers": [2000, 2010]
+    }
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+        "type": "Higgins_boat",
+        "families": [
+            "ShipSpeedboat"
+        ],
+        "lowPolly": false,
+        "immovable": false,
+        "operators": {
+            "USA": [1940, 1950],
+            "UnitedNationsPeacekeepers": [1940, 1950]
+        }
+    },
+  {
+        "type": "LST_Mk2",
+        "families": [
+            "ShipTransport"
+        ],
+        "lowPolly": false,
+        "immovable": false,
+        "operators": {
+            "USA": [1940, 1970],
+            "UK": [1940, 1970],
+            "Canada": [1940, 1970],
+            "UnitedNationsPeacekeepers": [1940, 1970]
+        }
+    },
+  {
+        "type": "Schnellboot_type_S130",
+        "families": [
+            "ShipSpeedboat"
+        ],
+        "lowPolly": false,
+        "immovable": false,
+        "operators": {
+            "UnitedNationsPeacekeepers": [1940, 1950],
+            "Thirdreich": [1940, 1950],
+            "Italy": [1940, 1950],
+            "Germany": [1940, 1950]
+        }
+    },
+  {
+        "type": "USS_Samuel_Chase",
+        "families": [
+            "ShipTransport"
+        ],
+        "lowPolly": false,
+        "immovable": false,
+        "operators": {
+            "USA": [1940, 1950],
+            "UnitedNationsPeacekeepers": [1940, 1950]
+        }
+    },
+  {
+        "type": "Uboat_VIIC",
+        "families": [
+            "ShipSubmarine"
+        ],
+        "lowPolly": false,
+        "immovable": false,
+        "operators": {
+            "Thirdreich": [1940, 1950],
+            "Italy": [1940, 1950],
+            "Germany": [1940, 1950]
+        }
+    }
+]

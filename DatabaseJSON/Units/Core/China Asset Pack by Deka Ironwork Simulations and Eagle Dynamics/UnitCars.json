@@ -1,0 +1,1909 @@
+[
+  {
+    "type": "GD-20",
+    "category": "Unarmed",
+    "paintSchemes": {},
+    "displayName": "GD-20 Lift Truck",
+    "module": "China Asset Pack by Deka Ironwork Simulations and Eagle Dynamics",
+    "shape": "gd-20",
+    "detectionRange": 0,
+    "threatRange": 0
+  },
+  {
+    "type": "HQ-7_LN_P",
+    "category": "Air Defence",
+    "paintSchemes": {},
+    "displayName": "HQ-7 SHORAD TELAR (Player)",
+    "module": "China Asset Pack by Deka Ironwork Simulations and Eagle Dynamics",
+    "shape": "hq7_ln",
+    "detectionRange": 20000,
+    "threatRange": 15000
+  },
+  {
+    "type": "HQ-7_LN_SP",
+    "category": "Air Defence",
+    "paintSchemes": {
+      "0": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "1": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "2": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "3": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "4": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "5": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "6": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "7": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "8": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "9": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "10": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "11": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "12": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "13": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "15": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "16": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "17": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "18": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "19": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "20": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "21": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "22": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "23": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "24": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "25": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "26": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "27": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "28": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "29": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "30": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "31": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "32": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "33": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "34": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "35": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "36": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "37": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "38": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "39": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "40": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "41": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "42": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "43": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "44": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "45": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "46": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "47": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "48": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "49": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "50": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "51": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "52": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "53": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "54": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "55": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "56": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "57": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "58": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "59": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "60": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "61": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "62": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "63": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "64": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "65": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "66": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "67": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "68": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "69": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "70": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "71": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "72": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "73": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "74": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "75": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "76": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "77": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "78": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "79": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "80": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "81": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "82": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "83": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "84": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "85": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "86": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "87": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "88": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "89": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "90": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "91": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "92": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ]
+    },
+    "displayName": "HQ-7B SHORAD TELAR",
+    "module": "China Asset Pack by Deka Ironwork Simulations and Eagle Dynamics",
+    "shape": "hq7_ln",
+    "detectionRange": 20000,
+    "threatRange": 15000
+  },
+  {
+    "type": "HQ-7_STR_SP",
+    "category": "Air Defence",
+    "paintSchemes": {
+      "0": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "1": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "2": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "3": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "4": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "5": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "6": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "7": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "8": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "9": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "10": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "11": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "12": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "13": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "15": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "16": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "17": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "18": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "19": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "20": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "21": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "22": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "23": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "24": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "25": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "26": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "27": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "28": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "29": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "30": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "31": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "32": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "33": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "34": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "35": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "36": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "37": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "38": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "39": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "40": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "41": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "42": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "43": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "44": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "45": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "46": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "47": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "48": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "49": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "50": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "51": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "52": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "53": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "54": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "55": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "56": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "57": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "58": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "59": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "60": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "61": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "62": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "63": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "64": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "65": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "66": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "67": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "68": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "69": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "70": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "71": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "72": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "73": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "74": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "75": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "76": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "77": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "78": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "79": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "80": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "81": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "82": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "83": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "84": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "85": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "86": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "87": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "88": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "89": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "90": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "91": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ],
+      "92": [
+        [
+          "desert",
+          "Desert"
+        ]
+      ]
+    },
+    "displayName": "HQ-7B SHORAD SR",
+    "module": "China Asset Pack by Deka Ironwork Simulations and Eagle Dynamics",
+    "shape": "hq7_str",
+    "detectionRange": 30000,
+    "threatRange": 0
+  },
+  {
+    "type": "PL5EII Loadout",
+    "category": "MissilesSS",
+    "paintSchemes": {},
+    "displayName": "Payload PL-5EII",
+    "module": "China Asset Pack by Deka Ironwork Simulations and Eagle Dynamics",
+    "shape": "gd-load-pl5",
+    "detectionRange": 0,
+    "threatRange": 0
+  },
+  {
+    "type": "PL8 Loadout",
+    "category": "MissilesSS",
+    "paintSchemes": {},
+    "displayName": "Payload PL-8",
+    "module": "China Asset Pack by Deka Ironwork Simulations and Eagle Dynamics",
+    "shape": "gd-load-pl8",
+    "detectionRange": 0,
+    "threatRange": 0
+  },
+  {
+    "type": "PLZ05",
+    "category": "Artillery",
+    "paintSchemes": {
+      "27": [
+        [
+          "generic desert",
+          "Generic Desert"
+        ],
+        [
+          "generic jungle",
+          "Generic Jungle"
+        ]
+      ],
+      "34": [
+        [
+          "irgc",
+          "IRGC"
+        ]
+      ],
+      "80": [
+        [
+          "generic desert",
+          "Generic Desert"
+        ],
+        [
+          "generic jungle",
+          "Generic Jungle"
+        ],
+        [
+          "irgc",
+          "IRGC"
+        ]
+      ],
+      "81": [
+        [
+          "generic desert",
+          "Generic Desert"
+        ],
+        [
+          "generic jungle",
+          "Generic Jungle"
+        ],
+        [
+          "irgc",
+          "IRGC"
+        ]
+      ],
+      "82": [
+        [
+          "generic desert",
+          "Generic Desert"
+        ],
+        [
+          "generic jungle",
+          "Generic Jungle"
+        ],
+        [
+          "irgc",
+          "IRGC"
+        ]
+      ]
+    },
+    "displayName": "PLZ-05",
+    "module": "China Asset Pack by Deka Ironwork Simulations and Eagle Dynamics",
+    "shape": "plz05",
+    "detectionRange": 0,
+    "threatRangeMin": 3000,
+    "threatRange": 40000
+  },
+  {
+    "type": "SD10 Loadout",
+    "category": "MissilesSS",
+    "paintSchemes": {},
+    "displayName": "Payload SD-10",
+    "module": "China Asset Pack by Deka Ironwork Simulations and Eagle Dynamics",
+    "shape": "gd-load-sd10",
+    "detectionRange": 0,
+    "threatRange": 0
+  },
+  {
+    "type": "TYPE-59",
+    "category": "Armor",
+    "paintSchemes": {
+      "27": [
+        [
+          "pla camo",
+          "PLA Army"
+        ]
+      ]
+    },
+    "displayName": "MT Type 59",
+    "module": "China Asset Pack by Deka Ironwork Simulations and Eagle Dynamics",
+    "shape": "ztz59",
+    "detectionRange": 0,
+    "threatRange": 2500
+  },
+  {
+    "type": "ZBD04A",
+    "category": "Armor",
+    "paintSchemes": {
+      "27": [
+        [
+          "desert",
+          "Desert Camo"
+        ],
+        [
+          "generic desert",
+          "Generic Desert"
+        ],
+        [
+          "generic jungle",
+          "Generic Jungle"
+        ]
+      ],
+      "34": [
+        [
+          "irgc",
+          "IRGC"
+        ]
+      ],
+      "80": [
+        [
+          "desert",
+          "Desert Camo"
+        ],
+        [
+          "generic desert",
+          "Generic Desert"
+        ],
+        [
+          "generic jungle",
+          "Generic Jungle"
+        ],
+        [
+          "irgc",
+          "IRGC"
+        ]
+      ],
+      "81": [
+        [
+          "desert",
+          "Desert Camo"
+        ],
+        [
+          "generic desert",
+          "Generic Desert"
+        ],
+        [
+          "generic jungle",
+          "Generic Jungle"
+        ],
+        [
+          "irgc",
+          "IRGC"
+        ]
+      ],
+      "82": [
+        [
+          "generic desert",
+          "Generic Desert"
+        ],
+        [
+          "generic jungle",
+          "Generic Jungle"
+        ],
+        [
+          "irgc",
+          "IRGC"
+        ]
+      ]
+    },
+    "displayName": "ZBD-04A",
+    "module": "China Asset Pack by Deka Ironwork Simulations and Eagle Dynamics",
+    "shape": "zbd04a",
+    "detectionRange": 0,
+    "threatRange": 4800
+  },
+  {
+    "type": "ZTZ96B",
+    "category": "Armor",
+    "paintSchemes": {
+      "0": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "1": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "2": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "3": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "4": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "5": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "6": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "7": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "8": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "9": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "10": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "11": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "12": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "13": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "15": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "16": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "17": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "18": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "19": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "20": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "21": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "22": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "23": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "24": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "25": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "26": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "27": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "28": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "29": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "30": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "31": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "32": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "33": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "34": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "35": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "36": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "37": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "38": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "39": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "40": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "41": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "42": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "43": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "44": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "45": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "46": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "47": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "48": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "49": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "50": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "51": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "52": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "53": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "54": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "55": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "56": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "57": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "58": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "59": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "60": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "61": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "62": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "63": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "64": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "65": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "66": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "67": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "68": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "69": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "70": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "71": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "72": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "73": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "74": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "75": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "76": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "77": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "78": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "79": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "80": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "81": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "82": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "83": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "84": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "85": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "86": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "87": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "88": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "89": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "90": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "91": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ],
+      "92": [
+        [
+          "jungle camo",
+          "Jungle Camo"
+        ]
+      ]
+    },
+    "displayName": "ZTZ-96B",
+    "module": "China Asset Pack by Deka Ironwork Simulations and Eagle Dynamics",
+    "shape": "ztz96b",
+    "detectionRange": 0,
+    "threatRange": 5000
+  }
+]

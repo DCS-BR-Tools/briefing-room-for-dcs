@@ -1,0 +1,153 @@
+[
+  {
+        "type": "CastleClass_01",
+        "families": [
+            "ShipFrigate",
+            "ShipCarrierSTOVL"
+        ],
+        "lowPolly": false,
+        "immovable": false,
+        "operators": {
+            "USAFAggressors": [1970, 2020],
+            "UnitedNationsPeacekeepers": [1970, 2020]
+        }
+    },
+  {
+        "type": "HarborTug",
+        "families": [
+            "ShipTransport"
+        ],
+        "lowPolly": false,
+        "immovable": false,
+        "operators": {
+            "ALL": [1950, 2020]
+        }
+    },
+  {
+        "type": "Ship_Tilde_Supply",
+        "families": [
+            "ShipTransport"
+        ],
+        "lowPolly": false,
+        "immovable": false,
+        "operators": {
+            "UnitedNationsPeacekeepers": [2000, 2020]
+        }
+    },
+  {
+        "type": "ara_vdm",
+        "families": [
+            "ShipCarrierCATOBAR",
+            "ShipCarrierSTOVL"
+        ],
+        "lowPolly": false,
+        "immovable": false,
+        "operators": {
+            "UK": [1940, 1940],
+            "TheNetherlands": [1940, 1960],
+            "Argentina": [1960, 1990]
+        }
+    },
+  {
+        "type": "atconveyor",
+        "families": [
+            "ShipTransport",
+            "ShipCarrierSTOVL"
+        ],
+        "lowPolly": false,
+        "immovable": false,
+        "operators": {
+            "ALL": [1970, 2020]
+        }
+    },
+  {
+        "type": "hms_invincible",
+        "families": [
+            "ShipCarrierSTOVL"
+        ],
+        "lowPolly": false,
+        "immovable": false,
+        "operators": {
+            "USAFAggressors": [1970, 2010],
+            "UnitedNationsPeacekeepers": [1970, 2010]
+        }
+    },
+  {
+        "type": "leander-gun-achilles",
+        "families": [
+            "ShipFrigate",
+            "ShipCarrierSTOVL"
+        ],
+        "lowPolly": false,
+        "immovable": false,
+        "operators": {
+            "UnitedNationsPeacekeepers": [1970, 1990],
+            "UK": [1970, 1990]
+        }
+    },
+  {
+        "type": "leander-gun-andromeda",
+        "families": [
+            "ShipFrigate",
+            "ShipCarrierSTOVL"
+        ],
+        "lowPolly": false,
+        "immovable": false,
+        "operators": {
+            "UnitedNationsPeacekeepers": [1970, 1990],
+            "UK": [1970, 1990]
+        }
+    },
+  {
+        "type": "leander-gun-ariadne",
+        "families": [
+            "ShipFrigate",
+            "ShipCarrierSTOVL"
+        ],
+        "lowPolly": false,
+        "immovable": false,
+        "operators": {
+            "UnitedNationsPeacekeepers": [1970, 1990],
+            "Chile": [1970, 1990]
+        }
+    },
+  {
+        "type": "leander-gun-condell",
+        "families": [
+            "ShipFrigate",
+            "ShipCarrierSTOVL"
+        ],
+        "lowPolly": false,
+        "immovable": false,
+        "operators": {
+            "UnitedNationsPeacekeepers": [1970, 2010],
+            "Chile": [2010, 2020],
+            "UK": [1970, 2010]
+        }
+    },
+  {
+        "type": "leander-gun-lynch",
+        "families": [
+            "ShipFrigate",
+            "ShipCarrierSTOVL"
+        ],
+        "lowPolly": false,
+        "immovable": false,
+        "operators": {
+            "UnitedNationsPeacekeepers": [1970, 1990]
+        }
+    },
+  {
+        "type": "santafe",
+        "families": [
+            "ShipSubmarine"
+        ],
+        "lowPolly": false,
+        "immovable": false,
+        "operators": {
+            "UnitedNationsPeacekeepers": [1940, 1970],
+            "Argentina": [1970, 1980],
+            "USA": [1940, 1970]
+        }
+    }
+]

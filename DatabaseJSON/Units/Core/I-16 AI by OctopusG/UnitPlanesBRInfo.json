@@ -1,0 +1,17 @@
+[
+  {
+    "type": "I-16",
+    "families": ["PlaneFighter", "PlaneAttack", "PlaneStrike"],
+    "lowPolly": false,
+    "playerControllable": true,
+    "operators": {
+      "Spain": [1940, 1950],
+      "China": [1940, 1940],
+      "Finland": [1940, 1940],
+      "Poland": [1940, 1940],
+      "Romania": [1940, 1940],
+      "USSR": [1940, 1940],
+      "Russia": [1940, 1940]
+    }
+  }
+]

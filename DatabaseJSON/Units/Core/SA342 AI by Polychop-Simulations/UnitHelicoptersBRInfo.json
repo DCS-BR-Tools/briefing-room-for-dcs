@@ -1,0 +1,106 @@
+[
+  {
+        "type": "SA342L",
+        "families": [
+            "HelicopterAttack"
+        ],
+        "lowPolly": false,
+        "playerControllable": true,
+        "operators": {
+            "UK": [1970, 2020],
+            "France": [1970, 2020],
+            "Egypt": [1970, 2020],
+            "Iraq": [1970, 2020],
+            "Serbia": [1970, 2020],
+            "Syria": [1970, 2020],
+            "Tunisia": [1990, 2020],
+            "Morocco": [1970, 2020],
+            "Indonesia": [1970, 1990],
+            "Yugoslavia": [1980, 1990],
+            "Kuwait": [1970, 2020],
+            "Qatar": [1980, 2020],
+            "UnitedArabEmirates": [1980, 2020],
+            "Lebanon": [1980, 2020],
+            "Cyprus": [1990, 2020],
+            "Ecuador": [1970, 1990]
+        }
+    },
+  {
+        "type": "SA342M",
+        "families": [
+            "HelicopterAttack"
+        ],
+        "lowPolly": false,
+        "playerControllable": true,
+        "operators": {
+            "UK": [1970, 2020],
+            "France": [1970, 2020],
+            "Egypt": [1970, 2020],
+            "Iraq": [1970, 2020],
+            "Serbia": [1970, 2020],
+            "Syria": [1970, 2020],
+            "Tunisia": [1990, 2020],
+            "Morocco": [1970, 2020],
+            "Indonesia": [1970, 1990],
+            "Yugoslavia": [1980, 1990],
+            "Kuwait": [1970, 2020],
+            "Qatar": [1980, 2020],
+            "UnitedArabEmirates": [1980, 2020],
+            "Lebanon": [1980, 2020],
+            "Cyprus": [1990, 2020],
+            "Ecuador": [1970, 1990]
+        }
+    },
+  {
+        "type": "SA342Minigun",
+        "families": [
+            "HelicopterAttack"
+        ],
+        "lowPolly": false,
+        "playerControllable": true,
+        "operators": {
+            "UK": [1970, 2020],
+            "France": [1970, 2020],
+            "Egypt": [1970, 2020],
+            "Iraq": [1970, 2020],
+            "Serbia": [1970, 2020],
+            "Syria": [1970, 2020],
+            "Tunisia": [1990, 2020],
+            "Morocco": [1970, 2020],
+            "Indonesia": [1970, 1990],
+            "Yugoslavia": [1980, 1990],
+            "Kuwait": [1970, 2020],
+            "Qatar": [1980, 2020],
+            "UnitedArabEmirates": [1980, 2020],
+            "Lebanon": [1980, 2020],
+            "Cyprus": [1990, 2020],
+            "Ecuador": [1970, 1990]
+        }
+    },
+  {
+        "type": "SA342Mistral",
+        "families": [
+            "HelicopterAttack"
+        ],
+        "lowPolly": false,
+        "playerControllable": true,
+        "operators": {
+            "UK": [1970, 2020],
+            "France": [1970, 2020],
+            "Egypt": [1970, 2020],
+            "Iraq": [1970, 2020],
+            "Serbia": [1970, 2020],
+            "Syria": [1970, 2020],
+            "Tunisia": [1990, 2020],
+            "Morocco": [1970, 2020],
+            "Indonesia": [1970, 1990],
+            "Yugoslavia": [1980, 1990],
+            "Kuwait": [1970, 2020],
+            "Qatar": [1980, 2020],
+            "UnitedArabEmirates": [1980, 2020],
+            "Lebanon": [1980, 2020],
+            "Cyprus": [1990, 2020],
+            "Ecuador": [1970, 1990]
+        }
+    }
+]

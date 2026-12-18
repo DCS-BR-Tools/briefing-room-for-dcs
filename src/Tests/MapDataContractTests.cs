@@ -1,4 +1,6 @@
+using BriefingRoom4DCS.Data;
 using BriefingRoom4DCS.Template;
+using System.Text.Json;
 
 namespace BriefingRoom4DCS.Tests;
 
@@ -26,6 +28,71 @@ public class MapDataContractTests
         "BLUE",
         "RED",
     };
+
+    [Fact]
+    public void TheaterDataRetainsExistingIdentifiersAndAssociations()
+    {
+        var theater = fixture.Db.GetEntry<DBEntryTheater>("Caucasus");
+        var airbase = fixture.Db.GetEntry<DBEntryAirbase>("CaucasusGelendzhik");
+        var situation = fixture.Db.GetEntry<DBEntrySituation>("PersainGulfRebellian");
+
+        Assert.NotNull(theater);
+        Assert.Equal("Caucasus", theater.DCSID);
+        Assert.NotEmpty(theater.WaterCoordinates);
+        Assert.NotNull(airbase);
+        Assert.Equal("caucasus", airbase.Theater);
+        Assert.NotNull(situation);
+        Assert.Equal("persiangulf", situation.Theater);
+    }
+
+    [Fact]
+    public void TheaterSpawnPointsIncludeGeneratedAndManualDataInOrder()
+    {
+        var theater = fixture.Db.GetEntry<DBEntryTheater>("Caucasus");
+        Assert.NotNull(theater);
+        var points = theater.SpawnPoints;
+
+        Assert.Equal(53254.98828125, points[0].Coordinates.X);
+        Assert.Equal(260012.65625, points[0].Coordinates.Y);
+        Assert.Equal(-88416.095811945, points[^1].Coordinates.X);
+        Assert.Equal(638020.31417242, points[^1].Coordinates.Y);
+    }
+
+    [Fact]
+    public void GroupedTheaterFilesMatchTheirLoadedTheater()
+    {
+        var root = Path.Combine(BriefingRoom.GetBriefingRoomRootPath(), "DatabaseJSON", "Theaters");
+        foreach (var folder in Directory.EnumerateDirectories(root))
+        {
+            var theater = fixture.Db.GetEntry<DBEntryTheater>(Path.GetFileName(folder));
+            Assert.NotNull(theater);
+            Assert.True(File.Exists(Path.Combine(folder, "Theater.ini")));
+            Assert.True(File.Exists(Path.Combine(folder, "TerrainBounds.json")));
+            Assert.True(File.Exists(Path.Combine(folder, "SpawnPoints.json.gz")));
+
+            using var airbases = JsonDocument.Parse(File.ReadAllText(Path.Combine(folder, "Airbases.json")));
+            foreach (var airbase in airbases.RootElement.EnumerateArray())
+            {
+                var dcsId = airbase.GetProperty("theatre").GetString();
+                Assert.Equal(theater.DCSID, dcsId);
+                var type = airbase.GetProperty("typeName").GetString();
+                var id = type == "H"
+                    ? $"{dcsId}{type}{airbase.GetProperty("ID").GetInt32()}"
+                    : $"{dcsId}{type}";
+                Assert.NotNull(fixture.Db.GetEntry<DBEntryAirbase>(id));
+            }
+
+            var situations = Path.Combine(folder, "Situations");
+            if (!Directory.Exists(situations))
+                continue;
+            foreach (var file in Directory.EnumerateFiles(situations, "*.json"))
+            {
+                using var data = JsonDocument.Parse(File.ReadAllText(file));
+                Assert.Equal(theater.DCSID, data.RootElement.GetProperty("Theater").GetString());
+                Assert.NotNull(fixture.Db.GetEntry<DBEntrySituation>(Path.GetFileNameWithoutExtension(file)));
+            }
+        }
+    }
 
     [Fact]
     public void PreviewMapDataKeysHonorPlannerJsContract()

@@ -1,0 +1,13 @@
+[
+  {
+    "type": "La-7",
+    "families": ["PlaneAttack", "PlaneStrike", "PlaneSTOVL", "PlaneFighter"],
+    "lowPolly": false,
+    "playerControllable": true,
+    "operators": {
+      "USSR": [1940, 1960],
+      "CzechRepublic": [1940, 1960],
+      "Russia": [1940, 1960]
+    }
+  }
+]

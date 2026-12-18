@@ -32,7 +32,7 @@ node app.js SinaiMap
 ```
 
 This will:
-1. Read location template data from `../../DatabaseJSON/TheaterTemplateLocations/SinaiMap.json`
+1. Read location template data from `../../DatabaseJSON/Theaters/SinaiMap/TemplateLocations.json`
 2. Create all the groups and units
 3. Generate a mission file at `./out/mission.lua`
 
@@ -47,7 +47,7 @@ The application reads three template files:
 
 It reads location template data from the theater-specific JSON file located at:
 ```
-../../DatabaseJSON/TheaterTemplateLocations/<theater-name>.json
+../../DatabaseJSON/Theaters/<theater-name>/TemplateLocations.json
 ```
 
 ### 2. Group and Unit Generation
@@ -124,7 +124,7 @@ When you open the generated mission in DCS Mission Editor, you'll see:
 ## Troubleshooting
 
 **Error: Cannot find location template file**
-- Ensure the theater name is spelled correctly and matches a file in `DatabaseJSON/TheaterTemplateLocations/`
+- Ensure the theater name matches a folder with `TemplateLocations.json` in `DatabaseJSON/Theaters/`
 - Theater names are case-sensitive
 
 **Mission won't load in DCS**

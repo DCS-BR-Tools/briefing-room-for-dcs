@@ -1,0 +1,11 @@
+[
+  {
+    "type": "Christen Eagle II",
+    "families": ["PlaneTransport"],
+    "lowPolly": false,
+    "playerControllable": false,
+    "operators": {
+      "USA": [1970, 2020]
+    }
+  }
+]

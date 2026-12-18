@@ -1,0 +1,23 @@
+[
+  {
+    "type": "FlagPole",
+    "families": ["StaticDecorative"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": true
+  },
+  {
+    "type": "container_20ft",
+    "families": ["StaticStructureProduction"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": false
+  },
+  {
+    "type": "container_40ft",
+    "families": ["StaticStructureProduction"],
+    "operational": [1940, 2020],
+    "lowPolly": false,
+    "immovable": true
+  }
+]

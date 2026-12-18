@@ -1,0 +1,5433 @@
+[
+  {
+    "type": "Mi-24P",
+    "callsigns": {
+      "0": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "2": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "3": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "4": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "5": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "6": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "7": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "8": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "9": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "10": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "11": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "12": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "13": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "15": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "16": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "20": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "21": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "22": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "23": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "25": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "26": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "28": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "29": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "30": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "31": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "32": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "33": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "34": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "35": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "36": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "37": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "38": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "39": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "40": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "41": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "42": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "43": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "44": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "45": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "46": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "47": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "48": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "49": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "50": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "51": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "52": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "53": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "54": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "55": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "56": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "57": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "58": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "59": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "60": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "61": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "62": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "63": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "64": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "65": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "66": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "69": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "70": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "71": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "72": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "73": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "74": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "75": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "76": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "77": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "78": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "79": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "80": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "81": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "82": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "83": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "84": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "85": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "86": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "87": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "88": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "89": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "90": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "91": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ],
+      "92": [
+        {
+          "Name": "Enfield",
+          "WorldID": 1,
+          "soundFile": "Enfield"
+        },
+        {
+          "Name": "Springfield",
+          "WorldID": 2,
+          "soundFile": "Springfield"
+        },
+        {
+          "Name": "Uzi",
+          "WorldID": 3,
+          "soundFile": "Uzi"
+        },
+        {
+          "Name": "Colt",
+          "WorldID": 4,
+          "soundFile": "Colt"
+        },
+        {
+          "Name": "Dodge",
+          "WorldID": 5,
+          "soundFile": "Dodge"
+        },
+        {
+          "Name": "Ford",
+          "WorldID": 6,
+          "soundFile": "Ford"
+        },
+        {
+          "Name": "Chevy",
+          "WorldID": 7,
+          "soundFile": "Chevy"
+        },
+        {
+          "Name": "Pontiac",
+          "WorldID": 8,
+          "soundFile": "Pontiac"
+        }
+      ]
+    },
+    "height": 4.354,
+    "length": 20.953,
+    "paintSchemes": {
+      "0": [
+        [
+          "russian air force",
+          "RF Air Force Standard"
+        ],
+        [
+          "af ussr",
+          "USSR Air Force"
+        ],
+        [
+          "af standard3 old",
+          "RF Air Force (weathered) type3"
+        ],
+        [
+          "af 440 ovp",
+          "RF Air Force, 440th Helicopter Regiment"
+        ],
+        [
+          "af syzran afb",
+          "RF Air Force, Syzran AFB"
+        ],
+        [
+          "af torzhok afb",
+          "RF Air Force, aerobatics team 'Berkuts'"
+        ],
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "1": [
+        [
+          "ukrainian army aviation",
+          "Ukrainian Army Aviation"
+        ],
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "2": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "3": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "4": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "5": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "6": [
+        [
+          "gdr mi-24p",
+          "GDR Mi-24P No. 3xx Bort"
+        ],
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "7": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "8": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "9": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "10": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "11": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "12": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "13": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "15": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "16": [
+        [
+          "georgian air force",
+          "Georgian Air Force"
+        ],
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "17": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "18": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "19": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "20": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "21": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "22": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "23": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "24": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "25": [
+        [
+          "bulgarian air force 129",
+          "Bulgarian Air Force 129"
+        ],
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "26": [
+        [
+          "czech republic",
+          "Czech Republic "
+        ],
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "27": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "28": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "29": [
+        [
+          "egyptian air force",
+          "Egyptian Air Force"
+        ],
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "30": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "31": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "32": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "33": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "34": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "35": [
+        [
+          "iqaf",
+          "Iraqi Army Air Corps"
+        ],
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "36": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "37": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "38": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "39": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "40": [
+        [
+          "polish 49psb",
+          "Polish 49 PSB"
+        ],
+        [
+          "polish 56blot",
+          "Polish 56 BLot"
+        ],
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "41": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "42": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "43": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "44": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "45": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "46": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "47": [
+        [
+          "syaaf",
+          "Syrian Air Force"
+        ],
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "48": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "49": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "50": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "51": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "52": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "53": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "54": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "55": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "56": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "57": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "58": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "59": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "60": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "61": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "62": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "63": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "64": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "65": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "66": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "67": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "68": [
+        [
+          "russian air force",
+          "RF Air Force Standard"
+        ],
+        [
+          "af ussr",
+          "USSR Air Force"
+        ],
+        [
+          "af standard3 old",
+          "RF Air Force (weathered) type3"
+        ],
+        [
+          "af bagram ove autumn 1988",
+          "AF Bagram OVE autumn 1988"
+        ],
+        [
+          "262nd_shq_ussr",
+          "USSR AF, 262nd Separate Helicopter Squadron"
+        ],
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "69": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "70": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "71": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "72": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "73": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "74": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "75": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "76": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "77": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "78": [
+        [
+          "gdr mi-24p",
+          "GDR Mi-24P No. 3xx Bort"
+        ],
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "79": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "80": [
+        [
+          "azerbaijan army 1993",
+          "Azerbaijan Army 1993 Static Bort"
+        ],
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "81": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "82": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "83": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "84": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "85": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "86": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "87": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "88": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "89": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "90": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "91": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ],
+      "92": [
+        [
+          "united nations",
+          "United Nations"
+        ],
+        [
+          "united states coast guard mi-24",
+          "'United States Coast Guard' Mi-24"
+        ]
+      ]
+    },
+    "panelRadio": [
+      {
+        "channels": [
+          {
+            "connect": true,
+            "default": 127.5,
+            "modulation": "AM",
+            "name": "Channel 0"
+          },
+          {
+            "default": 135,
+            "modulation": "AM",
+            "name": "Channel 1"
+          },
+          {
+            "default": 136,
+            "modulation": "AM",
+            "name": "Channel 2"
+          },
+          {
+            "default": 127,
+            "modulation": "AM",
+            "name": "Channel 3"
+          },
+          {
+            "default": 125,
+            "modulation": "AM",
+            "name": "Channel 4"
+          },
+          {
+            "default": 121,
+            "modulation": "AM",
+            "name": "Channel 5"
+          },
+          {
+            "default": 141,
+            "modulation": "AM",
+            "name": "Channel 6"
+          },
+          {
+            "default": 128,
+            "modulation": "AM",
+            "name": "Channel 7"
+          },
+          {
+            "default": 126,
+            "modulation": "AM",
+            "name": "Channel 8"
+          },
+          {
+            "default": 133,
+            "modulation": "AM",
+            "name": "Channel 9"
+          },
+          {
+            "default": 130,
+            "modulation": "AM",
+            "name": "Channel 10"
+          },
+          {
+            "default": 129,
+            "modulation": "AM",
+            "name": "Channel 11"
+          },
+          {
+            "default": 123,
+            "modulation": "AM",
+            "name": "Channel 12"
+          },
+          {
+            "default": 131,
+            "modulation": "AM",
+            "name": "Channel 13"
+          },
+          {
+            "default": 134,
+            "modulation": "AM",
+            "name": "Channel 14"
+          },
+          {
+            "default": 132,
+            "modulation": "AM",
+            "name": "Channel 15"
+          },
+          {
+            "default": 138,
+            "modulation": "AM",
+            "name": "Channel 16"
+          },
+          {
+            "default": 122,
+            "modulation": "AM",
+            "name": "Channel 17"
+          },
+          {
+            "default": 124,
+            "modulation": "AM",
+            "name": "Channel 18"
+          },
+          {
+            "default": 137,
+            "modulation": "AM",
+            "name": "Channel 19"
+          }
+        ],
+        "name": "R-863",
+        "range": {
+          "max": 399.9,
+          "min": 100
+        }
+      },
+      {
+        "channels": [
+          {
+            "default": 21.5,
+            "modulation": "FM",
+            "name": "Channel 0"
+          },
+          {
+            "default": 25.7,
+            "modulation": "FM",
+            "name": "Channel 1"
+          },
+          {
+            "default": 27,
+            "modulation": "FM",
+            "name": "Channel 2"
+          },
+          {
+            "default": 28,
+            "modulation": "FM",
+            "name": "Channel 3"
+          },
+          {
+            "default": 30,
+            "modulation": "FM",
+            "name": "Channel 4"
+          },
+          {
+            "default": 32,
+            "modulation": "FM",
+            "name": "Channel 5"
+          },
+          {
+            "default": 40,
+            "modulation": "FM",
+            "name": "Channel 6"
+          },
+          {
+            "default": 50,
+            "modulation": "FM",
+            "name": "Channel 7"
+          },
+          {
+            "default": 55.5,
+            "modulation": "FM",
+            "name": "Channel 8"
+          },
+          {
+            "default": 59.9,
+            "modulation": "FM",
+            "name": "Channel 9"
+          }
+        ],
+        "name": "R-828",
+        "range": {
+          "max": 59.9,
+          "min": 20
+        }
+      }
+    ],
+    "payloadPresets": [
+      {
+        "pylons": [
+          {
+            "CLSID": "{B919B0F4-7C25-455E-9A02-CEA51DB895E3}",
+            "num": 6
+          },
+          {
+            "CLSID": "{B919B0F4-7C25-455E-9A02-CEA51DB895E3}",
+            "num": 1
+          },
+          {
+            "CLSID": "{2x9M114_with_adapter}",
+            "num": 5
+          },
+          {
+            "CLSID": "{2x9M114_with_adapter}",
+            "num": 2
+          },
+          {
+            "CLSID": "{6A4B9E69-64FE-439a-9163-3A87FB6A4D81}",
+            "num": 4
+          },
+          {
+            "CLSID": "{6A4B9E69-64FE-439a-9163-3A87FB6A4D81}",
+            "num": 3
+          }
+        ],
+        "tasks": [
+          31,
+          32
+        ],
+        "displayName": "2xB8V20 (S-8KOM)+8xATGM 9M114",
+        "name": "2xB8V20 (S-8KOM)+8xATGM 9M114"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "{B919B0F4-7C25-455E-9A02-CEA51DB895E3}",
+            "num": 6
+          },
+          {
+            "CLSID": "{B919B0F4-7C25-455E-9A02-CEA51DB895E3}",
+            "num": 1
+          },
+          {
+            "CLSID": "{6A4B9E69-64FE-439a-9163-3A87FB6A4D81}",
+            "num": 4
+          },
+          {
+            "CLSID": "{6A4B9E69-64FE-439a-9163-3A87FB6A4D81}",
+            "num": 3
+          }
+        ],
+        "tasks": [
+          31,
+          18
+        ],
+        "displayName": "2xB8V20 ( S-8KOM)+4xATGM 9M114",
+        "name": "2xB8V20 ( S-8KOM)+4xATGM 9M114"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "{6A4B9E69-64FE-439a-9163-3A87FB6A4D81}",
+            "num": 4
+          },
+          {
+            "CLSID": "{6A4B9E69-64FE-439a-9163-3A87FB6A4D81}",
+            "num": 3
+          },
+          {
+            "CLSID": "{6A4B9E69-64FE-439a-9163-3A87FB6A4D81}",
+            "num": 2
+          },
+          {
+            "CLSID": "{6A4B9E69-64FE-439a-9163-3A87FB6A4D81}",
+            "num": 5
+          },
+          {
+            "CLSID": "{B919B0F4-7C25-455E-9A02-CEA51DB895E3}",
+            "num": 1
+          },
+          {
+            "CLSID": "{B919B0F4-7C25-455E-9A02-CEA51DB895E3}",
+            "num": 6
+          }
+        ],
+        "tasks": [
+          31
+        ],
+        "displayName": "4xB8V20 (S-8KOM)+4xATGM 9M114",
+        "name": "4xB8V20 (S-8KOM)+4xATGM 9M114"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "{6A4B9E69-64FE-439a-9163-3A87FB6A4D81}",
+            "num": 4
+          },
+          {
+            "CLSID": "{6A4B9E69-64FE-439a-9163-3A87FB6A4D81}",
+            "num": 3
+          },
+          {
+            "CLSID": "{3C612111-C7AD-476E-8A8E-2485812F4E5C}",
+            "num": 2
+          },
+          {
+            "CLSID": "{3C612111-C7AD-476E-8A8E-2485812F4E5C}",
+            "num": 5
+          },
+          {
+            "CLSID": "{B919B0F4-7C25-455E-9A02-CEA51DB895E3}",
+            "num": 1
+          },
+          {
+            "CLSID": "{B919B0F4-7C25-455E-9A02-CEA51DB895E3}",
+            "num": 6
+          }
+        ],
+        "tasks": [
+          31
+        ],
+        "displayName": "2xB8V20 (S-8KOM)+2xBombs-250+4xATGM 9M114",
+        "name": "2xB8V20 (S-8KOM)+2xBombs-250+4xATGM 9M114"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "B_8V20A_OFP2",
+            "num": 4
+          },
+          {
+            "CLSID": "B_8V20A_OFP2",
+            "num": 3
+          },
+          {
+            "CLSID": "{B919B0F4-7C25-455E-9A02-CEA51DB895E3}",
+            "num": 1
+          },
+          {
+            "CLSID": "{B919B0F4-7C25-455E-9A02-CEA51DB895E3}",
+            "num": 6
+          }
+        ],
+        "tasks": [
+          31
+        ],
+        "displayName": "2xB8V20 (S-8OFP2)+4xATGM 9M114",
+        "name": "2xB8V20 (S-8OFP2)+4xATGM 9M114"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "{UB-32A-24}",
+            "num": 4
+          },
+          {
+            "CLSID": "{UB-32A-24}",
+            "num": 3
+          },
+          {
+            "CLSID": "{UB-32A-24}",
+            "num": 2
+          },
+          {
+            "CLSID": "{UB-32A-24}",
+            "num": 5
+          },
+          {
+            "CLSID": "{B919B0F4-7C25-455E-9A02-CEA51DB895E3}",
+            "num": 1
+          },
+          {
+            "CLSID": "{B919B0F4-7C25-455E-9A02-CEA51DB895E3}",
+            "num": 6
+          }
+        ],
+        "tasks": [
+          31
+        ],
+        "displayName": "4xUB-32A (S-5KO)+4xATGM 9M114",
+        "name": "4xUB-32A (S-5KO)+4xATGM 9M114"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "{B919B0F4-7C25-455E-9A02-CEA51DB895E3}",
+            "num": 6
+          },
+          {
+            "CLSID": "{B919B0F4-7C25-455E-9A02-CEA51DB895E3}",
+            "num": 1
+          },
+          {
+            "CLSID": "GUV_VOG",
+            "num": 5
+          },
+          {
+            "CLSID": "GUV_VOG",
+            "num": 4
+          },
+          {
+            "CLSID": "GUV_VOG",
+            "num": 3
+          },
+          {
+            "CLSID": "GUV_VOG",
+            "num": 2
+          }
+        ],
+        "tasks": [
+          31
+        ],
+        "displayName": "4xGUV-1 AP30+4xATGM 9M114",
+        "name": "4xGUV-1 AP30+4xATGM 9M114"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "{B919B0F4-7C25-455E-9A02-CEA51DB895E3}",
+            "num": 6
+          },
+          {
+            "CLSID": "{B919B0F4-7C25-455E-9A02-CEA51DB895E3}",
+            "num": 1
+          },
+          {
+            "CLSID": "GUV_VOG",
+            "num": 4
+          },
+          {
+            "CLSID": "GUV_VOG",
+            "num": 3
+          }
+        ],
+        "tasks": [
+          31
+        ],
+        "displayName": "2xGUV-1 AP30+4xATGM 9M114",
+        "name": "2xGUV-1 AP30+4xATGM 9M114"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "GUV_YakB_GSHP",
+            "num": 4
+          },
+          {
+            "CLSID": "GUV_YakB_GSHP",
+            "num": 3
+          },
+          {
+            "CLSID": "{B919B0F4-7C25-455E-9A02-CEA51DB895E3}",
+            "num": 1
+          },
+          {
+            "CLSID": "{B919B0F4-7C25-455E-9A02-CEA51DB895E3}",
+            "num": 6
+          }
+        ],
+        "tasks": [
+          31,
+          18
+        ],
+        "displayName": "2xGUV-1 (GUN 12.7+2x7.62) +4xATGM 9M114",
+        "name": "2xGUV-1 (GUN 12.7+2x7.62) +4xATGM 9M114"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "{B919B0F4-7C25-455E-9A02-CEA51DB895E3}",
+            "num": 6
+          },
+          {
+            "CLSID": "{B919B0F4-7C25-455E-9A02-CEA51DB895E3}",
+            "num": 1
+          },
+          {
+            "CLSID": "{96A7F676-F956-404A-AD04-F33FB2C74884}",
+            "num": 4
+          },
+          {
+            "CLSID": "{96A7F676-F956-404A-AD04-F33FB2C74884}",
+            "num": 3
+          },
+          {
+            "CLSID": "{2x9M114_with_adapter}",
+            "num": 5
+          },
+          {
+            "CLSID": "{2x9M114_with_adapter}",
+            "num": 2
+          }
+        ],
+        "tasks": [
+          31,
+          32
+        ],
+        "displayName": "2xKMGU (96 AO 2.5RT)+8xATGM 9M114",
+        "name": "2xKMGU (96 AO 2.5RT)+8xATGM 9M114"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "{B919B0F4-7C25-455E-9A02-CEA51DB895E3}",
+            "num": 6
+          },
+          {
+            "CLSID": "{B919B0F4-7C25-455E-9A02-CEA51DB895E3}",
+            "num": 1
+          },
+          {
+            "CLSID": "{FC56DF80-9B09-44C5-8976-DCFAFF219062}",
+            "num": 2
+          },
+          {
+            "CLSID": "{FC56DF80-9B09-44C5-8976-DCFAFF219062}",
+            "num": 5
+          }
+        ],
+        "tasks": [
+          31,
+          30,
+          32
+        ],
+        "displayName": "2xB-13L+4xATGM 9M114",
+        "name": "2xB-13L+4xATGM 9M114"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "{B919B0F4-7C25-455E-9A02-CEA51DB895E3}",
+            "num": 6
+          },
+          {
+            "CLSID": "{B919B0F4-7C25-455E-9A02-CEA51DB895E3}",
+            "num": 1
+          },
+          {
+            "CLSID": "{APU_68_S-24}",
+            "num": 2
+          },
+          {
+            "CLSID": "{APU_68_S-24}",
+            "num": 5
+          }
+        ],
+        "tasks": [
+          31,
+          30,
+          32
+        ],
+        "displayName": "2xS-24B+4xATGM 9M114",
+        "name": "2xS-24B+4xATGM 9M114"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "{B919B0F4-7C25-455E-9A02-CEA51DB895E3}",
+            "num": 1
+          },
+          {
+            "CLSID": "{B919B0F4-7C25-455E-9A02-CEA51DB895E3}",
+            "num": 6
+          },
+          {
+            "CLSID": "{APU_68_S-24}",
+            "num": 2
+          },
+          {
+            "CLSID": "{APU_68_S-24}",
+            "num": 3
+          },
+          {
+            "CLSID": "{APU_68_S-24}",
+            "num": 4
+          },
+          {
+            "CLSID": "{APU_68_S-24}",
+            "num": 5
+          }
+        ],
+        "tasks": [
+          31,
+          30,
+          32
+        ],
+        "displayName": "4xS-24B+4xATGM 9M114",
+        "name": "4xS-24B+4xATGM 9M114"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "{B919B0F4-7C25-455E-9A02-CEA51DB895E3}",
+            "num": 6
+          },
+          {
+            "CLSID": "{B919B0F4-7C25-455E-9A02-CEA51DB895E3}",
+            "num": 1
+          },
+          {
+            "CLSID": "{37DCC01E-9E02-432F-B61D-10C166CA2798}",
+            "num": 3
+          },
+          {
+            "CLSID": "{37DCC01E-9E02-432F-B61D-10C166CA2798}",
+            "num": 4
+          }
+        ],
+        "tasks": [
+          31
+        ],
+        "displayName": "2xBombs-500+4xATGM 9M114",
+        "name": "2xBombs-500+4xATGM 9M114"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "{B919B0F4-7C25-455E-9A02-CEA51DB895E3}",
+            "num": 6
+          },
+          {
+            "CLSID": "{B919B0F4-7C25-455E-9A02-CEA51DB895E3}",
+            "num": 1
+          },
+          {
+            "CLSID": "{3C612111-C7AD-476E-8A8E-2485812F4E5C}",
+            "num": 2
+          },
+          {
+            "CLSID": "{3C612111-C7AD-476E-8A8E-2485812F4E5C}",
+            "num": 3
+          },
+          {
+            "CLSID": "{3C612111-C7AD-476E-8A8E-2485812F4E5C}",
+            "num": 4
+          },
+          {
+            "CLSID": "{3C612111-C7AD-476E-8A8E-2485812F4E5C}",
+            "num": 5
+          }
+        ],
+        "tasks": [
+          31
+        ],
+        "displayName": "4xBombs-250+4ATGM 9M114",
+        "name": "4xBombs-250+4ATGM 9M114"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "{7AEC222D-C523-425e-B714-719C0D1EB14D}",
+            "num": 4
+          },
+          {
+            "CLSID": "{7AEC222D-C523-425e-B714-719C0D1EB14D}",
+            "num": 3
+          },
+          {
+            "CLSID": "{B919B0F4-7C25-455E-9A02-CEA51DB895E3}",
+            "num": 1
+          },
+          {
+            "CLSID": "{B919B0F4-7C25-455E-9A02-CEA51DB895E3}",
+            "num": 6
+          }
+        ],
+        "tasks": [
+          31
+        ],
+        "displayName": "2xRBK-500 (PTAB-1M)+4xATGM 9M114",
+        "name": "2xRBK-500 (PTAB-1M)+4xATGM 9M114"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "{B919B0F4-7C25-455E-9A02-CEA51DB895E3}",
+            "num": 6
+          },
+          {
+            "CLSID": "{B919B0F4-7C25-455E-9A02-CEA51DB895E3}",
+            "num": 1
+          },
+          {
+            "CLSID": "{RBK_500U_OAB_2_5RT}",
+            "num": 3
+          },
+          {
+            "CLSID": "{RBK_500U_OAB_2_5RT}",
+            "num": 4
+          }
+        ],
+        "tasks": [
+          31
+        ],
+        "displayName": "2xRBK-500U (OAB 2.5RT)+4xATGM 9M114",
+        "name": "2xRBK-500U (OAB 2.5RT)+4xATGM 9M114"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "{4203753F-8198-4E85-9924-6F8FF679F9FF}",
+            "num": 3
+          },
+          {
+            "CLSID": "{4203753F-8198-4E85-9924-6F8FF679F9FF}",
+            "num": 4
+          },
+          {
+            "CLSID": "{4203753F-8198-4E85-9924-6F8FF679F9FF}",
+            "num": 2
+          },
+          {
+            "CLSID": "{4203753F-8198-4E85-9924-6F8FF679F9FF}",
+            "num": 5
+          },
+          {
+            "CLSID": "{B919B0F4-7C25-455E-9A02-CEA51DB895E3}",
+            "num": 1
+          },
+          {
+            "CLSID": "{B919B0F4-7C25-455E-9A02-CEA51DB895E3}",
+            "num": 6
+          }
+        ],
+        "tasks": [
+          31
+        ],
+        "displayName": "4xRBK-250 (42 PTAB 2.5M) +4ATGM 9M114",
+        "name": "4xRBK-250 (42 PTAB 2.5M) +4ATGM 9M114"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "{RBK_250_275_AO_1SCH}",
+            "num": 5
+          },
+          {
+            "CLSID": "{RBK_250_275_AO_1SCH}",
+            "num": 4
+          },
+          {
+            "CLSID": "{RBK_250_275_AO_1SCH}",
+            "num": 3
+          },
+          {
+            "CLSID": "{RBK_250_275_AO_1SCH}",
+            "num": 2
+          },
+          {
+            "CLSID": "{B919B0F4-7C25-455E-9A02-CEA51DB895E3}",
+            "num": 1
+          },
+          {
+            "CLSID": "{B919B0F4-7C25-455E-9A02-CEA51DB895E3}",
+            "num": 6
+          }
+        ],
+        "tasks": [
+          31
+        ],
+        "displayName": "4xRBK-250-275 (150 AO-1SCh)+4ATGM 9M114",
+        "name": "4xRBK-250-275 (150 AO-1SCh)+4ATGM 9M114"
+      },
+      {
+        "pylons": [
+          {
+            "CLSID": "{PTB_450}",
+            "num": 5
+          },
+          {
+            "CLSID": "{PTB_450}",
+            "num": 2
+          },
+          {
+            "CLSID": "{PTB_450}",
+            "num": 3
+          },
+          {
+            "CLSID": "{PTB_450}",
+            "num": 4
+          },
+          {
+            "CLSID": "{9M114 Shturm-V-2 Rack}",
+            "num": 1
+          },
+          {
+            "CLSID": "{9M114 Shturm-V-2 Rack}",
+            "num": 6
+          }
+        ],
+        "tasks": [
+          32
+        ],
+        "displayName": "4xPTB-450 Fuel tank",
+        "name": "4xPTB-450 Fuel tank"
+      }
+    ],
+    "displayName": "Mi-24P",
+    "categories": [],
+    "module": "Mi-24P AI by Eagle Dynamics",
+    "tasks": [
+      {
+        "Name": "CAS",
+        "OldID": "CAS",
+        "WorldID": 31
+      },
+      {
+        "Name": "Ground Attack",
+        "OldID": "Ground Attack",
+        "WorldID": 32
+      },
+      {
+        "Name": "Escort",
+        "OldID": "Escort",
+        "WorldID": 18
+      },
+      {
+        "Name": "Transport",
+        "OldID": "Transport",
+        "WorldID": 35
+      },
+      {
+        "Name": "AFAC",
+        "OldID": "AFAC",
+        "WorldID": 16
+      },
+      {
+        "Name": "Anti-ship Strike",
+        "OldID": "Antiship Strike",
+        "WorldID": 30
+      }
+    ],
+    "fuel": 1701,
+    "flares": 192,
+    "chaff": 0,
+    "extraProps": [
+      {
+        "defValue": 90,
+        "id": "LeftEngineResource"
+      },
+      {
+        "defValue": 90,
+        "id": "RightEngineResource"
+      },
+      {
+        "defValue": true,
+        "id": "ExhaustScreen"
+      },
+      {
+        "defValue": true,
+        "id": "NS430allow"
+      },
+      {
+        "defValue": true,
+        "id": "PilotNVG"
+      },
+      {
+        "defValue": true,
+        "id": "OperatorNVG"
+      },
+      {
+        "defValue": true,
+        "id": "R60equipment"
+      },
+      {
+        "id": "ai_Label"
+      },
+      {
+        "defValue": 0,
+        "id": "OverrideIFF"
+      },
+      {
+        "defValue": 90,
+        "id": "GunnersAISkill"
+      },
+      {
+        "defValue": false,
+        "id": "SimplifiedAI"
+      },
+      {
+        "defValue": false,
+        "id": "HideAngleBoxes"
+      },
+      {
+        "defValue": true,
+        "id": "TrackAirTargets"
+      },
+      {
+        "id": "mul_Label"
+      },
+      {
+        "defValue": 0,
+        "id": "NetCrewControlPriority"
+      },
+      {
+        "defValue": false,
+        "id": "HumanOrchestra"
+      }
+    ],
+    "radio": {
+      "frequency": 127.5,
+      "modulation": 0
+    },
+    "ammoType": 1,
+    "maxAlt": 2200,
+    "cruiseSpeed": 270,
+    "shape": "Mi-24P",
+    "width": 17.3
+  }
+]

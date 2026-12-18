@@ -1,0 +1,12 @@
+[
+  {
+    "type": "F-15ESE",
+    "families": ["PlaneStrike", "PlaneFighter"],
+    "lowPolly": false,
+    "playerControllable": true,
+    "operators": {
+      "SaudiArabia": [2010, 2020],
+      "SouthKorea": [2000, 2020]
+    }
+  }
+]

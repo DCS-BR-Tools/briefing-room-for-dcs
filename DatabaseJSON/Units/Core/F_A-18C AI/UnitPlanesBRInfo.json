@@ -1,0 +1,46 @@
+[
+  {
+    "type": "F/A-18A",
+    "families": ["PlaneFighter", "PlaneSEAD", "PlaneStrike", "PlaneCATOBAR"],
+    "lowPolly": true,
+    "playerControllable": false,
+    "operators": {
+      "USA": [1980, 2020],
+      "USAFAggressors": [1980, 2020],
+      "Australia": [1980, 2020],
+      "UnitedNationsPeacekeepers": [1980, 2020]
+    }
+  },
+  {
+    "type": "F/A-18C",
+    "families": ["PlaneFighter", "PlaneSEAD", "PlaneStrike", "PlaneCATOBAR"],
+    "lowPolly": false,
+    "playerControllable": false,
+    "operators": {
+      "USA": [1980, 2020],
+      "USAFAggressors": [1980, 2020],
+      "Canada": [1980, 2020],
+      "Spain": [1980, 2020],
+      "Australia": [1980, 2020],
+      "Switzerland": [1980, 2020],
+      "Finland": [1980, 2020],
+      "Kuwait": [1980, 2020],
+      "UnitedNationsPeacekeepers": [1980, 2020]
+    }
+  },
+  {
+    "type": "FA-18C_hornet",
+    "families": ["PlaneFighter", "PlaneSEAD", "PlaneStrike", "PlaneCATOBAR"],
+    "lowPolly": false,
+    "playerControllable": true,
+    "operators": {
+      "USA": [1980, 2020],
+      "Australia": [1980, 2020],
+      "Canada": [1980, 2020],
+      "Finland": [1990, 2020],
+      "Kuwait": [1990, 2020],
+      "Spain": [1980, 2020],
+      "Switzerland": [1990, 2020]
+    }
+  }
+]

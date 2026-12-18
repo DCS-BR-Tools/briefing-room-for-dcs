@@ -1,0 +1,26 @@
+[
+  {
+        "type": "Ka-50",
+        "families": [
+            "HelicopterAttack"
+        ],
+        "lowPolly": false,
+        "playerControllable": true,
+        "operators": {
+            "Russia": [1990, 2020],
+            "USSR": [1990, 2020]
+        }
+    },
+  {
+        "type": "Ka-50_3",
+        "families": [
+            "HelicopterAttack"
+        ],
+        "lowPolly": false,
+        "playerControllable": true,
+        "operators": {
+            "Russia": [1990, 2020],
+            "USSR": [1990, 2020]
+        }
+    }
+]

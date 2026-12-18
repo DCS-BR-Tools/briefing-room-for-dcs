@@ -1,0 +1,152 @@
+[
+  {
+    "type": "Belgian gate",
+    "displayName": "Belgian gate",
+    "module": "WWII Armour and Technics",
+    "shapeName": "Belgian_gate"
+  },
+  {
+    "type": "Concertina wire",
+    "displayName": "Concertina wire",
+    "module": "WWII Armour and Technics",
+    "shapeName": "Concertina_wire"
+  },
+  {
+    "type": "Czech hedgehogs 1",
+    "displayName": "Czech hedgehogs 1",
+    "module": "WWII Armour and Technics",
+    "shapeName": "Czech_hedgehogs_01"
+  },
+  {
+    "type": "Czech hedgehogs 2",
+    "displayName": "Czech hedgehogs 2",
+    "module": "WWII Armour and Technics",
+    "shapeName": "Czech_hedgehogs_02"
+  },
+  {
+    "type": "Dragonteeth 1",
+    "displayName": "Dragonteeth 1",
+    "module": "WWII Armour and Technics",
+    "shapeName": "Dragonsteeth"
+  },
+  {
+    "type": "Dragonteeth 2",
+    "displayName": "Dragonteeth 2",
+    "module": "WWII Armour and Technics",
+    "shapeName": "Dragonsteeth_01"
+  },
+  {
+    "type": "Dragonteeth 3",
+    "displayName": "Dragonteeth 3",
+    "module": "WWII Armour and Technics",
+    "shapeName": "Dragonsteeth_02"
+  },
+  {
+    "type": "Dragonteeth 4",
+    "displayName": "Dragonteeth 4",
+    "module": "WWII Armour and Technics",
+    "shapeName": "Dragonsteeth_03"
+  },
+  {
+    "type": "Dragonteeth 5",
+    "displayName": "Dragonteeth 5",
+    "module": "WWII Armour and Technics",
+    "shapeName": "Dragonsteeth_04"
+  },
+  {
+    "type": "Fire Control Bunker",
+    "displayName": "Fire control bunker",
+    "module": "WWII Armour and Technics",
+    "shapeName": "fire_control"
+  },
+  {
+    "type": "Freya_Shelter_Brick",
+    "displayName": "Freya Shelter Brick",
+    "module": "WWII Armour and Technics",
+    "shapeName": "Freya_Shelter_Brick"
+  },
+  {
+    "type": "Freya_Shelter_Concrete",
+    "displayName": "Freya Shelter Concrete",
+    "module": "WWII Armour and Technics",
+    "shapeName": "Freya_Shelter_Concrete"
+  },
+  {
+    "type": "Haystack 1",
+    "displayName": "Haystack 1",
+    "module": "WWII Armour and Technics",
+    "shapeName": "Haystack_1"
+  },
+  {
+    "type": "Haystack 2",
+    "displayName": "Haystack 2",
+    "module": "WWII Armour and Technics",
+    "shapeName": "Haystack_2"
+  },
+  {
+    "type": "Haystack 3",
+    "displayName": "Haystack 3",
+    "module": "WWII Armour and Technics",
+    "shapeName": "Haystack_3"
+  },
+  {
+    "type": "Haystack 4",
+    "displayName": "Haystack 4",
+    "module": "WWII Armour and Technics",
+    "shapeName": "Haystack_4"
+  },
+  {
+    "type": "Hemmkurvenhindernis",
+    "displayName": "Hemmkurvenhindernis",
+    "module": "WWII Armour and Technics",
+    "shapeName": "Curved_rail"
+  },
+  {
+    "type": "Log posts 1",
+    "displayName": "Log posts 1",
+    "module": "WWII Armour and Technics",
+    "shapeName": "Log_posts"
+  },
+  {
+    "type": "Log posts 2",
+    "displayName": "Log posts 2",
+    "module": "WWII Armour and Technics",
+    "shapeName": "Log_posts_01"
+  },
+  {
+    "type": "Log posts 3",
+    "displayName": "Log posts 3",
+    "module": "WWII Armour and Technics",
+    "shapeName": "Log_posts_02"
+  },
+  {
+    "type": "Log ramps 1",
+    "displayName": "Log ramps 1",
+    "module": "WWII Armour and Technics",
+    "shapeName": "Log_ramps"
+  },
+  {
+    "type": "Log ramps 2",
+    "displayName": "Log ramps 2",
+    "module": "WWII Armour and Technics",
+    "shapeName": "Log_ramps_01"
+  },
+  {
+    "type": "Log ramps 3",
+    "displayName": "Log ramps 3",
+    "module": "WWII Armour and Technics",
+    "shapeName": "Log_ramps_02"
+  },
+  {
+    "type": "Siegfried Line",
+    "displayName": "Siegfried line",
+    "module": "WWII Armour and Technics",
+    "shapeName": "Siegfried_Line"
+  },
+  {
+    "type": "Tetrahydra",
+    "displayName": "Tetrahydra",
+    "module": "WWII Armour and Technics",
+    "shapeName": "Concrete_tetra"
+  }
+]
