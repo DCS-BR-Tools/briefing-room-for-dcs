@@ -109,13 +109,13 @@ local function spawnHeloAtRandomPoint(markerPoint)
     }
 
     coalition.addGroup(FARP_COUNTRY_ID, Group.Category.HELICOPTER, heloGroupData)
-    trigger.action.outText(heloGroupName .. " helicopter spawned at random location.", 10)
+    trigger.action.outText(heloGroupName .. " $LANG_BRFATSPAWN$", 10)
 end
 
 -- Function to set FATCOW_EXPIRED flag to true
 function setFATCOWExpiredFlag()
     trigger.action.setUserFlag("FATCOW_EXPIRED", true)
-    trigger.action.outText("FARP duration expired.", 10)
+    trigger.action.outText("$LANG_BRFATEXPIRED$", 10)
 	despawnFARP()
 end
 
@@ -177,7 +177,7 @@ function onMapMarkerChange(event)
                     -- Assign mission to the helicopter
                     controller:setTask(mission)
 
-                    trigger.action.outText(heloGroupName .. heloNum .. " is " .. FATCOW_SPAWN_DISTANCE .. " miles out. Moving to waypoint and preparing to land at marker location.", 10)
+                    trigger.action.outText(heloGroupName .. heloNum .. " $LANG_BRFATDISTANCE$ " .. FATCOW_SPAWN_DISTANCE .. " $LANG_BRFATLANDING$", 10)
 
                     -- Add advanced waypoint action to land at the marked point
                     local landTask = {
@@ -205,7 +205,7 @@ function onMapMarkerChange(event)
                                     -- After ensuring it has landed, apply the delay
                                     timer.scheduleFunction(function()
                                         spawnFARP(heloGroupName)
-										trigger.action.outText(heloGroupName .. heloNum .. " has landed. FARP will be active for ".. FARP_DURATION/60 .. " minutes.", 10)
+										trigger.action.outText(heloGroupName .. heloNum .. " $LANG_BRFATLANDED$ ".. FARP_DURATION/60 .. " $LANG_BRFATMINUTES$", 10)
                                     end, {}, timer.getTime() + FARP_ERECT_DELAY)
 									  -- Set a dedicated function to set FATCOW_EXPIRED to true after FARP_DURATION
 										timer.scheduleFunction(setFATCOWExpiredFlag, {}, timer.getTime() + FARP_DURATION)
@@ -217,10 +217,10 @@ function onMapMarkerChange(event)
                         end
                     end, {}, timer.getTime() + 10) 
                 else
-                    trigger.action.outText("Unable to control FATCOW. No valid controller found.", 10)
+                    trigger.action.outText("$LANG_BRFATCONTROL$", 10)
                 end
             else
-                trigger.action.outText("Unable to find the FATCOW helicopter group.", 10)
+                trigger.action.outText("$LANG_BRFATGROUP$", 10)
             end
         end, {}, timer.getTime() + 1)
     end
@@ -389,7 +389,7 @@ function spawnFARP(heliName)
 		 -- Get MGRS coordinates of the FARP and display message
         local mgrsCoord = coord.LLtoMGRS(coord.LOtoLL({ lon = farpX, lat = farpZ }))
         local mgrsString = mgrsCoord.UTMZone .. ' ' .. mgrsCoord.MGRSDigraph .. ' ' .. math.floor(mgrsCoord.Easting / 10) .. ' ' .. math.floor(mgrsCoord.Northing / 10)
-        trigger.action.outText("FARP deployed at MGRS: " .. mgrsString, 30)
+        trigger.action.outText("$LANG_BRFATPOSITION$ " .. mgrsString, 30)
 		
 		-- Static objects
 		
@@ -531,7 +531,7 @@ function spawnFARP(heliName)
 		-- fill FARP Warehouse 5 seconds after spawn
 		timer.scheduleFunction(FARP_FILL, {}, timer.getTime() + 5)
     else
-        trigger.action.outText("FATCOW helicopter not found!", 10)
+        trigger.action.outText("$LANG_BRFATMISSING$", 10)
     end
 end
 
@@ -549,7 +549,7 @@ function despawnFARP()
             obj:destroy()
         end
     end
-    trigger.action.outText("FATCOW FARP deactivated!", 10)
+    trigger.action.outText("$LANG_BRFATOFF$", 10)
 	
 	 local heloGroup = Group.getByName(heloGroupName)
 	if heloGroup and heloGroup:isExist() then
@@ -576,7 +576,7 @@ function despawnFARP()
             timer.scheduleFunction(function()
                 if heloGroup and heloGroup:isExist() then
                     heloGroup:destroy()
-                    trigger.action.outText(heloGroupName .. heloNum .. " has returned to the spawn point and deactivated.", 10)
+                    trigger.action.outText(heloGroupName .. heloNum .. " $LANG_BRFATRETURN$", 10)
                 end
             end, {}, timer.getTime() + 300)
 		end
@@ -593,4 +593,4 @@ world.addEventHandler({
 })
 
 -- loading message
-trigger.action.outText("CG FATCOW script version " .. FATCOW_VERSION .. " loaded.", 5)
+trigger.action.outText("$LANG_BRFATVERSION$ " .. FATCOW_VERSION .. " $LANG_BRFATLOADED$", 5)

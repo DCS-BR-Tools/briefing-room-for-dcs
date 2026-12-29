@@ -22,14 +22,14 @@ function briefingRoom.f10MenuCommands.debug.destroyTargetUnit()
         u = StaticObject.getByName(objective.unitNames[1])
       end
       if u ~= nil then
-        trigger.action.outText("Destroyed " .. u:getName(), 2)
+        trigger.action.outText("$LANG_BRDEBUGDESTROYED$ " .. u:getName(), 2)
         trigger.action.explosion(u:getPoint(), 100)
         return
       end
     end
   end
 
-  trigger.action.outText("No target units found", 2)
+  trigger.action.outText("$LANG_BRDEBUGNOTARGETS$", 2)
 end
 
 function briefingRoom.f10MenuCommands.debug.destroySpecificTargetUnit(i)
@@ -40,13 +40,13 @@ function briefingRoom.f10MenuCommands.debug.destroySpecificTargetUnit(i)
       u = StaticObject.getByName(objective.unitNames[1])
     end
     if u ~= nil then
-      trigger.action.outText("Destroyed " .. u:getName(), 2)
+      trigger.action.outText("$LANG_BRDEBUGDESTROYED$ " .. u:getName(), 2)
       trigger.action.explosion(u:getPoint(), 100)
       return
     end
   end
 
-  trigger.action.outText("No target units found", 2)
+  trigger.action.outText("$LANG_BRDEBUGNOTARGETS$", 2)
 end
 
 function briefingRoom.f10MenuCommands.debug.destroyRandomEnemyUnit()
@@ -57,10 +57,10 @@ function briefingRoom.f10MenuCommands.debug.destroyRandomEnemyUnit()
     )
   )
   if u ~= nil then
-    trigger.action.outText("Destroyed " .. u:getName(), 2)
+    trigger.action.outText("$LANG_BRDEBUGDESTROYED$ " .. u:getName(), 2)
     trigger.action.explosion(u:getPoint(), 100)
   else
-    trigger.action.outText("No target units found", 2)
+    trigger.action.outText("$LANG_BRDEBUGNOTARGETS$", 2)
   end
 
 end
@@ -73,10 +73,10 @@ function briefingRoom.f10MenuCommands.debug.destroyRandomAllyUnit()
     )
   )
   if u ~= nil then
-    trigger.action.outText("Destroyed " .. u:getName(), 2)
+    trigger.action.outText("$LANG_BRDEBUGDESTROYED$ " .. u:getName(), 2)
     trigger.action.explosion(u:getPoint(), 100)
   else
-    trigger.action.outText("No target units found", 2)
+    trigger.action.outText("$LANG_BRDEBUGNOTARGETS$", 2)
   end
 
 end
@@ -183,19 +183,19 @@ end
 
 -- Create the debug menu
 do
-  briefingRoom.f10Menu.debug = missionCommands.addSubMenu("(DEBUG MENU)", nil)
-  missionCommands.addCommand("Simulate player takeoff (start mission)", briefingRoom.f10Menu.debug,
+  briefingRoom.f10Menu.debug = missionCommands.addSubMenu("$LANG_BRDEBUGMENU$", nil)
+  missionCommands.addCommand("$LANG_BRDEBUGTAKEOFF$", briefingRoom.f10Menu.debug,
     briefingRoom.mission.coreFunctions.beginMission)
-  missionCommands.addCommand("Destroy target unit", briefingRoom.f10Menu.debug,
+  missionCommands.addCommand("$LANG_BRDEBUGTARGET$", briefingRoom.f10Menu.debug,
     briefingRoom.f10MenuCommands.debug.destroyTargetUnit)
-  missionCommands.addCommand("Destroy random enemy unit", briefingRoom.f10Menu.debug,
+  missionCommands.addCommand("$LANG_BRDEBUGENEMY$", briefingRoom.f10Menu.debug,
     briefingRoom.f10MenuCommands.debug.destroyRandomEnemyUnit)
-    missionCommands.addCommand("Destroy random ally unit", briefingRoom.f10Menu.debug,
+    missionCommands.addCommand("$LANG_BRDEBUGALLY$", briefingRoom.f10Menu.debug,
     briefingRoom.f10MenuCommands.debug.destroyRandomAllyUnit)
-  missionCommands.addCommand("Activate all aircraft groups", briefingRoom.f10Menu.debug,
+  missionCommands.addCommand("$LANG_BRDEBUGACTIVATE$", briefingRoom.f10Menu.debug,
     briefingRoom.f10MenuCommands.debug.activateAllAircraft)
-  missionCommands.addCommand("Dump All Airbase parking Data", briefingRoom.f10Menu.debug,
+  missionCommands.addCommand("$LANG_BRDEBUGPARKING$", briefingRoom.f10Menu.debug,
     briefingRoom.f10MenuCommands.debug.dumpAirbaseParkingData)
-  missionCommands.addCommand("Dump Map coords", briefingRoom.f10Menu.debug,
+  missionCommands.addCommand("$LANG_BRDEBUGMAP$", briefingRoom.f10Menu.debug,
     briefingRoom.f10MenuCommands.debug.map_coords)
 end

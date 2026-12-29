@@ -6,6 +6,21 @@ namespace BriefingRoom4DCS.Tests;
 [Collection("Database collection")]
 public class RussianLocalizationTests(DatabaseFixture fixture)
 {
+    [Theory]
+    [InlineData("SystemDebugMode", "ОТЛАДКА", "DEBUG MENU")]
+    [InlineData("CG_FATCOW", "Вертолёт FATCOW не найден", "FATCOW helicopter not found")]
+    public void MissionScriptsResolveBothLanguages(string script, string russian, string english)
+    {
+        var path = System.IO.Path.Combine(BriefingRoom.GetBriefingRoomRootPath(), "Include", "Lua", "MissionFeatures", script + ".lua");
+        var source = System.IO.File.ReadAllText(path);
+        foreach (var (language, expected) in new[] { ("ru", russian), ("en", english) })
+        {
+            var translated = fixture.Db.Language.ReplaceValues(language, source);
+            Assert.Contains(expected, translated);
+            Assert.DoesNotContain("$LANG_BR", translated);
+        }
+    }
+
     [Fact]
     public void CaucasusMissionUsesRussianBriefing()
     {
