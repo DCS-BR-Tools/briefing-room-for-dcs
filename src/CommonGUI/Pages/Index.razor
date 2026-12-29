@@ -12,23 +12,21 @@
       <div>
        <Image class="img" src="_content/CommonGUI/img/br-logo-white.png" alt="BriefingRoom Logo" />
       </div>
-      <h1>Welcome to BriefingRoom</h1>
+      <h1>@briefingRoom.Translate("BRWelcome")</h1>
         <div>
         <p>
-            You are using the Hosted Version of the app.
-            Its intended as a quick access Version and is shared with multiple
-            users.</p>
-            <p><b>Its highly recommended to use the Desktop Version for full functionality. Benefits include:</b></p>
+            @briefingRoom.Translate("BRHosted")</p>
+            <p><b>@briefingRoom.Translate("BRBenefits")</b></p>
             <ul>
-                <li> <Icon Name="IconName.RocketTakeOff" /> Faster performance</li>
-                <li> <Icon Name="IconName.Router" /> More reliable operation</li>
-                <li> <Icon Name="IconName.Palette" /> Use your Custom Liveries</li>
-                <li> <Icon Name="IconName.AirplaneEngines" /> Use your Custom Payloads</li>
-                <li> <Icon Name="IconName.Gear" /> Modify settings unavailable in the Hosted Version</li>
-                <li> <Icon Name="IconName.Bandaid" /> Beta Versions</li>
-                <li> <Icon Name="IconName.CloudDownload" /> Update when you want (especially if you want to stick to older versions of DCS)</li>
+                <li> <Icon Name="IconName.RocketTakeOff" /> @briefingRoom.Translate("BRFast")</li>
+                <li> <Icon Name="IconName.Router" /> @briefingRoom.Translate("BRReliable")</li>
+                <li> <Icon Name="IconName.Palette" /> @briefingRoom.Translate("BRLiveries")</li>
+                <li> <Icon Name="IconName.AirplaneEngines" /> @briefingRoom.Translate("BRPayloads")</li>
+                <li> <Icon Name="IconName.Gear" /> @briefingRoom.Translate("BRSettings")</li>
+                <li> <Icon Name="IconName.Bandaid" /> @briefingRoom.Translate("BRBeta")</li>
+                <li> <Icon Name="IconName.CloudDownload" /> @briefingRoom.Translate("BRUpdates")</li>
             </ul>
-            Download the Desktop Version and Beta Versions from
+            @briefingRoom.Translate("BRDownload")
             <a href="@BriefingRoom.REPO_URL/releases"
                 target="_blank">GitHub</a>
         </div>
@@ -91,9 +89,9 @@
     </div>
   </div>
   <div class="misc-info">
-    Generator by <strong>Ambroise Garel (@@akaAgar)</strong>, user interface by <strong>John Harvey
+    @briefingRoom.Translate("BRGeneratorBy") <strong>Ambroise Garel (@@akaAgar)</strong>, @briefingRoom.Translate("BRInterfaceBy") <strong>John Harvey
       (@@john681611)</strong><br />
-    Version @BriefingRoom.VERSION (@BriefingRoom.BUILD_VERSION) for DCS World
+    @briefingRoom.Translate("BRVersion") @BriefingRoom.VERSION (@BriefingRoom.BUILD_VERSION) — DCS World
   </div>
 </div>
 

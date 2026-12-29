@@ -5,7 +5,7 @@
     <h3>@briefingRoom.Translate("Situation")</h3>
     <div class="generator-group flex-justify-spaced flex-margin-fix">
         <div class="flex-block">
-            <h4>Enemies</h4>
+            <h4>@briefingRoom.Translate("Enemies")</h4>
             <InputEnum Label=@briefingRoom.Translate("CombatProficiency") @bind-Value="Template.SituationEnemySkill"
                 EnumType="AmountR" />
             <InputEnum Label=@briefingRoom.Translate("AntiAircraftStrength")
@@ -14,7 +14,7 @@
                 EnumType="AmountNR" />
         </div>
         <div class="flex-block">
-            <h4>Friendlies</h4>
+            <h4>@briefingRoom.Translate("Allies")</h4>
             <InputEnum Label=@briefingRoom.Translate("CombatProficiency") @bind-Value="Template.SituationFriendlySkill"
                 EnumType="AmountR" />
             <InputEnum Label=@briefingRoom.Translate("AntiAircraftStrength")

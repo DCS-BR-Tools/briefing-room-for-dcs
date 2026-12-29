@@ -86,9 +86,9 @@ namespace BriefingRoom4DCS.Data
                     DCSID = stand.crossroad_index,
                     Coordinates = new Coordinates(stand.x, stand.y),
                     ParkingType = parkingSpotType,
-                    Height = string.IsNullOrEmpty(stand.@params.HEIGHT) ? 500 : Double.Parse(stand.@params.HEIGHT),
-                    Length = Double.Parse(stand.@params.LENGTH),
-                    Width = Double.Parse(stand.@params.WIDTH)
+                    Height = string.IsNullOrEmpty(stand.@params.HEIGHT) ? 500 : Double.Parse(stand.@params.HEIGHT, System.Globalization.CultureInfo.InvariantCulture),
+                    Length = Double.Parse(stand.@params.LENGTH, System.Globalization.CultureInfo.InvariantCulture),
+                    Width = Double.Parse(stand.@params.WIDTH, System.Globalization.CultureInfo.InvariantCulture)
                 };
             }).ToArray();
         }

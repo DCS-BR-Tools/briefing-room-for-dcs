@@ -1,6 +1,6 @@
 {
     "DisplayName": {
-        "en": "Original"
+        "en": "Original", "ru": "Исходная обстановка"
     },
     "Theater": "Normandy",
     "BriefingDescriptions": [],

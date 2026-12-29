@@ -50,11 +50,11 @@ namespace BriefingRoom4DCS.Data
             BaseObjectiveBiasRange = new MinMaxD(ini.GetValueArray<double>("Limits", "BaseObjectiveBiasRange"));
             ObjectiveBiasLimits = new MinMaxD(ini.GetValueArray<double>("Limits", "ObjectiveBiasLimits"));
 
-            DefaultUnitLimits = ini.GetValueArray<string>("Limits", "DefaultUnitLimit", ';').Select(x => new MinMaxD(x.Split(',').Select(x => Double.Parse(x)).ToArray())).ToArray();
+            DefaultUnitLimits = ini.GetValueArray<string>("Limits", "DefaultUnitLimit", ';').Select(x => new MinMaxD(x.Split(',').Select(x => Double.Parse(x, System.Globalization.CultureInfo.InvariantCulture)).ToArray())).ToArray();
             UnitLimits = new Dictionary<UnitFamily, MinMaxD[]>();
             foreach (string key in ini.GetKeysInSection("UnitLimits"))
             {
-                UnitLimits.Add((UnitFamily)Enum.Parse(typeof(UnitFamily), key, true), ini.GetValueArray<string>("UnitLimits", key, ';').Select(x => new MinMaxD(x.Split(',').Select(x => Double.Parse(x)).ToArray())).ToArray());
+                UnitLimits.Add((UnitFamily)Enum.Parse(typeof(UnitFamily), key, true), ini.GetValueArray<string>("UnitLimits", key, ';').Select(x => new MinMaxD(x.Split(',').Select(x => Double.Parse(x, System.Globalization.CultureInfo.InvariantCulture)).ToArray())).ToArray());
             }
         }
 

@@ -8,10 +8,10 @@
             aria-label="Debug update UI"
             value="@Layout.UpdateDebugState"
             @onchange="e => Layout.SetUpdateDebugState(Enum.Parse<UpdateDebugState>((string)e.Value))">
-        <option value="@UpdateDebugState.Detected">Actual detected updates</option>
-        <option value="@UpdateDebugState.None">No update</option>
-        <option value="@UpdateDebugState.Beta">Beta update waiting</option>
-        <option value="@UpdateDebugState.Main">Main update waiting</option>
+        <option value="@UpdateDebugState.Detected">@briefingRoom.Translate("BRActual")</option>
+        <option value="@UpdateDebugState.None">@briefingRoom.Translate("BRNone")</option>
+        <option value="@UpdateDebugState.Beta">@briefingRoom.Translate("BRWaitBeta")</option>
+        <option value="@UpdateDebugState.Main">@briefingRoom.Translate("BRWaitMain")</option>
     </select>
 }
 
