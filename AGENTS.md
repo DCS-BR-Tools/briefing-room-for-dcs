@@ -12,6 +12,7 @@ Before writing any code, read:
 - Never hardcode user-facing strings — use `Database/Language/`.
 - No new external dependencies without explicit approval.
 - Write tests against original behaviour before changing it (`src/Tests/`).
+- Preserve existing formatting in `DatabaseJSON/` (2-space indent, compact inline arrays) — never re-serialize files with PowerShell's `ConvertTo-Json`, and check `git diff --stat` before committing.
 
 ## Key directories
 
